@@ -64,7 +64,9 @@ export default async function HotelsPage() {
         subtitle={hotelsCopy.hero.subtitle}
       />
 
-      <StayRecommenderSection />
+      <Container>
+        <StayRecommenderSection />
+      </Container>
 
       {/* ── LISTING + MAP EXPLORER ── */}
       <section className="py-16 lg:py-20">

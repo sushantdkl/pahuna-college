@@ -51,7 +51,7 @@ export default async function PackagesPage() {
         highlight="Packages"
         subtitle="Complete travel plans designed for every budget. Each package includes accommodation, meals, transport, and activities with transparent pricing."
       >
-        <div className="flex items-center justify-center gap-4">
+        <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
           <Button
             asChild
             size="lg"
@@ -248,7 +248,7 @@ export default async function PackagesPage() {
               These packages are starting points. Tell us your dates, group
               size, and preferences — we&apos;ll build a personalized plan.
             </p>
-            <div className="flex items-center justify-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <Button
                 asChild
                 size="lg"

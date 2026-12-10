@@ -255,11 +255,11 @@ export function StayRecommenderSection() {
 
   return (
     <>
-      <section className="py-10">
-        <div className="rounded-[32px] border border-emerald-100/80 bg-linear-to-br from-emerald-50 via-white to-amber-50 p-6 shadow-sm sm:p-8">
+      <section className="pt-12 lg:pt-16">
+        <div className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
           <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div className="space-y-4">
-              <Badge className="w-fit rounded-full bg-emerald-600 px-3 py-1 text-white hover:bg-emerald-600">
+              <Badge className="w-fit rounded-full bg-emerald-100 px-3 py-1 text-emerald-800 hover:bg-emerald-100">
                 <Sparkles className="mr-2 h-3.5 w-3.5" />
                 AI stay recommender
               </Badge>
