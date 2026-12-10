@@ -76,9 +76,9 @@ export function ProviderMap({
 
   if (mappable.length === 0) {
     return (
-      <div className={cn("flex min-h-[420px] items-center justify-center rounded-2xl bg-amber-50/70 p-6 text-center", className)}>
+      <div className={cn("flex min-h-[420px] items-center justify-center rounded-lg bg-amber-50/70 p-6 text-center", className)}>
         <div className="max-w-sm">
-          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-lg bg-primary/10 text-primary">
             <MapPin className="h-7 w-7" />
           </div>
           <p className="font-semibold">Map locations are being verified by Pahuna.</p>
@@ -91,8 +91,8 @@ export function ProviderMap({
   }
 
   return (
-    <div className={cn("relative overflow-hidden rounded-2xl", className)}>
-      <div className="absolute left-4 right-4 top-4 z-[500] rounded-2xl border border-white/70 bg-white/90 p-3 shadow-lg backdrop-blur md:left-5 md:right-auto md:max-w-lg">
+    <div className={cn("relative overflow-hidden rounded-lg", className)}>
+      <div className="absolute left-4 right-4 top-4 z-[500] rounded-lg border border-white/70 bg-white/90 p-3 shadow-lg backdrop-blur md:left-5 md:right-auto md:max-w-lg">
         <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
           <div>
             <p className="text-base font-semibold">Karnali Map Explorer</p>
@@ -134,7 +134,7 @@ export function ProviderMap({
         <PahunaMap
           center={SURKHET_CENTER}
           zoom={ZOOM.area}
-          className="h-full min-h-[520px] w-full overflow-hidden rounded-2xl"
+          className="h-full min-h-[520px] w-full overflow-hidden rounded-lg"
           fallbackLabel="Karnali stay and service map"
         >
           {mappable.map((provider) => (

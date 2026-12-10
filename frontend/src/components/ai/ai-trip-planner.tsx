@@ -253,7 +253,7 @@ export function AITripPlanner() {
 
   return (
     <div className="space-y-8">
-      <Card className="rounded-2xl border-emerald-100 bg-white">
+      <Card className="rounded-lg border-emerald-100 bg-white">
         <CardHeader>
           <div className="flex flex-wrap items-center gap-2">
             <Badge className="bg-emerald-700 text-white">Ask Pahuna AI</Badge>
@@ -283,7 +283,7 @@ export function AITripPlanner() {
                   void askPahuna();
                 }
               }}
-              className="mt-2 min-h-24 w-full rounded-2xl border border-input bg-background px-4 py-3 text-sm outline-none focus:border-emerald-500"
+              className="mt-2 min-h-24 w-full rounded-lg border border-input bg-background px-4 py-3 text-sm outline-none focus:border-emerald-500"
               placeholder="Ask Pahuna AI..."
             />
           </label>
@@ -307,7 +307,7 @@ export function AITripPlanner() {
             <div className="space-y-4" aria-live="polite">
               {messages.map((message) =>
                 message.role === "user" ? (
-                  <div key={message.id} className="ml-auto max-w-2xl rounded-2xl bg-emerald-900 px-4 py-3 text-sm leading-6 text-white">
+                  <div key={message.id} className="ml-auto max-w-2xl rounded-lg bg-emerald-900 px-4 py-3 text-sm leading-6 text-white">
                     {message.content}
                   </div>
                 ) : (
@@ -320,7 +320,7 @@ export function AITripPlanner() {
       </Card>
 
       <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-      <Card ref={formRef} className="rounded-2xl border-amber-100/70 bg-amber-50/40">
+      <Card ref={formRef} className="rounded-lg border-amber-100/70 bg-amber-50/40">
         <CardHeader className="gap-2">
           <div className="flex items-center gap-2">
             <Badge variant="secondary" className="bg-primary/10 text-primary">
@@ -581,7 +581,7 @@ export function AITripPlanner() {
       </Card>
 
       <div className="space-y-6">
-        <Card className="rounded-2xl border border-emerald-100/80">
+        <Card className="rounded-lg border border-emerald-100/80">
           <CardHeader>
             <CardTitle className="text-xl">Your AI Plan</CardTitle>
             <p className="text-sm text-muted-foreground">
@@ -591,12 +591,12 @@ export function AITripPlanner() {
           </CardHeader>
           <CardContent>
             {!result ? (
-              <div className="rounded-2xl border border-dashed bg-muted/30 p-6 text-sm text-muted-foreground">
+              <div className="rounded-lg border border-dashed bg-muted/30 p-6 text-sm text-muted-foreground">
                 Submit the form to generate your tailored Karnali trip plan.
               </div>
             ) : (
               <div className="space-y-5">
-                <div className="rounded-2xl border bg-white p-4">
+                <div className="rounded-lg border bg-white p-4">
                   <div className="flex items-center gap-2">
                     <MapPin className="h-4 w-4 text-primary" />
                     <p className="font-semibold">Trip summary</p>
@@ -614,7 +614,7 @@ export function AITripPlanner() {
                 </div>
 
                 <div className="grid gap-4">
-                  <Card className="rounded-2xl border">
+                  <Card className="rounded-lg border">
                     <CardHeader>
                       <CardTitle className="text-base">Recommended route</CardTitle>
                     </CardHeader>
@@ -647,7 +647,7 @@ export function AITripPlanner() {
                     </CardContent>
                   </Card>
 
-                  <Card className="rounded-2xl border">
+                  <Card className="rounded-lg border">
                     <CardHeader>
                       <CardTitle className="text-base">Day-wise itinerary</CardTitle>
                     </CardHeader>
@@ -690,7 +690,7 @@ export function AITripPlanner() {
                   </Card>
 
                   <div className="grid gap-4 md:grid-cols-2">
-                    <Card className="rounded-2xl border">
+                    <Card className="rounded-lg border">
                       <CardHeader>
                         <CardTitle className="text-base">Suggested stays</CardTitle>
                       </CardHeader>
@@ -724,7 +724,7 @@ export function AITripPlanner() {
                       </CardContent>
                     </Card>
 
-                    <Card className="rounded-2xl border">
+                    <Card className="rounded-lg border">
                       <CardHeader>
                         <CardTitle className="text-base">Suggested services</CardTitle>
                       </CardHeader>
@@ -759,7 +759,7 @@ export function AITripPlanner() {
                     </Card>
                   </div>
 
-                  <Card className="rounded-2xl border">
+                  <Card className="rounded-lg border">
                     <CardHeader>
                       <CardTitle className="text-base">Suggested food stops</CardTitle>
                     </CardHeader>
@@ -797,7 +797,7 @@ export function AITripPlanner() {
                     </CardContent>
                   </Card>
 
-                  <Card className="rounded-2xl border">
+                  <Card className="rounded-lg border">
                     <CardHeader>
                       <CardTitle className="text-base">Estimated cost range</CardTitle>
                     </CardHeader>
@@ -825,7 +825,7 @@ export function AITripPlanner() {
                     </CardContent>
                   </Card>
 
-                  <Card className="rounded-2xl border">
+                  <Card className="rounded-lg border">
                     <CardHeader>
                       <CardTitle className="text-base">Warnings & notes</CardTitle>
                     </CardHeader>
@@ -887,10 +887,10 @@ export function AITripPlanner() {
 
 function AIResponseCard({ content, onCopy }: { content: string; onCopy: () => void }) {
   return (
-    <article className="max-w-3xl rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm">
+    <article className="max-w-3xl rounded-lg border border-emerald-100 bg-white p-5 shadow-sm">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-emerald-100 pb-3">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-emerald-700 text-white">
+          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-700 text-white">
             <Sparkles className="h-4 w-4" />
           </span>
           <div>

@@ -177,7 +177,7 @@ export function CourseCard({ course, compact = false }: CourseCardProps) {
               <div className="absolute inset-0 bg-black/35" />
             </>
           ) : null}
-          <div className="relative flex h-16 w-16 items-center justify-center rounded-2xl bg-white/80 dark:bg-black/20 mb-4">
+          <div className="relative flex h-16 w-16 items-center justify-center rounded-lg bg-white/80 dark:bg-black/20 mb-4">
             <Icon className={`h-8 w-8 ${image ? "text-emerald-700" : colors.text}`} />
           </div>
           <h3 className={`relative text-lg font-bold mb-1 ${image ? "text-white" : ""}`}>{course.title}</h3>

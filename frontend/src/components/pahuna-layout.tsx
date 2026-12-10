@@ -151,7 +151,7 @@ export function LoadingSkeleton({ rows = 3 }: Readonly<{ rows?: number }>) {
 }
 
 export function MapPanel({ children }: Readonly<{ children: ReactNode }>) {
-  return <div className="overflow-hidden rounded-2xl border bg-card shadow-sm">{children}</div>;
+  return <div className="overflow-hidden rounded-lg border bg-card shadow-sm">{children}</div>;
 }
 
 export function ImageTile({

@@ -231,7 +231,7 @@ export default async function HomePage() {
             </div>
 
             <figure className="relative">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+              <div className="relative aspect-[3/2] overflow-hidden rounded-lg">
                 <Image
                   src={assets.karnali.rara}
                   alt="Rara Lake in Mugu, the largest lake in Nepal"
@@ -246,7 +246,7 @@ export default async function HomePage() {
           </div>
 
           {/* Quick-start bar (Hick's law: three clear choices + one primary action) */}
-          <nav aria-label="Start here" className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-stone-200 bg-stone-200 sm:grid-cols-[1fr_1fr_1fr_auto]">
+          <nav aria-label="Start here" className="mt-10 grid gap-px overflow-hidden rounded-lg border border-stone-200 bg-stone-200 sm:grid-cols-[1fr_1fr_1fr_auto]">
             {[
               { label: "Hotels & Stays", text: "Find hotels and local stays", href: "/hotels", icon: Hotel },
               { label: "Food & Cafes", text: "Cafes, momo, restaurants", href: "/food", icon: UtensilsCrossed },
@@ -288,7 +288,7 @@ export default async function HomePage() {
               <Link
                 key={title}
                 href={href}
-                className="group rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
+                className="group rounded-lg border border-emerald-100 bg-white p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
               >
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Icon className="h-5 w-5" />
@@ -321,7 +321,7 @@ export default async function HomePage() {
                   <Link
                     key={title}
                     href={href}
-                    className="group rounded-2xl border border-emerald-100 bg-white/85 p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
+                    className="group rounded-lg border border-emerald-100 bg-white/85 p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
                   >
                     <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
                       <Icon className="h-4 w-4" />
@@ -331,7 +331,7 @@ export default async function HomePage() {
                   </Link>
                 ))}
               </div>
-              <div className="mt-5 rounded-2xl border border-amber-200/70 bg-amber-50/80 p-4">
+              <div className="mt-5 rounded-lg border border-amber-200/70 bg-amber-50/80 p-4">
                 <p className="text-sm font-semibold text-amber-950">Local tips</p>
                 <div className="mt-3 grid gap-2">
                   {surkhetLocalTips.map((tip) => (
@@ -355,7 +355,7 @@ export default async function HomePage() {
             </div>
 
             <div className="space-y-4">
-              <div className="relative overflow-hidden rounded-2xl border bg-white shadow-sm">
+              <div className="relative overflow-hidden rounded-lg border bg-white shadow-sm">
                 <div className="relative aspect-[16/10]">
                   <Image
                     src={assets.hero.surkhet}
@@ -378,9 +378,9 @@ export default async function HomePage() {
                   <Link
                     key={card.title}
                     href={card.href}
-                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-lg"
+                    className="group overflow-hidden rounded-lg border bg-white shadow-sm transition hover:shadow-lg"
                   >
-                    <div className="relative aspect-[4/3] bg-muted">
+                    <div className="relative aspect-[3/2] bg-muted">
                       <Image
                         src={card.image}
                         alt={card.title}
@@ -401,7 +401,7 @@ export default async function HomePage() {
                   <Link
                     key={place.name}
                     href="/explore"
-                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-md"
+                    className="group overflow-hidden rounded-lg border bg-white shadow-sm transition hover:shadow-md"
                   >
                     <div className="relative aspect-[5/4]">
                       <Image
@@ -418,7 +418,7 @@ export default async function HomePage() {
                   </Link>
                 ))}
               </div>
-              <div className="rounded-2xl border border-emerald-100 bg-white/85 p-4">
+              <div className="rounded-lg border border-emerald-100 bg-white/85 p-4">
                 <p className="text-sm font-semibold">Popular Surkhet starts</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {["Bulbule Lake", "Kakrebihar", "Deuti Bajai", "Ghantaghar", "Gurase", "Bheri Bridge", "Ranimatta"].map((place) => (
@@ -487,7 +487,7 @@ export default async function HomePage() {
               <Link
                 key={item}
                 href="/food"
-                className="rounded-2xl border border-emerald-100 bg-white p-4 text-sm font-semibold shadow-sm transition hover:border-primary/30 hover:text-primary"
+                className="rounded-lg border border-emerald-100 bg-white p-4 text-sm font-semibold shadow-sm transition hover:border-primary/30 hover:text-primary"
               >
                 <Coffee className="mb-3 h-5 w-5 text-primary" />
                 {item}
@@ -520,7 +520,7 @@ export default async function HomePage() {
               <Link
                 key={destination.slug}
                 href={`/destinations/${destination.slug}`}
-                className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-lg"
+                className="group overflow-hidden rounded-lg border bg-white shadow-sm transition hover:shadow-lg"
               >
                 <div className="relative aspect-[4/5] bg-muted">
                   <Image
@@ -571,16 +571,16 @@ export default async function HomePage() {
                 </Link>
               </Button>
             </div>
-            <div className="rounded-2xl border border-white/12 bg-white/10 p-5 backdrop-blur">
+            <div className="rounded-lg border border-white/12 bg-white/10 p-5 backdrop-blur">
               <div className="grid gap-3 sm:grid-cols-5">
                 {tripPlannerFields.map((field) => (
-                  <div key={field} className="rounded-2xl bg-white/10 p-3">
+                  <div key={field} className="rounded-lg bg-white/10 p-3">
                     <p className="text-xs text-white/55">{field}</p>
                     <p className="mt-1 text-sm font-semibold">Choose</p>
                   </div>
                 ))}
               </div>
-              <div className="mt-5 rounded-2xl bg-white p-4 text-slate-950">
+              <div className="mt-5 rounded-lg bg-white p-4 text-slate-950">
                 <p className="text-sm font-semibold">Preview output</p>
                 <div className="mt-3 grid gap-2 text-sm text-slate-600 sm:grid-cols-2">
                   <span>Suggested route</span>
@@ -605,9 +605,9 @@ export default async function HomePage() {
           />
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
             {routeCards.map((item) => (
-              <Card key={item.route} className="rounded-2xl border-emerald-100 shadow-sm transition hover:shadow-md">
+              <Card key={item.route} className="rounded-lg border-emerald-100 shadow-sm transition hover:shadow-md">
                 <CardContent className="p-5">
-                  <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                  <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 text-primary">
                     <Route className="h-5 w-5" />
                   </div>
                   <h3 className="font-semibold leading-tight">{item.route}</h3>
@@ -632,7 +632,7 @@ export default async function HomePage() {
 
       <section className="py-16 lg:py-20">
         <Container>
-          <div className="overflow-hidden rounded-2xl bg-linear-to-br from-primary via-emerald-800 to-slate-950 p-6 text-white sm:p-10">
+          <div className="overflow-hidden rounded-lg bg-linear-to-br from-primary via-emerald-800 to-slate-950 p-6 text-white sm:p-10">
             <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <Badge className="mb-4 bg-white/15 text-white hover:bg-white/15">
@@ -694,7 +694,7 @@ function SectionIntro({
 
 function EmptyDiscoveryCard({ title, href }: { title: string; href: string }) {
   return (
-    <div className="rounded-2xl border border-dashed bg-muted/30 p-8 text-center">
+    <div className="rounded-lg border border-dashed bg-muted/30 p-8 text-center">
       <p className="font-semibold">{title}</p>
       <p className="mt-2 text-sm text-muted-foreground">Some public listings are pending physical verification.</p>
       <Button asChild className="mt-4" variant="outline">

@@ -59,7 +59,7 @@ export default function AboutPage() {
       <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-12 md:grid-cols-2">
-            <div className="rounded-2xl bg-primary/[0.04] p-8 border border-primary/8">
+            <div className="rounded-lg bg-primary/[0.04] p-8 border border-primary/8">
               <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 mb-4">
                 <Target className="h-6 w-6 text-primary" />
               </div>
@@ -68,7 +68,7 @@ export default function AboutPage() {
                 {aboutCopy.mission.description}
               </p>
             </div>
-            <div className="rounded-2xl bg-primary/5 p-8">
+            <div className="rounded-lg bg-primary/5 p-8">
               <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 mb-4">
                 <Globe className="h-6 w-6 text-primary" />
               </div>

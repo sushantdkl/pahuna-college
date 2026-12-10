@@ -24,7 +24,7 @@ export function BudgetPossibilitySlider({
     BUDGET_OPTIONS.find((option) => option.value === selectedValue) ?? BUDGET_OPTIONS[1];
 
   return (
-    <Card className="rounded-2xl border-amber-100 bg-stone-100 shadow-sm">
+    <Card className="rounded-lg border-amber-100 bg-stone-100 shadow-sm">
       <CardHeader>
         <Badge className="w-fit bg-primary/10 text-primary" variant="secondary">
           <CircleDollarSign className="h-3.5 w-3.5" />
@@ -44,7 +44,7 @@ export function BudgetPossibilitySlider({
               type="button"
               onClick={() => setSelectedValue(option.value)}
               className={cn(
-                "rounded-2xl border px-3 py-3 text-sm font-semibold transition",
+                "rounded-lg border px-3 py-3 text-sm font-semibold transition",
                 selectedValue === option.value
                   ? "border-primary bg-primary text-primary-foreground"
                   : "border-border bg-white text-muted-foreground hover:border-primary/30",
@@ -56,14 +56,14 @@ export function BudgetPossibilitySlider({
           ))}
         </div>
 
-        <div className="rounded-2xl border bg-white p-5">
+        <div className="rounded-lg border bg-white p-5">
           <p className="text-sm text-muted-foreground">
             With this budget, you may be able to plan...
           </p>
           <h3 className="mt-1 text-xl font-semibold">{selected.title}</h3>
           <ul className={cn("mt-4 grid gap-2 text-sm text-muted-foreground", compact ? "" : "md:grid-cols-3")}>
             {selected.bullets.map((bullet) => (
-              <li key={bullet} className="rounded-2xl bg-emerald-50/60 p-3">
+              <li key={bullet} className="rounded-lg bg-emerald-50/60 p-3">
                 {bullet}
               </li>
             ))}
@@ -87,7 +87,7 @@ export function BudgetPossibilitySlider({
             </Button>
           </div>
         </div>
-        <p className="rounded-2xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-950">
+        <p className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-xs text-amber-950">
           Budget suggestions are planning estimates only. Final cost must be confirmed before booking.
         </p>
       </CardContent>

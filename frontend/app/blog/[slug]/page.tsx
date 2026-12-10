@@ -101,7 +101,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <section className="py-16 lg:py-20">
         <Container>
           <article className="mx-auto max-w-3xl prose prose-neutral">
-            <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-2xl bg-muted">
+            <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-lg bg-muted">
               <Image
                 src={image}
                 alt={post.title}

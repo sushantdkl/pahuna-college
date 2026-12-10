@@ -77,7 +77,7 @@ export default async function DestinationDetailPage({
 
           <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_24rem]">
             <div className="space-y-8">
-              <article className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm md:p-8">
+              <article className="rounded-lg border border-border/70 bg-card p-6 shadow-sm md:p-8">
                 <div className="mb-4 flex flex-wrap gap-2">
                   <Badge className="bg-primary text-primary-foreground">
                     {destination.categoryLabel}
@@ -93,9 +93,9 @@ export default async function DestinationDetailPage({
                 </p>
               </article>
 
-              <article className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm md:p-8">
+              <article className="rounded-lg border border-border/70 bg-card p-6 shadow-sm md:p-8">
                 <div className="mb-4 flex items-center gap-3">
-                  <div className="rounded-2xl bg-primary/10 p-3 text-primary">
+                  <div className="rounded-lg bg-primary/10 p-3 text-primary">
                     <Map className="h-5 w-5" />
                   </div>
                   <div>
@@ -117,7 +117,7 @@ export default async function DestinationDetailPage({
             </div>
 
             <aside className="space-y-6">
-              <div className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm">
+              <div className="rounded-lg border border-border/70 bg-card p-6 shadow-sm">
                 <div className="mb-4 flex items-start gap-3">
                   <Info className="mt-1 h-5 w-5 text-primary" />
                   <div>
@@ -130,13 +130,13 @@ export default async function DestinationDetailPage({
                     </p>
                   </div>
                 </div>
-                <div className="rounded-2xl bg-muted/50 p-4 text-sm leading-relaxed text-muted-foreground">
+                <div className="rounded-lg bg-muted/50 p-4 text-sm leading-relaxed text-muted-foreground">
                   Exact fares, route time, permits, and availability are not guaranteed.
                   Confirm locally before booking.
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-primary/20 bg-primary/5 p-6">
+              <div className="rounded-lg border border-primary/20 bg-primary/5 p-6">
                 <h2 className="text-xl font-bold tracking-tight">
                   Need help planning this stop?
                 </h2>
@@ -192,7 +192,7 @@ export default async function DestinationDetailPage({
                 ))}
               </div>
             ) : (
-              <div className="rounded-2xl border border-dashed bg-card p-8 text-center text-muted-foreground">
+              <div className="rounded-lg border border-dashed bg-card p-8 text-center text-muted-foreground">
                 Nearby food listings are being verified by Pahuna.
               </div>
             )}
@@ -244,7 +244,7 @@ export default async function DestinationDetailPage({
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-border bg-card p-8 text-center text-muted-foreground">
+            <div className="rounded-lg border border-dashed border-border bg-card p-8 text-center text-muted-foreground">
               Nearby stays and services are being verified by Pahuna.
             </div>
           )}

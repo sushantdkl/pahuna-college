@@ -17,8 +17,8 @@ export function DestinationCard({ destination, compact = false }: DestinationCar
   const image = getImageOrPlaceholder(destination.gallery[0], "destination");
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-stone-200 bg-white transition-shadow hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]">
-      <div className="relative aspect-[4/3] overflow-hidden bg-primary/5">
+    <article className="group overflow-hidden rounded-lg border border-stone-200 bg-white transition-shadow hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]">
+      <div className="relative aspect-[3/2] overflow-hidden bg-primary/5">
         <Image
           src={image}
           alt={destination.name}

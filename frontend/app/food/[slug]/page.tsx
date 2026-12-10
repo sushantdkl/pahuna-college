@@ -90,7 +90,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
         <Container>
           <div className="grid gap-10 lg:grid-cols-[1fr_24rem]">
             <div className="space-y-8">
-              <div className="relative aspect-video overflow-hidden rounded-2xl bg-muted">
+              <div className="relative aspect-video overflow-hidden rounded-lg bg-muted">
                 <Image
                   src={image}
                   alt={provider.name}
@@ -141,7 +141,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
                   { icon: Clock, label: "Hours", value: provider.openingHours ?? "Confirm by inquiry" },
                   { icon: MessageCircle, label: "Contact", value: canShowContact ? "Direct details available" : "Via Pahuna Inquiry" },
                 ].map(({ icon: Icon, label, value }) => (
-                  <div key={label} className="rounded-2xl border bg-white p-4">
+                  <div key={label} className="rounded-lg border bg-white p-4">
                     <Icon className="h-5 w-5 text-primary" />
                     <p className="mt-3 text-xs text-muted-foreground">{label}</p>
                     <p className="mt-1 text-sm font-semibold">{value}</p>
@@ -149,7 +149,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
                 ))}
               </div>
 
-              <div className="rounded-2xl border bg-white p-6 shadow-sm">
+              <div className="rounded-lg border bg-white p-6 shadow-sm">
                 <h2 className="text-2xl font-bold tracking-tight">About this food place</h2>
                 <p className="mt-4 leading-7 text-muted-foreground">
                   {provider.longDescription ?? provider.shortDescription}
@@ -161,20 +161,20 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
               <InfoGrid title="Features" values={provider.features} />
 
               {provider.openingHours && (
-                <div className="rounded-2xl border bg-muted/20 p-5">
+                <div className="rounded-lg border bg-muted/20 p-5">
                   <h2 className="font-semibold">Opening hours</h2>
                   <p className="mt-2 text-sm text-muted-foreground">{provider.openingHours}</p>
                 </div>
               )}
 
-              <div className="rounded-2xl border border-amber-200/70 bg-amber-50/70 p-5 text-sm leading-6 text-muted-foreground">
+              <div className="rounded-lg border border-amber-200/70 bg-amber-50/70 p-5 text-sm leading-6 text-muted-foreground">
                 Public listing details require physical verification. Pahuna does not guarantee
                 opening hours, menu items, delivery, reservation, price, or availability.
               </div>
             </div>
 
             <aside className="space-y-6">
-              <Card className="sticky top-20 rounded-2xl">
+              <Card className="sticky top-20 rounded-lg">
                 <CardContent className="p-6">
                   <h2 className="text-xl font-bold tracking-tight">Food inquiry</h2>
                   <p className="mt-2 text-sm leading-6 text-muted-foreground">
@@ -220,7 +220,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
                         )}
                       </>
                     ) : (
-                      <p className="rounded-2xl bg-primary/5 p-4 font-medium text-primary">
+                      <p className="rounded-lg bg-primary/5 p-4 font-medium text-primary">
                         Contact via Pahuna Inquiry
                       </p>
                     )}

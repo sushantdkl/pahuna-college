@@ -144,7 +144,7 @@ export default async function HotelDetailPage({
           <div className="grid gap-10 lg:grid-cols-3">
             <div className="space-y-8 lg:col-span-2">
               <div className="grid grid-cols-4 gap-3">
-                <div className="relative col-span-4 aspect-video overflow-hidden rounded-2xl bg-muted sm:col-span-3">
+                <div className="relative col-span-4 aspect-video overflow-hidden rounded-lg bg-muted sm:col-span-3">
                   <Image
                     src={gallery[0]}
                     alt={provider.name}
@@ -159,7 +159,7 @@ export default async function HotelDetailPage({
                   {gallery.slice(1, 3).map((img, i) => (
                     <div
                       key={`${img}-${i}`}
-                      className="relative aspect-square overflow-hidden rounded-2xl bg-muted"
+                      className="relative aspect-square overflow-hidden rounded-lg bg-muted"
                     >
                       <Image
                         src={img}
@@ -172,7 +172,7 @@ export default async function HotelDetailPage({
                     </div>
                   ))}
                   {gallery.length === 1 && (
-                    <div className="flex aspect-square items-center justify-center rounded-2xl border bg-primary/5 text-primary">
+                    <div className="flex aspect-square items-center justify-center rounded-lg border bg-primary/5 text-primary">
                       <MessageCircle className="h-8 w-8" />
                     </div>
                   )}
@@ -347,7 +347,7 @@ export default async function HotelDetailPage({
                       )}
                   </div>
                 ) : (
-                  <div className="rounded-2xl border bg-primary/5 p-4 text-sm text-primary">
+                  <div className="rounded-lg border bg-primary/5 p-4 text-sm text-primary">
                     Contact via Pahuna Inquiry
                   </div>
                 )}
@@ -368,7 +368,7 @@ export default async function HotelDetailPage({
                 </div>
               )}
 
-              <div className="rounded-2xl bg-primary/5 p-6">
+              <div className="rounded-lg bg-primary/5 p-6">
                 <h3 className="mb-4 font-semibold">Planning Notes</h3>
                 <div className="grid gap-4 text-sm text-muted-foreground sm:grid-cols-2">
                   <div>
@@ -402,7 +402,7 @@ export default async function HotelDetailPage({
                 </div>
               </div>
 
-              <div className="rounded-2xl border p-6">
+              <div className="rounded-lg border p-6">
                 <h3 className="mb-4 font-semibold">How Inquiry Works</h3>
                 <div className="grid gap-6 sm:grid-cols-3">
                   {[

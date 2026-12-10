@@ -60,7 +60,7 @@ export default async function ItinerariesPage() {
       {/* ── AI CUSTOM ITINERARY ── */}
       <section className="py-10">
         <Container>
-          <div className="rounded-2xl border border-emerald-100/70 bg-linear-to-br from-emerald-50 via-amber-50/60 to-background p-6 shadow-sm sm:p-8">
+          <div className="rounded-lg border border-emerald-100/70 bg-linear-to-br from-emerald-50 via-amber-50/60 to-background p-6 shadow-sm sm:p-8">
             <div className="grid gap-4 md:grid-cols-[1fr_auto] md:items-center">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary/80">

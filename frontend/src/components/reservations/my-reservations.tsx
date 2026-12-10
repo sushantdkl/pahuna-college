@@ -67,15 +67,15 @@ export function MyReservations() {
         </Link>
       </div>
       {loading ? <p className="mt-5 text-sm font-semibold text-stone-500">Loading reservations...</p> : null}
-      {error ? <p className="mt-5 rounded-2xl bg-red-50 p-4 text-sm font-semibold text-red-700">{error}</p> : null}
+      {error ? <p className="mt-5 rounded-lg bg-red-50 p-4 text-sm font-semibold text-red-700">{error}</p> : null}
       {!loading && !reservations.length ? (
-        <p className="mt-5 rounded-2xl border border-dashed border-emerald-200 bg-emerald-50/50 p-5 text-sm leading-6 text-stone-600">
+        <p className="mt-5 rounded-lg border border-dashed border-emerald-200 bg-emerald-50/50 p-5 text-sm leading-6 text-stone-600">
           No reservation requests yet. When you request a room from a stay detail page, it will appear here.
         </p>
       ) : null}
       <div className="mt-5 grid gap-3">
         {reservations.map((reservation) => (
-          <article key={reservation._id} className="rounded-2xl border border-stone-200 p-4">
+          <article key={reservation._id} className="rounded-lg border border-stone-200 p-4">
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h3 className="font-black text-stone-950">{nameOf(reservation.hotelId)}</h3>

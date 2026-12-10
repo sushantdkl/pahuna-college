@@ -281,7 +281,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
               return (
                 <Card
                   key={place.slug}
-                  className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-md"
+                  className="group overflow-hidden rounded-lg border bg-white shadow-sm transition hover:shadow-md"
                 >
                   <div className={cn("relative h-48 overflow-hidden bg-linear-to-br", place.accent)}>
                     <Image
@@ -292,7 +292,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-linear-to-br from-black/15 via-black/10 to-black/45" />
-                    <div className="absolute bottom-5 left-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/90 text-primary shadow-lg">
+                    <div className="absolute bottom-5 left-5 flex h-14 w-14 items-center justify-center rounded-lg bg-white/90 text-primary shadow-lg">
                       <Icon className="h-7 w-7" />
                     </div>
                     <div className="absolute left-5 top-5 flex flex-wrap gap-2">
@@ -356,10 +356,10 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
               return (
                 <Card
                   key={route.title}
-                  className="rounded-2xl border bg-white shadow-sm transition hover:shadow-lg lg:col-span-1"
+                  className="rounded-lg border bg-white shadow-sm transition hover:shadow-lg lg:col-span-1"
                 >
                   <CardContent className="flex h-full flex-col p-5">
-                    <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                    <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 text-primary">
                       <Icon className="h-5 w-5" />
                     </div>
                     <h3 className="text-lg font-semibold leading-tight">{route.title}</h3>
@@ -389,7 +389,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
       <section className="bg-stone-100 py-16 lg:py-20">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-stretch">
-            <div className="rounded-2xl border bg-white p-5 shadow-sm sm:p-6">
+            <div className="rounded-lg border bg-white p-5 shadow-sm sm:p-6">
               <div className="mb-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   <Badge variant="outline" className="mb-3 border-primary/20 text-primary">
@@ -409,7 +409,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                 </div>
               </div>
 
-              <div className="relative min-h-[430px] overflow-hidden rounded-2xl border bg-linear-to-br from-emerald-50 via-stone-100 to-amber-50">
+              <div className="relative min-h-[430px] overflow-hidden rounded-lg border bg-linear-to-br from-emerald-50 via-stone-100 to-amber-50">
                 <div className="absolute inset-0 opacity-50 [background-image:linear-gradient(rgba(15,82,57,0.08)_1px,transparent_1px),linear-gradient(90deg,rgba(15,82,57,0.08)_1px,transparent_1px)] [background-size:48px_48px]" />
                 <div className="absolute left-[11%] top-[20%] h-28 w-28 rounded-full border border-emerald-300/70 bg-emerald-200/25" />
                 <div className="absolute right-[13%] top-[18%] h-36 w-36 rounded-full border border-amber-300/70 bg-amber-200/30" />
@@ -442,7 +442,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                   );
                 })}
 
-                <div className="absolute bottom-5 left-5 right-5 rounded-2xl border bg-white/90 p-4 shadow-lg backdrop-blur">
+                <div className="absolute bottom-5 left-5 right-5 rounded-lg border bg-white/90 p-4 shadow-lg backdrop-blur">
                   <div className="flex items-start gap-3">
                     <BadgeCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
                     <p className="text-sm text-muted-foreground">
@@ -453,10 +453,10 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
               </div>
             </div>
 
-            <Card className="rounded-2xl border bg-white shadow-sm">
+            <Card className="rounded-lg border bg-white shadow-sm">
               <CardContent className="p-6">
                 <div className="mb-5 flex items-center gap-3">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 text-primary">
                     <Map className="h-5 w-5" />
                   </div>
                   <div>
@@ -473,7 +473,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                       <Link
                         key={stay.slug}
                         href={`/hotels/${stay.slug}`}
-                        className="block rounded-2xl border p-4 transition hover:border-primary/40 hover:bg-primary/5"
+                        className="block rounded-lg border p-4 transition hover:border-primary/40 hover:bg-primary/5"
                       >
                         <div className="flex items-start justify-between gap-3">
                           <div>
@@ -498,7 +498,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                     ))}
                   </div>
                 ) : (
-                  <div className="rounded-2xl border border-dashed p-5 text-sm text-muted-foreground">
+                  <div className="rounded-lg border border-dashed p-5 text-sm text-muted-foreground">
                     Nearby stays and services are being verified by Pahuna.
                   </div>
                 )}
@@ -514,7 +514,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="overflow-hidden rounded-2xl border bg-linear-to-br from-primary via-emerald-700 to-stone-900 text-white shadow-xl">
+          <div className="overflow-hidden rounded-lg border bg-linear-to-br from-primary via-emerald-700 to-stone-900 text-white shadow-xl">
             <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-[0.9fr_1.1fr] lg:p-10">
               <div>
                 <Badge className="mb-4 bg-white/15 text-white hover:bg-white/20">
@@ -527,18 +527,18 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                   Choose your days, budget, travel style, and interests. Pahuna helps you turn Surkhet into a complete Karnali journey.
                 </p>
                 <div className="mt-6 grid gap-3 text-sm text-white/80 sm:grid-cols-2">
-                  <div className="rounded-2xl bg-white/10 p-4">
+                  <div className="rounded-lg bg-white/10 p-4">
                     <Bus className="mb-2 h-5 w-5" />
                     Road and flight access should be reconfirmed before booking.
                   </div>
-                  <div className="rounded-2xl bg-white/10 p-4">
+                  <div className="rounded-lg bg-white/10 p-4">
                     <Binoculars className="mb-2 h-5 w-5" />
                     Mix local sightseeing with onward Karnali route planning.
                   </div>
                 </div>
               </div>
 
-              <div className="rounded-2xl bg-white p-5 text-foreground shadow-lg sm:p-6">
+              <div className="rounded-lg bg-white p-5 text-foreground shadow-lg sm:p-6">
                 <PlannerGroup
                   label="Days"
                   options={PLANNER_OPTIONS.days}

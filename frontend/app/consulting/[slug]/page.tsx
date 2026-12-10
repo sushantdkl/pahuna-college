@@ -154,7 +154,7 @@ export default async function ServiceDetailPage({
             <div>
               <div className="flex items-center gap-4 mb-4">
                 <div
-                  className={`flex h-14 w-14 items-center justify-center rounded-2xl ${colors.bg}`}
+                  className={`flex h-14 w-14 items-center justify-center rounded-lg ${colors.bg}`}
                 >
                   <Icon className={`h-7 w-7 ${colors.text}`} />
                 </div>

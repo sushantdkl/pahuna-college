@@ -181,7 +181,7 @@ export function SimplePlannerSection() {
   return (
     <section id="planner" className="py-14">
       <Container>
-        <div className="rounded-2xl border border-emerald-100 bg-amber-50/50 p-5 shadow-sm sm:p-6">
+        <div className="rounded-lg border border-emerald-100 bg-amber-50/50 p-5 shadow-sm sm:p-6">
           <div className="mb-5">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary/80">
               Simple planner
@@ -193,7 +193,7 @@ export function SimplePlannerSection() {
           </div>
           <div className="mb-6 grid gap-4 lg:grid-cols-4">
             {PLANNER_STEPS.map(({ title: stepTitle, icon: Icon, field, mode, options }) => (
-              <div key={stepTitle} className="rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm">
+              <div key={stepTitle} className="rounded-lg border border-emerald-100 bg-white p-4 shadow-sm">
                 <div className="mb-3 flex items-center gap-2">
                   <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
                     <Icon className="h-4 w-4" />

@@ -35,7 +35,7 @@ export function ContactMapSection() {
           <PahunaMap
             center={OFFICE_POSITION}
             zoom={ZOOM.detail}
-            className="w-full h-[300px] md:h-[420px] rounded-2xl overflow-hidden"
+            className="w-full h-[300px] md:h-[420px] rounded-lg overflow-hidden"
             fallbackLabel="Birendranagar, Surkhet - Karnali Province, Nepal"
           >
             <PahunaMarker

@@ -18,9 +18,9 @@ export function SuggestedItineraryCard({ destination }: SuggestedItineraryCardPr
   ];
 
   return (
-    <div className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm">
+    <div className="rounded-lg border border-border/70 bg-card p-6 shadow-sm">
       <div className="flex items-start gap-3">
-        <div className="rounded-2xl bg-primary/10 p-3 text-primary">
+        <div className="rounded-lg bg-primary/10 p-3 text-primary">
           <CalendarRange className="h-5 w-5" />
         </div>
         <div>

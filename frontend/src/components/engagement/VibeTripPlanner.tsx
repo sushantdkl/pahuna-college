@@ -33,7 +33,7 @@ export function VibeTripPlanner({
   };
 
   return (
-    <Card className="rounded-2xl border-emerald-100 bg-white shadow-sm">
+    <Card className="rounded-lg border-emerald-100 bg-white shadow-sm">
       <CardHeader>
         <Badge className="w-fit bg-primary/10 text-primary" variant="secondary">
           <Wand2 className="h-3.5 w-3.5" />
@@ -63,7 +63,7 @@ export function VibeTripPlanner({
           ))}
         </div>
 
-        <div className="rounded-2xl border bg-amber-50/70 p-5">
+        <div className="rounded-lg border bg-amber-50/70 p-5">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
               <h3 className="text-xl font-semibold">{selected.label} route idea</h3>
@@ -72,15 +72,15 @@ export function VibeTripPlanner({
             <Badge variant="outline">{selected.difficulty}</Badge>
           </div>
           <div className={cn("mt-4 grid gap-3", compact ? "sm:grid-cols-2" : "md:grid-cols-3")}>
-            <div className="rounded-2xl bg-white p-3">
+            <div className="rounded-lg bg-white p-3">
               <p className="text-xs font-medium text-muted-foreground">Suggested places</p>
               <p className="mt-1 text-sm font-semibold">{selected.destinations.slice(0, 3).join(", ")}</p>
             </div>
-            <div className="rounded-2xl bg-white p-3">
+            <div className="rounded-lg bg-white p-3">
               <p className="text-xs font-medium text-muted-foreground">Recommended duration</p>
               <p className="mt-1 text-sm font-semibold">{selected.duration}</p>
             </div>
-            <div className="rounded-2xl bg-white p-3">
+            <div className="rounded-lg bg-white p-3">
               <p className="text-xs font-medium text-muted-foreground">Budget tendency</p>
               <p className="mt-1 text-sm font-semibold">{selected.budget}</p>
             </div>

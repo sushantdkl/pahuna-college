@@ -120,7 +120,7 @@ export default async function BlogPage() {
           </div>
 
           {!posts.length ? (
-            <div className="rounded-2xl border border-border bg-card p-8 text-center">
+            <div className="rounded-lg border border-border bg-card p-8 text-center">
               <h3 className="text-2xl font-bold">No published posts yet</h3>
               <p className="mx-auto mt-2 max-w-md text-muted-foreground">
                 Published travel stories will appear here after an administrator publishes them.

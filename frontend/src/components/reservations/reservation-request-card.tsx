@@ -124,7 +124,7 @@ export function ReservationRequestCard({
   }
 
   return (
-    <form id="reservation" onSubmit={submitReservation} className="space-y-4 rounded-2xl border bg-white p-5">
+    <form id="reservation" onSubmit={submitReservation} className="space-y-4 rounded-lg border bg-white p-5">
       <div className="flex items-start gap-3">
         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
           <CalendarCheck className="h-5 w-5" />

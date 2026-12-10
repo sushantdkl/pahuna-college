@@ -191,7 +191,7 @@ export default async function TripPlannerPage() {
           />
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {TRIP_IDEAS.map((idea) => (
-              <article key={idea.title} className="rounded-2xl border bg-card p-5 shadow-sm transition hover:shadow-md">
+              <article key={idea.title} className="rounded-lg border bg-card p-5 shadow-sm transition hover:shadow-md">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary/80">{idea.days}</p>
                 <h3 className="mt-2 text-lg font-semibold">{idea.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{idea.route}</p>
@@ -209,7 +209,7 @@ export default async function TripPlannerPage() {
             subtitle="Use ranges, not fixed promises. Confirm route, room, food, and operator details before travel."
           />
           <BudgetEstimator />
-          <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+          <div className="mt-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
             {DISCLAIMER}
           </div>
         </Container>
@@ -220,7 +220,7 @@ export default async function TripPlannerPage() {
           <SectionHeader title="Route & Cost inside Trip Planner" subtitle="Use these routes as planning guidance, then confirm current road, flight, stay, and operator details." />
           <div className="grid gap-4 lg:grid-cols-2">
             {ROUTE_PLANS.map((plan) => (
-              <article key={plan.route} className="rounded-2xl border bg-white p-5 shadow-sm">
+              <article key={plan.route} className="rounded-lg border bg-white p-5 shadow-sm">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary/80">
@@ -231,19 +231,19 @@ export default async function TripPlannerPage() {
                   <Calculator className="h-5 w-5 text-primary" />
                 </div>
                 <div className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
-                  <div className="rounded-2xl bg-muted/40 p-3">
+                  <div className="rounded-lg bg-muted/40 p-3">
                     <p className="font-medium">Route steps</p>
                     <p className="mt-1 text-muted-foreground">{plan.steps}</p>
                   </div>
-                  <div className="rounded-2xl bg-muted/40 p-3">
+                  <div className="rounded-lg bg-muted/40 p-3">
                     <p className="font-medium">Duration range</p>
                     <p className="mt-1 text-muted-foreground">{plan.duration}</p>
                   </div>
-                  <div className="rounded-2xl bg-muted/40 p-3">
+                  <div className="rounded-lg bg-muted/40 p-3">
                     <p className="font-medium">Cost range</p>
                     <p className="mt-1 text-muted-foreground">{plan.cost}</p>
                   </div>
-                  <div className="rounded-2xl bg-muted/40 p-3">
+                  <div className="rounded-lg bg-muted/40 p-3">
                     <p className="font-medium">Recommended stopover</p>
                     <p className="mt-1 text-muted-foreground">{plan.stopover}</p>
                   </div>
@@ -255,7 +255,7 @@ export default async function TripPlannerPage() {
               </article>
             ))}
           </div>
-          <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+          <div className="mt-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
             {DISCLAIMER}
           </div>
           <div className="mt-8">
@@ -309,7 +309,7 @@ export default async function TripPlannerPage() {
               <Link
                 key={destination.slug}
                 href={`/destinations/${destination.slug}`}
-                className="rounded-2xl border bg-white p-5 shadow-sm transition hover:border-primary/30 hover:shadow-md"
+                className="rounded-lg border bg-white p-5 shadow-sm transition hover:border-primary/30 hover:shadow-md"
               >
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary/80">
                   {destination.category.replace(/-/g, " ")}
@@ -329,7 +329,7 @@ export default async function TripPlannerPage() {
 
       <section className="py-16 lg:py-20">
         <Container>
-          <div className="rounded-2xl bg-primary/5 p-6 sm:p-8">
+          <div className="rounded-lg bg-primary/5 p-6 sm:p-8">
             <div className="flex items-center gap-2">
               <Lightbulb className="h-5 w-5 text-primary" />
               <h2 className="text-xl font-bold">Planning notes</h2>

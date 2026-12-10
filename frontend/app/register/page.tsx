@@ -85,7 +85,7 @@ export default function RegisterPage() {
                   key={item}
                   type="button"
                   onClick={() => setAccountType(item)}
-                  className={`rounded-2xl border px-3 py-3 text-xs font-black transition ${
+                  className={`rounded-lg border px-3 py-3 text-xs font-black transition ${
                     accountType === item
                       ? "border-emerald-700 bg-emerald-700 text-white"
                       : "border-emerald-100 bg-emerald-50 text-emerald-800 hover:bg-emerald-100"
@@ -121,12 +121,12 @@ export default function RegisterPage() {
               </button>
 
               {message ? (
-                <p className={`rounded-2xl px-4 py-3 text-sm font-semibold ${status === "error" ? "bg-red-50 text-red-700" : "bg-emerald-50 text-emerald-800"}`}>
+                <p className={`rounded-lg px-4 py-3 text-sm font-semibold ${status === "error" ? "bg-red-50 text-red-700" : "bg-emerald-50 text-emerald-800"}`}>
                   {message}
                 </p>
               ) : null}
 
-              <button disabled={isSubmitting} type="submit" className="w-full rounded-2xl bg-emerald-700 px-5 py-3 text-sm font-black uppercase tracking-[0.16em] text-white shadow-lg shadow-emerald-800/15 transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-70">
+              <button disabled={isSubmitting} type="submit" className="w-full rounded-lg bg-emerald-700 px-5 py-3 text-sm font-black uppercase tracking-[0.16em] text-white shadow-lg shadow-emerald-800/15 transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-70">
                 {isSubmitting ? "Creating account..." : "Create account"}
               </button>
             </form>

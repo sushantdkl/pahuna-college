@@ -20,8 +20,8 @@ export function FoodCard({ provider }: { provider: PublicFoodProvider }) {
   const image = getImageOrPlaceholder(provider.images[0], "food");
 
   return (
-    <Card className="gap-0 overflow-hidden rounded-2xl border-stone-200 bg-white py-0 transition-shadow hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]">
-      <div className="relative aspect-[4/3] bg-muted">
+    <Card className="gap-0 overflow-hidden rounded-lg border-stone-200 bg-white py-0 transition-shadow hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]">
+      <div className="relative aspect-[3/2] bg-muted">
         <Image
           src={image}
           alt={provider.name}

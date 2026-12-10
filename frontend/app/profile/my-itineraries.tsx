@@ -71,14 +71,14 @@ export function MyItineraries() {
         <Link href="/trip-planner" className="inline-flex justify-center rounded-full bg-emerald-700 px-5 py-3 text-sm font-black text-white hover:bg-emerald-800">Create itinerary</Link>
       </div>
 
-      {notice ? <p className="mx-6 mt-5 rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">{notice}</p> : null}
-      {error ? <div className="mx-6 mt-5 flex items-center justify-between gap-3 rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-700"><span>{error}</span><button onClick={() => void loadItineraries()} className="font-bold underline">Retry</button></div> : null}
+      {notice ? <p className="mx-6 mt-5 rounded-lg bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">{notice}</p> : null}
+      {error ? <div className="mx-6 mt-5 flex items-center justify-between gap-3 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700"><span>{error}</span><button onClick={() => void loadItineraries()} className="font-bold underline">Retry</button></div> : null}
 
       <div className="p-6">
         {loading ? <p className="py-8 text-center text-sm font-semibold text-stone-500">Loading your itineraries...</p> : itineraries.length ? (
           <div className="grid gap-4 lg:grid-cols-2">
             {itineraries.map((itinerary) => (
-              <article key={itinerary._id} className="rounded-2xl border border-emerald-900/10 bg-white p-5">
+              <article key={itinerary._id} className="rounded-lg border border-emerald-900/10 bg-white p-5">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="text-xs font-black uppercase tracking-[0.14em] text-emerald-700">{referenceName(itinerary.destinationId)}</p>

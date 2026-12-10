@@ -48,14 +48,14 @@ export function DestinationFilters({
     selectedDifficulty !== "all";
 
   return (
-    <div className="rounded-2xl border border-border/70 bg-card p-4 shadow-sm sm:p-5">
+    <div className="rounded-lg border border-border/70 bg-card p-4 shadow-sm sm:p-5">
       <div className="relative">
         <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
         <input
           value={search}
           onChange={(event) => onSearchChange(event.target.value)}
           placeholder="Search destinations, districts, lakes, temples..."
-          className="h-12 w-full rounded-2xl border border-border bg-background pl-11 pr-4 text-sm outline-none transition focus:border-primary focus:ring-4 focus:ring-primary/10"
+          className="h-12 w-full rounded-lg border border-border bg-background pl-11 pr-4 text-sm outline-none transition focus:border-primary focus:ring-4 focus:ring-primary/10"
         />
       </div>
 

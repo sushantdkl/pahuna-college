@@ -77,7 +77,7 @@ export function KarnaliPassport({
   };
 
   return (
-    <Card className={cn("rounded-2xl border-emerald-100 bg-amber-50/60 shadow-sm", className)}>
+    <Card className={cn("rounded-lg border-emerald-100 bg-amber-50/60 shadow-sm", className)}>
       <CardHeader className="gap-2">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Badge className="w-fit bg-primary text-primary-foreground">
@@ -101,7 +101,7 @@ export function KarnaliPassport({
               type="button"
               onClick={() => setBadges(unlockPassportBadge(id))}
               className={cn(
-                "rounded-2xl border p-4 text-left transition hover:shadow-md",
+                "rounded-lg border p-4 text-left transition hover:shadow-md",
                 unlocked
                   ? "border-primary/25 bg-white text-foreground"
                   : "border-border bg-white/60 text-muted-foreground",
@@ -110,7 +110,7 @@ export function KarnaliPassport({
               <div className="flex items-start justify-between gap-3">
                 <div
                   className={cn(
-                    "flex h-11 w-11 items-center justify-center rounded-2xl",
+                    "flex h-11 w-11 items-center justify-center rounded-lg",
                     unlocked ? "bg-primary/10 text-primary" : "bg-muted text-muted-foreground",
                   )}
                 >
