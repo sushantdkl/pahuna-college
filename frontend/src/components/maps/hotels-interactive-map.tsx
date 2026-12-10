@@ -102,7 +102,7 @@ export function HotelsInteractiveMap({
 
   return (
     <div className="relative">
-      <div className="absolute left-4 top-4 z-[500] max-w-[280px] rounded-2xl border border-white/70 bg-white/90 p-3 shadow-lg backdrop-blur">
+      <div className="absolute left-4 top-4 z-[500] max-w-[280px] rounded-lg border border-white/70 bg-white/90 p-3 shadow-lg backdrop-blur">
         <p className="text-sm font-semibold">Explore on map</p>
         <p className="text-xs text-muted-foreground">
           {mappable.length} stays & services around Karnali

@@ -40,13 +40,13 @@ export default function AccountSettingsPage() {
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[280px_1fr]">
-          <aside className="h-fit rounded-2xl border border-emerald-900/10 bg-white p-4 shadow-lg shadow-emerald-900/5 lg:sticky lg:top-24">
+          <aside className="h-fit rounded-lg border border-emerald-900/10 bg-white p-4 shadow-lg shadow-emerald-900/5 lg:sticky lg:top-24">
             {navItems.map((item) => (
-              <a key={item.href} href={item.href} className="block rounded-2xl px-4 py-3 text-sm font-black text-stone-600 transition hover:bg-emerald-50 hover:text-emerald-800">
+              <a key={item.href} href={item.href} className="block rounded-lg px-4 py-3 text-sm font-black text-stone-600 transition hover:bg-emerald-50 hover:text-emerald-800">
                 {item.label}
               </a>
             ))}
-            <Link href="/dashboard" className="mt-3 block rounded-2xl bg-emerald-900 px-4 py-3 text-center text-sm font-black text-white hover:bg-stone-950">
+            <Link href="/dashboard" className="mt-3 block rounded-lg bg-emerald-900 px-4 py-3 text-center text-sm font-black text-white hover:bg-stone-950">
               Back to Dashboard
             </Link>
           </aside>

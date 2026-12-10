@@ -53,7 +53,7 @@ export function DestinationHero({ destination }: DestinationHeroProps) {
             </div>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-border/70 bg-white shadow-xl">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-lg border border-border/70 bg-white shadow-xl">
             <Image
               src={image}
               alt={destination.name}

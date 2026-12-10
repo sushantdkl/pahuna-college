@@ -192,7 +192,7 @@ export function InquiryCollector({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[92vh] overflow-y-auto rounded-2xl border-emerald-100 bg-amber-50/95 p-0 shadow-2xl sm:max-w-2xl">
+      <DialogContent className="max-h-[92vh] overflow-y-auto rounded-lg border-emerald-100 bg-amber-50/95 p-0 shadow-2xl sm:max-w-2xl">
         <div className="bg-card p-6 sm:p-8">
           <DialogHeader>
             <div className="mb-2 flex flex-wrap gap-2">
@@ -209,7 +209,7 @@ export function InquiryCollector({
 
         <div className="space-y-5 p-6 sm:p-8">
           {state === "sent" ? (
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-sm text-emerald-950">
+            <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-5 text-sm text-emerald-950">
               <p className="font-semibold">{SUCCESS_MESSAGE}</p>
               <p className="mt-2 text-emerald-900/80">
                 Submitting this form does not confirm booking. Pahuna will verify
@@ -275,7 +275,7 @@ export function InquiryCollector({
                     onChange={(event) => update("travelDate", event.target.value)}
                   />
                 </div>
-                <div className="flex items-center gap-3 rounded-2xl border bg-background px-4 py-3">
+                <div className="flex items-center gap-3 rounded-lg border bg-background px-4 py-3">
                   <input
                     id="lead-flexible-date"
                     type="checkbox"
@@ -353,7 +353,7 @@ export function InquiryCollector({
                 />
               </div>
 
-              <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+              <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
                 <p>
                   Submitting this form does not confirm booking. Pahuna will verify
                   availability, route, and final cost before confirmation.
@@ -364,7 +364,7 @@ export function InquiryCollector({
                 </p>
               </div>
 
-              <div className="flex items-start gap-3 rounded-2xl border bg-background px-4 py-3">
+              <div className="flex items-start gap-3 rounded-lg border bg-background px-4 py-3">
                 <input
                   id="lead-consent"
                   type="checkbox"
@@ -378,7 +378,7 @@ export function InquiryCollector({
               </div>
 
               {error && (
-                <div className="rounded-2xl border border-destructive/30 bg-destructive/10 p-3 text-sm text-destructive">
+                <div className="rounded-lg border border-destructive/30 bg-destructive/10 p-3 text-sm text-destructive">
                   {error}
                 </div>
               )}

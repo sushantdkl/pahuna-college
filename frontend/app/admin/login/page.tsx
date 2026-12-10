@@ -100,12 +100,12 @@ export default function AdminLoginPage() {
               </div>
 
               {message ? (
-                <p className={`rounded-2xl px-4 py-3 text-sm font-semibold ${status === "error" ? "bg-red-50 text-red-700" : "bg-emerald-50 text-emerald-800"}`}>
+                <p className={`rounded-lg px-4 py-3 text-sm font-semibold ${status === "error" ? "bg-red-50 text-red-700" : "bg-emerald-50 text-emerald-800"}`}>
                   {message}
                 </p>
               ) : null}
 
-              <button type="submit" disabled={isSubmitting} className="w-full rounded-2xl bg-emerald-700 px-5 py-3 text-sm font-black uppercase tracking-[0.16em] text-white shadow-lg shadow-emerald-800/15 transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-70">
+              <button type="submit" disabled={isSubmitting} className="w-full rounded-lg bg-emerald-700 px-5 py-3 text-sm font-black uppercase tracking-[0.16em] text-white shadow-lg shadow-emerald-800/15 transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-70">
                 {isSubmitting ? "Signing in..." : "Open admin dashboard"}
               </button>
             </form>

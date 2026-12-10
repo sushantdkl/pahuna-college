@@ -106,7 +106,7 @@ export function RoutesEstimatorClient({
 
   return (
     <div className="space-y-12">
-      <section id="route-builder" className="rounded-2xl border border-border/70 bg-card p-5 shadow-sm md:p-8">
+      <section id="route-builder" className="rounded-lg border border-border/70 bg-card p-5 shadow-sm md:p-8">
         <div className="mb-8 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-sm font-medium uppercase tracking-wide text-primary">
@@ -161,7 +161,7 @@ export function RoutesEstimatorClient({
               />
             ))
           ) : (
-            <div className="rounded-2xl border border-dashed border-border bg-muted/30 p-8">
+            <div className="rounded-lg border border-dashed border-border bg-muted/30 p-8">
               <div className="flex flex-col gap-4 md:flex-row md:items-start">
                 <AlertTriangle className="h-8 w-8 shrink-0 text-primary" />
                 <div>
@@ -208,7 +208,7 @@ export function RoutesEstimatorClient({
         </div>
       </section>
 
-      <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-5 text-sm leading-relaxed text-amber-950 shadow-sm">
+      <div className="rounded-lg border border-amber-200 bg-amber-50/70 p-5 text-sm leading-relaxed text-amber-950 shadow-sm">
         <div className="flex gap-3">
           <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0" />
           <p>
@@ -242,7 +242,7 @@ function SelectField({
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-11 w-full rounded-2xl border border-border bg-background px-3 text-sm font-medium outline-none transition focus:border-primary focus:ring-4 focus:ring-primary/10"
+        className="h-11 w-full rounded-lg border border-border bg-background px-3 text-sm font-medium outline-none transition focus:border-primary focus:ring-4 focus:ring-primary/10"
       >
         {options.map((option) => (
           <option key={option} value={option}>
@@ -268,7 +268,7 @@ function RouteOptionPanel({
   const plannerHref = `/trip-planner?from=${encodeURIComponent(option.from)}&to=${encodeURIComponent(option.to)}&style=${encodeURIComponent(travelStyle)}&group=${encodeURIComponent(groupType)}`;
 
   return (
-    <article className="overflow-hidden rounded-2xl border border-border/70 bg-background shadow-sm">
+    <article className="overflow-hidden rounded-lg border border-border/70 bg-background shadow-sm">
       <div className="border-b border-border/70 bg-linear-to-r from-emerald-50 via-amber-50/70 to-background p-5 md:p-6">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
           <div>
@@ -297,7 +297,7 @@ function RouteOptionPanel({
           </div>
         </div>
         {option.costNote && (
-          <p className="mt-4 rounded-2xl bg-white/80 px-4 py-3 text-sm text-muted-foreground">
+          <p className="mt-4 rounded-lg bg-white/80 px-4 py-3 text-sm text-muted-foreground">
             {option.costNote}
           </p>
         )}
@@ -315,7 +315,7 @@ function RouteOptionPanel({
           </div>
 
           {option.recommendedStopovers.length > 0 && (
-            <div className="mt-5 rounded-2xl bg-muted/40 p-4">
+            <div className="mt-5 rounded-lg bg-muted/40 p-4">
               <p className="text-sm font-semibold">Recommended stopover</p>
               <p className="mt-1 text-sm text-muted-foreground">
                 {option.recommendedStopovers.join(" / ")}
@@ -341,7 +341,7 @@ function RouteOptionPanel({
         </div>
 
         <aside className="space-y-4">
-          <div className="rounded-2xl border border-border/70 bg-card p-4">
+          <div className="rounded-lg border border-border/70 bg-card p-4">
             <p className="text-sm font-semibold">Planner context</p>
             <div className="mt-3 grid grid-cols-2 gap-2 text-sm">
               <span className="rounded-xl bg-muted/50 px-3 py-2 text-muted-foreground">
@@ -376,7 +376,7 @@ function FeaturedRouteCard({
   const image = getImageOrPlaceholder(ROUTE_IMAGES[option.id], "route");
 
   return (
-    <article className="overflow-hidden rounded-2xl border border-border/70 bg-card shadow-sm transition-all hover:shadow-lg">
+    <article className="overflow-hidden rounded-lg border border-border/70 bg-card shadow-sm transition-all hover:shadow-lg">
       <div className="relative aspect-[16/10] bg-muted">
         <Image
           src={image}
@@ -413,7 +413,7 @@ function FeaturedRouteCard({
 
 function RouteStepRow({ step, index }: { step: RouteStep; index: number }) {
   return (
-    <div className="rounded-2xl border border-border/70 bg-card p-4">
+    <div className="rounded-lg border border-border/70 bg-card p-4">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div className="flex gap-3">
           <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
@@ -455,7 +455,7 @@ function ProviderSuggestions({
   district: string;
 }) {
   return (
-    <div className="rounded-2xl border border-border/70 bg-card p-4">
+    <div className="rounded-lg border border-border/70 bg-card p-4">
       <div className="mb-3 flex items-center gap-2">
         <MapPin className="h-4 w-4 text-primary" />
         <p className="text-sm font-semibold">Suggested stays/services</p>
@@ -466,7 +466,7 @@ function ProviderSuggestions({
             <Link
               key={provider.slug}
               href={`/hotels/${provider.slug}`}
-              className="block rounded-2xl border border-border/60 bg-background p-3 transition hover:border-primary/40"
+              className="block rounded-lg border border-border/60 bg-background p-3 transition hover:border-primary/40"
             >
               <div className="flex items-start justify-between gap-2">
                 <div>
@@ -523,7 +523,7 @@ function MetricCard({
   compact?: boolean;
 }) {
   return (
-    <div className={cn("rounded-2xl border border-border/70 bg-card p-4", compact && "p-3")}>
+    <div className={cn("rounded-lg border border-border/70 bg-card p-4", compact && "p-3")}>
       <div className="mb-2 flex items-center gap-2 text-primary">{icon}</div>
       <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
         {label}
@@ -566,7 +566,7 @@ function ModeIcon({ mode }: { mode: TravelMode }) {
     );
 
   return (
-    <div className="rounded-2xl bg-primary/10 p-3 text-primary">
+    <div className="rounded-lg bg-primary/10 p-3 text-primary">
       {icon}
     </div>
   );

@@ -73,7 +73,7 @@ export default async function FoodPage() {
         <Container>
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-6">
             {FOOD_CATEGORIES.map((category) => (
-              <Card key={category} className="rounded-2xl border-emerald-100 bg-white shadow-sm">
+              <Card key={category} className="rounded-lg border-emerald-100 bg-white shadow-sm">
                 <CardContent className="p-4">
                   <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
                     <Coffee className="h-5 w-5" />
@@ -137,7 +137,7 @@ export default async function FoodPage() {
 
       <section className="bg-muted/30 py-16 lg:py-20">
         <Container>
-          <div className="rounded-2xl border border-primary/20 bg-white p-8 text-center shadow-sm">
+          <div className="rounded-lg border border-primary/20 bg-white p-8 text-center shadow-sm">
             <MessageCircle className="mx-auto h-10 w-10 text-primary" />
             <h2 className="mt-4 text-2xl font-bold tracking-tight">
               Suggest a food place

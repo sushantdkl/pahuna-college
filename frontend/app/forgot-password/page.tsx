@@ -48,7 +48,7 @@ export default function ForgotPasswordPage() {
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-stone-100 px-4 py-12 text-stone-950">
-      <Card className="w-full max-w-md rounded-2xl border-emerald-900/10 bg-white/95 shadow-xl shadow-emerald-950/10">
+      <Card className="w-full max-w-md rounded-lg border-emerald-900/10 bg-white/95 shadow-xl shadow-emerald-950/10">
         <CardContent className="p-8">
           <p className="text-xs font-black uppercase tracking-[0.28em] text-emerald-700">
             Pahuna Account
@@ -63,13 +63,13 @@ export default function ForgotPasswordPage() {
 
           <form onSubmit={handleSubmit} className="mt-7 space-y-4">
             {error ? (
-              <div className="flex items-center gap-2 rounded-2xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
+              <div className="flex items-center gap-2 rounded-lg bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
                 <AlertCircle className="h-4 w-4 shrink-0" />
                 {error}
               </div>
             ) : null}
             {success ? (
-              <div className="flex items-center gap-2 rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
+              <div className="flex items-center gap-2 rounded-lg bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
                 <CheckCircle2 className="h-4 w-4 shrink-0" />
                 {success}
               </div>

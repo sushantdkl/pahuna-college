@@ -26,7 +26,7 @@ export default function ProfilePage() {
   if (loading) {
     return (
       <main className="flex min-h-screen items-center justify-center bg-stone-100">
-        <p className="rounded-2xl bg-white px-6 py-4 text-sm font-bold text-stone-600 shadow-lg">Loading profile...</p>
+        <p className="rounded-lg bg-white px-6 py-4 text-sm font-bold text-stone-600 shadow-lg">Loading profile...</p>
       </main>
     );
   }
@@ -184,7 +184,7 @@ function ProfileCard({ eyebrow, title, children }: { eyebrow: string; title: str
 
 function InfoRow({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl bg-white p-4">
+    <div className="rounded-lg bg-white p-4">
       <p className="text-[11px] font-black uppercase tracking-[0.18em] text-stone-500">{label}</p>
       <p className="mt-1 break-words text-sm font-semibold text-stone-800">{value}</p>
     </div>
@@ -199,7 +199,7 @@ function SummaryCard({ label, value, text }: { label: string; value: string; tex
           <p className="text-sm font-bold text-stone-500">{label}</p>
           <p className="mt-2 text-3xl font-black text-stone-950">{value}</p>
         </div>
-        <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-emerald-50 text-sm font-black text-emerald-800">{label.charAt(0)}</div>
+        <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 text-sm font-black text-emerald-800">{label.charAt(0)}</div>
       </div>
       <p className="mt-4 text-sm leading-6 text-stone-600">{text}</p>
     </article>
@@ -221,7 +221,7 @@ function EmptyProfilePanel({ title, text, href, action }: { title: string; text:
 
 function EmptyMiniState({ title, text, href, action }: { title: string; text: string; href: string; action: string }) {
   return (
-    <div className="rounded-2xl border border-dashed border-emerald-200 bg-emerald-50/50 p-5">
+    <div className="rounded-lg border border-dashed border-emerald-200 bg-emerald-50/50 p-5">
       <h3 className="font-black text-stone-950">{title}</h3>
       <p className="mt-2 text-sm leading-6 text-stone-600">{text}</p>
       <Link href={href} className="mt-4 inline-flex rounded-full bg-white px-4 py-2 text-xs font-black text-emerald-800 shadow-sm hover:bg-emerald-50">

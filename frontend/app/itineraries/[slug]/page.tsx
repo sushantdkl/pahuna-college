@@ -188,7 +188,7 @@ export default async function ItineraryDetailPage({
           </div>
 
           {/* CTA */}
-          <div className="mt-12 rounded-2xl bg-primary/5 p-8 text-center">
+          <div className="mt-12 rounded-lg bg-primary/5 p-8 text-center">
             <h3 className="text-2xl font-bold">Want to Book This Trip?</h3>
             <p className="mt-2 text-muted-foreground max-w-md mx-auto">
               Submit an inquiry and our team will customize this itinerary to

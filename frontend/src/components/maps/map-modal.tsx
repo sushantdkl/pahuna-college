@@ -37,7 +37,7 @@ export function MapModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="h-[92vh] max-w-[calc(100%-1rem)] gap-3 overflow-hidden rounded-2xl border-amber-100 bg-amber-50/80 p-3 sm:h-[86vh] sm:max-w-6xl sm:p-4">
+      <DialogContent className="h-[92vh] max-w-[calc(100%-1rem)] gap-3 overflow-hidden rounded-lg border-amber-100 bg-amber-50/80 p-3 sm:h-[86vh] sm:max-w-6xl sm:p-4">
         <DialogHeader className="sr-only">
           <DialogTitle>Karnali Map Explorer</DialogTitle>
           <DialogDescription>
@@ -45,7 +45,7 @@ export function MapModal({
           </DialogDescription>
         </DialogHeader>
 
-        <div className="relative h-full min-h-0 overflow-hidden rounded-2xl bg-white">
+        <div className="relative h-full min-h-0 overflow-hidden rounded-lg bg-white">
           {open && (
             <ProviderMap
               providers={providers}
@@ -56,7 +56,7 @@ export function MapModal({
           )}
 
           {selectedProvider && (
-            <div className="absolute bottom-4 left-4 right-4 z-[500] rounded-2xl border border-white/80 bg-white/95 p-4 shadow-xl backdrop-blur md:left-auto md:w-[360px]">
+            <div className="absolute bottom-4 left-4 right-4 z-[500] rounded-lg border border-white/80 bg-white/95 p-4 shadow-xl backdrop-blur md:left-auto md:w-[360px]">
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary/80">

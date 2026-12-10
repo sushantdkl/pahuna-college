@@ -33,7 +33,7 @@ export function FormSuccess({
       role="status"
       aria-live="polite"
       className={cn(
-        "flex flex-col items-center text-center rounded-2xl bg-linear-to-br from-success/8 to-success/4 border border-success/20 p-10",
+        "flex flex-col items-center text-center rounded-lg bg-linear-to-br from-success/8 to-success/4 border border-success/20 p-10",
         className
       )}
     >

@@ -97,7 +97,7 @@ export default function LoginPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-emerald-950/85 via-stone-950/45 to-transparent" />
           <div className="relative z-10 flex h-full flex-col justify-between p-12 text-white">
             <Link href="/" className="flex w-fit items-center gap-3">
-              <Image src="/pahuna-icon.svg" alt="" width={42} height={42} className="rounded-2xl bg-white p-1" />
+              <Image src="/pahuna-icon.svg" alt="" width={42} height={42} className="rounded-lg bg-white p-1" />
               <span className="text-2xl font-black tracking-tight">PAHUNA</span>
             </Link>
             <div className="max-w-xl">
@@ -122,7 +122,7 @@ export default function LoginPage() {
 
             <form className="mt-8 space-y-5" onSubmit={handleSubmit}>
               {registeredMessage && status === "idle" ? (
-                <p className="rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
+                <p className="rounded-lg bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
                   {registeredMessage}
                 </p>
               ) : null}
@@ -136,7 +136,7 @@ export default function LoginPage() {
                     setEmail(event.target.value);
                     setStatus("idle");
                   }}
-                  className="w-full rounded-2xl border border-stone-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100"
+                  className="w-full rounded-lg border border-stone-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100"
                   placeholder="you@example.com"
                 />
               </Field>
@@ -163,7 +163,7 @@ export default function LoginPage() {
                       setPassword(event.target.value);
                       setStatus("idle");
                     }}
-                    className="w-full rounded-2xl border border-stone-200 bg-white px-4 py-3 pr-20 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100"
+                    className="w-full rounded-lg border border-stone-200 bg-white px-4 py-3 pr-20 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100"
                     placeholder="Enter your password"
                   />
                   <button
@@ -177,7 +177,7 @@ export default function LoginPage() {
               </Field>
 
               {message ? (
-                <p className={`rounded-2xl px-4 py-3 text-sm font-semibold ${status === "error" ? "bg-red-50 text-red-700" : "bg-emerald-50 text-emerald-800"}`}>
+                <p className={`rounded-lg px-4 py-3 text-sm font-semibold ${status === "error" ? "bg-red-50 text-red-700" : "bg-emerald-50 text-emerald-800"}`}>
                   {message}
                 </p>
               ) : null}
@@ -185,7 +185,7 @@ export default function LoginPage() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full rounded-2xl bg-emerald-700 px-5 py-3 text-sm font-black uppercase tracking-[0.16em] text-white shadow-lg shadow-emerald-800/15 transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-70"
+                className="w-full rounded-lg bg-emerald-700 px-5 py-3 text-sm font-black uppercase tracking-[0.16em] text-white shadow-lg shadow-emerald-800/15 transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-70"
               >
                 {isSubmitting ? "Signing in..." : "Sign in"}
               </button>

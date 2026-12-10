@@ -28,7 +28,7 @@ export function HotelMap({ stays }: { stays: StayCard[] }) {
     : surkhetCenter;
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-emerald-900/10 bg-white p-3 shadow-lg shadow-emerald-900/5">
+    <div className="overflow-hidden rounded-lg border border-emerald-900/10 bg-white p-3 shadow-lg shadow-emerald-900/5">
       <MapContainer center={center} zoom={mappedStays.length ? 12 : 11} scrollWheelZoom={false} className="h-[320px]">
         <TileLayer
           attribution="&copy; OpenStreetMap contributors"

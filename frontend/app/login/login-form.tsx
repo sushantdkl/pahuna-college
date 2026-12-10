@@ -71,7 +71,7 @@ export function LoginForm({ mode = "user" }: LoginFormProps) {
   }
 
   return (
-    <Card className="rounded-2xl border-emerald-900/10 shadow-lg shadow-emerald-950/5">
+    <Card className="rounded-lg border-emerald-900/10 shadow-lg shadow-emerald-950/5">
       <CardContent className="pt-6">
         <form onSubmit={handleSubmit} className="space-y-4">
           {adminError && (

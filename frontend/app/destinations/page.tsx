@@ -77,7 +77,7 @@ export default async function DestinationsPage() {
 
       <section className="py-16 lg:py-20">
         <Container>
-          <div className="rounded-2xl border border-border/70 bg-linear-to-br from-emerald-50 via-amber-50/70 to-background p-8 shadow-sm md:p-10">
+          <div className="rounded-lg border border-border/70 bg-linear-to-br from-emerald-50 via-amber-50/70 to-background p-8 shadow-sm md:p-10">
             <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <p className="text-sm font-medium uppercase tracking-wide text-primary">

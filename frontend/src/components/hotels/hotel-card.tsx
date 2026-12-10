@@ -93,11 +93,11 @@ export function HotelCard({
   return (
     <Card
       className={cn(
-        "group gap-0 overflow-hidden rounded-2xl border border-stone-200 bg-white py-0 transition-shadow duration-300 hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]",
+        "group gap-0 overflow-hidden rounded-lg border border-stone-200 bg-white py-0 transition-shadow duration-300 hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]",
         isActive && "border-emerald-700 ring-2 ring-emerald-700/20",
       )}
     >
-      <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+      <div className="relative aspect-[3/2] overflow-hidden bg-muted">
         <Image
           src={image}
           alt={`${name} listing image`}

@@ -149,7 +149,7 @@ export function ServiceCard({ service, compact = false }: ServiceCardProps) {
             </>
           ) : null}
           <div
-            className="relative flex h-16 w-16 items-center justify-center rounded-2xl bg-white/80 shadow-sm"
+            className="relative flex h-16 w-16 items-center justify-center rounded-lg bg-white/80 shadow-sm"
           >
             <Icon className={`h-8 w-8 ${image ? "text-emerald-700" : colors.text}`} />
           </div>

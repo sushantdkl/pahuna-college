@@ -21,7 +21,7 @@ export function TrainingCta({ variant = "gradient", className }: TrainingCtaProp
   const btnVariant = variant === "light" ? "default" : "secondary";
 
   return (
-    <div className={cn("rounded-2xl p-8 md:p-12 text-center", styles[variant], className)}>
+    <div className={cn("rounded-lg p-8 md:p-12 text-center", styles[variant], className)}>
       <div className="flex justify-center mb-5">
         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/20 dark:bg-white/10">
           <GraduationCap className="h-7 w-7" />

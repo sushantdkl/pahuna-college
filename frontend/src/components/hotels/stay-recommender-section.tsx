@@ -85,7 +85,7 @@ function RecommendationCard({
         <div className="relative flex min-h-45 items-end justify-between overflow-hidden bg-linear-to-br from-emerald-200 via-lime-100 to-amber-100 p-4 text-slate-950">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.75),transparent_44%),radial-gradient(circle_at_bottom_left,rgba(15,23,42,0.08),transparent_35%)]" />
           <div className="relative z-10">
-            <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-white/80 text-sm font-semibold shadow-sm backdrop-blur">
+            <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-lg bg-white/80 text-sm font-semibold shadow-sm backdrop-blur">
               {initials || recommendation.rank}
             </div>
             <Badge className="bg-emerald-900 text-white hover:bg-slate-950">
@@ -120,7 +120,7 @@ function RecommendationCard({
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2">
-            <div className="rounded-2xl border border-slate-200 bg-slate-50/80 p-3">
+            <div className="rounded-lg border border-slate-200 bg-slate-50/80 p-3">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
                 Price from
               </p>
@@ -130,7 +130,7 @@ function RecommendationCard({
                   : "Price on request"}
               </p>
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-slate-50/80 p-3">
+            <div className="rounded-lg border border-slate-200 bg-slate-50/80 p-3">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
                 Best fit
               </p>
@@ -151,7 +151,7 @@ function RecommendationCard({
           </div>
 
           {recommendation.missingInfoWarnings.length > 0 ? (
-            <div className="rounded-2xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+            <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
               {recommendation.missingInfoWarnings[0]}
             </div>
           ) : null}
@@ -256,7 +256,7 @@ export function StayRecommenderSection() {
   return (
     <>
       <section className="pt-12 lg:pt-16">
-        <div className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
+        <div className="rounded-lg border border-stone-200 bg-white p-6 sm:p-8">
           <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div className="space-y-4">
               <Badge className="w-fit rounded-full bg-emerald-100 px-3 py-1 text-emerald-800 hover:bg-emerald-100">
@@ -279,9 +279,9 @@ export function StayRecommenderSection() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-white/80 bg-emerald-900 p-5 text-white shadow-lg shadow-emerald-900/10">
+            <div className="rounded-lg border border-white/80 bg-emerald-900 p-5 text-white shadow-lg shadow-emerald-900/10">
               <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-white/10">
                   <Wand2 className="h-5 w-5" />
                 </div>
                 <div>
@@ -290,15 +290,15 @@ export function StayRecommenderSection() {
                 </div>
               </div>
               <div className="mt-5 space-y-3 text-sm text-white/70">
-                <div className="flex items-center justify-between rounded-2xl bg-white/5 px-4 py-3">
+                <div className="flex items-center justify-between rounded-lg bg-white/5 px-4 py-3">
                   <span>Suggested by route</span>
                   <ArrowRight className="h-4 w-4" />
                 </div>
-                <div className="flex items-center justify-between rounded-2xl bg-white/5 px-4 py-3">
+                <div className="flex items-center justify-between rounded-lg bg-white/5 px-4 py-3">
                   <span>Matched to budget</span>
                   <ArrowRight className="h-4 w-4" />
                 </div>
-                <div className="flex items-center justify-between rounded-2xl bg-white/5 px-4 py-3">
+                <div className="flex items-center justify-between rounded-lg bg-white/5 px-4 py-3">
                   <span>Sent to inquiry flow</span>
                   <ArrowRight className="h-4 w-4" />
                 </div>
@@ -522,7 +522,7 @@ export function StayRecommenderSection() {
                   </div>
 
                   {error ? (
-                    <div className="rounded-2xl border border-red-200 bg-red-50 p-3 text-sm text-red-800">
+                    <div className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">
                       {error}
                     </div>
                   ) : null}
@@ -543,9 +543,9 @@ export function StayRecommenderSection() {
             <div className="min-h-0 bg-slate-50/70">
               <ScrollArea className="h-full max-h-[90vh]">
                 <div className="space-y-6 p-6">
-                  <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
                     <div className="flex items-center gap-3">
-                      <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700">
+                      <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
                         <CalendarDays className="h-5 w-5" />
                       </div>
                       <div>
@@ -566,7 +566,7 @@ export function StayRecommenderSection() {
                             <CardContent className="space-y-4 p-5">
                               <div className="h-5 w-28 animate-pulse rounded-full bg-slate-200/90" />
                               <div className="h-7 w-3/4 animate-pulse rounded-full bg-slate-200/90" />
-                              <div className="h-16 animate-pulse rounded-2xl bg-slate-200/90" />
+                              <div className="h-16 animate-pulse rounded-lg bg-slate-200/90" />
                               <div className="flex gap-2">
                                 <div className="h-8 w-24 animate-pulse rounded-full bg-slate-200/90" />
                                 <div className="h-8 w-24 animate-pulse rounded-full bg-slate-200/90" />
@@ -588,7 +588,7 @@ export function StayRecommenderSection() {
                       </Card>
 
                       {result.warnings.length > 0 ? (
-                        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+                        <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
                           {result.warnings.join(" ")}
                         </div>
                       ) : null}
@@ -608,7 +608,7 @@ export function StayRecommenderSection() {
                   ) : (
                     <Card className="border-dashed border-slate-300 bg-white shadow-none">
                       <CardContent className="flex min-h-65 flex-col items-start justify-center gap-4 p-6 text-slate-600">
-                        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700">
+                        <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
                           <Sparkles className="h-5 w-5" />
                         </div>
                         <div>

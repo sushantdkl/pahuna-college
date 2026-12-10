@@ -275,7 +275,7 @@ export default async function ConsultingPage() {
             {/* Right — CTA card */}
             <Card className="bg-linear-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 border-2">
               <CardContent className="pt-8 pb-8 text-center space-y-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 mx-auto">
+                <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-primary/10 mx-auto">
                   <Briefcase className="h-7 w-7 text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold">{consultingCopy.discoveryCall.heading}</h3>

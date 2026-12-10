@@ -30,7 +30,7 @@ export function PahunaMap({
   zoom = ZOOM.city,
   children,
   className =
-    "w-full h-[300px] md:h-[400px] rounded-2xl border border-[#e5e7eb] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.10)] overflow-hidden",
+    "w-full h-[300px] md:h-[400px] rounded-lg border border-[#e5e7eb] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.10)] overflow-hidden",
   fallbackLabel = "Pahuna map",
 }: PahunaMapProps) {
   const centerArray: [number, number] = [center.lat, center.lng];

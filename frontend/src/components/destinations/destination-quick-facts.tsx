@@ -65,7 +65,7 @@ export function DestinationQuickFacts({ destination }: DestinationQuickFactsProp
         return (
           <div
             key={fact.label}
-            className="rounded-2xl border border-border/70 bg-card p-4 shadow-sm"
+            className="rounded-lg border border-border/70 bg-card p-4 shadow-sm"
           >
             <Icon className="mb-3 h-5 w-5 text-primary" />
             <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">

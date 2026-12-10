@@ -491,7 +491,7 @@ function HotelFormDialog({
 }) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/55 px-4 py-6">
-      <form onSubmit={onSubmit} className="max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl border border-white/80 bg-white p-6 shadow-2xl">
+      <form onSubmit={onSubmit} className="max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-lg border border-white/80 bg-white p-6 shadow-2xl">
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-700">Hotel form</p>
@@ -541,7 +541,7 @@ function ViewHotelDialog({ hotel, onClose }: { hotel: AdminHotel; onClose: () =>
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/55 px-4">
-      <section className="w-full max-w-2xl rounded-2xl bg-white p-6 shadow-2xl">
+      <section className="w-full max-w-2xl rounded-lg bg-white p-6 shadow-2xl">
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-700">{hotel.propertyType}</p>
@@ -566,7 +566,7 @@ function ViewHotelDialog({ hotel, onClose }: { hotel: AdminHotel; onClose: () =>
 function DeleteHotelDialog({ hotel, isDeleting, onCancel, onConfirm }: { hotel: AdminHotel; isDeleting: boolean; onCancel: () => void; onConfirm: () => void }) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/55 px-4">
-      <section className="w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl">
+      <section className="w-full max-w-md rounded-lg bg-white p-6 shadow-2xl">
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-red-600">Delete hotel</p>
         <h2 className="mt-3 text-2xl font-bold text-stone-950">Confirm deletion</h2>
         <p className="mt-3 text-sm leading-6 text-stone-600">This will delete <span className="font-bold">{hotel.name}</span> from admin hotel management.</p>

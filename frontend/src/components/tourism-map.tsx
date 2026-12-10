@@ -37,7 +37,7 @@ type NormalizedTourismMapMarker = {
 
 const Map = dynamic(() => import("@/components/maps/pahuna-map").then((mod) => mod.PahunaMap), {
   ssr: false,
-  loading: () => <div className="flex h-80 items-center justify-center rounded-2xl bg-muted text-sm text-muted-foreground">Loading map...</div>,
+  loading: () => <div className="flex h-80 items-center justify-center rounded-lg bg-muted text-sm text-muted-foreground">Loading map...</div>,
 });
 
 const Marker = dynamic(() => import("@/components/maps/pahuna-marker").then((mod) => mod.PahunaMarker), {
@@ -76,7 +76,7 @@ export function TourismMap({
 
   if (!normalizedMarkers.length) {
     return (
-      <div className={`${heightClass} flex items-center justify-center rounded-2xl border bg-muted/50 text-center`}>
+      <div className={`${heightClass} flex items-center justify-center rounded-lg border bg-muted/50 text-center`}>
         <div>
           <p className="font-semibold">{emptyTitle}</p>
           {emptyDescription ? <p className="mt-1 text-sm text-muted-foreground">{emptyDescription}</p> : null}
@@ -87,7 +87,7 @@ export function TourismMap({
 
   const first = normalizedMarkers[0];
   return (
-    <Map center={{ lat: first.lat, lng: first.lng }} className={`${heightClass} overflow-hidden rounded-2xl border bg-card`}>
+    <Map center={{ lat: first.lat, lng: first.lng }} className={`${heightClass} overflow-hidden rounded-lg border bg-card`}>
       {normalizedMarkers.map((marker) => (
         <Marker key={marker.id} title={marker.title} position={{ lat: marker.lat, lng: marker.lng }} category={marker.category}>
           <div className="max-w-52">
