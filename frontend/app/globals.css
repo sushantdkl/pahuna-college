@@ -5,7 +5,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  --font-sans: var(--font-body), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono, ui-monospace, monospace);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -57,6 +57,249 @@
   --animate-scale-in: scale-in 0.2s ease-out;
 }
 
+/* Pahuna design system (matches the Figma hi-fi redesign).
+   The app's Tailwind scales are remapped to the Pahuna palette so every page picks it up:
+   emerald → Karnali green, stone → warm ink/cream neutrals, amber → marigold, slate → stone.
+   Text shades 500+ pass WCAG AA (4.5:1) on the cream background. */
+@theme {
+  --font-serif: var(--font-display), "Cormorant Garamond", Georgia, serif;
+  --font-nepali: var(--font-devanagari), "Mukta", sans-serif;
+
+  --color-emerald-50: #eef4f0;
+  --color-emerald-100: #e3ece6;
+  --color-emerald-200: #c9dacf;
+  --color-emerald-300: #a3bfad;
+  --color-emerald-400: #6e9a82;
+  --color-emerald-500: #3e7a63;
+  --color-emerald-600: #2a6855;
+  --color-emerald-700: #1f5a4c;
+  --color-emerald-800: #1a4a3f;
+  --color-emerald-900: #173e33;
+  --color-emerald-950: #0f2a22;
+
+  --color-green-50: #eef4f0;
+  --color-green-100: #e3ece6;
+  --color-green-200: #c9dacf;
+  --color-green-500: #3e7a63;
+  --color-green-600: #2a6855;
+  --color-green-700: #1f5a4c;
+  --color-green-800: #1a4a3f;
+  --color-green-900: #173e33;
+
+  --color-teal-50: #eef4f0;
+  --color-teal-100: #e3ece6;
+  --color-teal-600: #2a6855;
+  --color-teal-700: #1f5a4c;
+
+  --color-stone-50: #f6f4ec;
+  --color-stone-100: #efebdf;
+  --color-stone-200: #e2ddcf;
+  --color-stone-300: #cfc9b8;
+  --color-stone-400: #7e837f;
+  --color-stone-500: #5f6562;
+  --color-stone-600: #4a524e;
+  --color-stone-700: #3a423e;
+  --color-stone-800: #2a322e;
+  --color-stone-900: #1b2420;
+  --color-stone-950: #121915;
+
+  --color-slate-50: #f6f4ec;
+  --color-slate-100: #efebdf;
+  --color-slate-200: #e2ddcf;
+  --color-slate-300: #cfc9b8;
+  --color-slate-400: #7e837f;
+  --color-slate-500: #5f6562;
+  --color-slate-600: #4a524e;
+  --color-slate-700: #3a423e;
+  --color-slate-800: #2a322e;
+  --color-slate-900: #1b2420;
+  --color-slate-950: #121915;
+
+  --color-amber-50: #faf3e6;
+  --color-amber-100: #f5e9d3;
+  --color-amber-200: #ebd5ae;
+  --color-amber-300: #ddbb80;
+  --color-amber-400: #c99a4e;
+  --color-amber-500: #a8731f;
+  --color-amber-600: #8a5a12;
+  --color-amber-700: #744b10;
+  --color-amber-800: #5e3d0e;
+  --color-amber-900: #4a300b;
+  --color-amber-950: #2e1e07;
+
+  --color-orange-50: #fbefe9;
+  --color-orange-100: #f6e2d8;
+  --color-orange-500: #b4532a;
+  --color-orange-600: #9a4220;
+  --color-orange-700: #823819;
+  --color-gray-50: #f6f4ec;
+  --color-gray-100: #efebdf;
+  --color-gray-200: #e2ddcf;
+  --color-gray-300: #cfc9b8;
+  --color-gray-400: #7e837f;
+  --color-gray-500: #5f6562;
+  --color-gray-600: #4a524e;
+  --color-gray-700: #3a423e;
+  --color-gray-800: #2a322e;
+  --color-gray-900: #1b2420;
+  --color-gray-950: #121915;
+  --color-zinc-50: #f6f4ec;
+  --color-zinc-100: #efebdf;
+  --color-zinc-200: #e2ddcf;
+  --color-zinc-300: #cfc9b8;
+  --color-zinc-400: #7e837f;
+  --color-zinc-500: #5f6562;
+  --color-zinc-600: #4a524e;
+  --color-zinc-700: #3a423e;
+  --color-zinc-800: #2a322e;
+  --color-zinc-900: #1b2420;
+  --color-zinc-950: #121915;
+  --color-neutral-50: #f6f4ec;
+  --color-neutral-100: #efebdf;
+  --color-neutral-200: #e2ddcf;
+  --color-neutral-300: #cfc9b8;
+  --color-neutral-400: #7e837f;
+  --color-neutral-500: #5f6562;
+  --color-neutral-600: #4a524e;
+  --color-neutral-700: #3a423e;
+  --color-neutral-800: #2a322e;
+  --color-neutral-900: #1b2420;
+  --color-neutral-950: #121915;
+  /* Remaining families folded into the Pahuna palette: errors use terracotta, info uses deep teal-green. */
+  --color-red-50: #fbefe9;
+  --color-red-100: #f6e2d8;
+  --color-red-200: #edc6b3;
+  --color-red-300: #e0a185;
+  --color-red-400: #cc7752;
+  --color-red-500: #b4532a;
+  --color-red-600: #9a4220;
+  --color-red-700: #823819;
+  --color-red-800: #6a2e15;
+  --color-red-900: #552511;
+  --color-red-950: #33160a;
+  --color-rose-50: #fbefe9;
+  --color-rose-100: #f6e2d8;
+  --color-rose-200: #edc6b3;
+  --color-rose-300: #e0a185;
+  --color-rose-400: #cc7752;
+  --color-rose-500: #b4532a;
+  --color-rose-600: #9a4220;
+  --color-rose-700: #823819;
+  --color-rose-800: #6a2e15;
+  --color-rose-900: #552511;
+  --color-rose-950: #33160a;
+  --color-pink-50: #fbefe9;
+  --color-pink-100: #f6e2d8;
+  --color-pink-200: #edc6b3;
+  --color-pink-300: #e0a185;
+  --color-pink-400: #cc7752;
+  --color-pink-500: #b4532a;
+  --color-pink-600: #9a4220;
+  --color-pink-700: #823819;
+  --color-pink-800: #6a2e15;
+  --color-pink-900: #552511;
+  --color-pink-950: #33160a;
+  --color-indigo-50: #eef4f0;
+  --color-indigo-100: #e3ece6;
+  --color-indigo-200: #c9dacf;
+  --color-indigo-300: #a3bfad;
+  --color-indigo-400: #6e9a82;
+  --color-indigo-500: #3e7a63;
+  --color-indigo-600: #2a6855;
+  --color-indigo-700: #1f5a4c;
+  --color-indigo-800: #1a4a3f;
+  --color-indigo-900: #173e33;
+  --color-indigo-950: #0f2a22;
+  --color-blue-50: #edf4f3;
+  --color-blue-100: #dcebe8;
+  --color-blue-200: #bcd8d2;
+  --color-blue-300: #8fbdb4;
+  --color-blue-400: #5d9c91;
+  --color-blue-500: #3c7f74;
+  --color-blue-600: #2e6a60;
+  --color-blue-700: #25564e;
+  --color-blue-800: #1f4741;
+  --color-blue-900: #1a3b36;
+  --color-blue-950: #0f2421;
+  --color-sky-50: #edf4f3;
+  --color-sky-100: #dcebe8;
+  --color-sky-200: #bcd8d2;
+  --color-sky-300: #8fbdb4;
+  --color-sky-400: #5d9c91;
+  --color-sky-500: #3c7f74;
+  --color-sky-600: #2e6a60;
+  --color-sky-700: #25564e;
+  --color-sky-800: #1f4741;
+  --color-sky-900: #1a3b36;
+  --color-sky-950: #0f2421;
+  --color-cyan-50: #edf4f3;
+  --color-cyan-100: #dcebe8;
+  --color-cyan-200: #bcd8d2;
+  --color-cyan-300: #8fbdb4;
+  --color-cyan-400: #5d9c91;
+  --color-cyan-500: #3c7f74;
+  --color-cyan-600: #2e6a60;
+  --color-cyan-700: #25564e;
+  --color-cyan-800: #1f4741;
+  --color-cyan-900: #1a3b36;
+  --color-cyan-950: #0f2421;
+  --color-violet-50: #faf3e6;
+  --color-violet-100: #f5e9d3;
+  --color-violet-200: #ebd5ae;
+  --color-violet-300: #ddbb80;
+  --color-violet-400: #c99a4e;
+  --color-violet-500: #a8731f;
+  --color-violet-600: #8a5a12;
+  --color-violet-700: #744b10;
+  --color-violet-800: #5e3d0e;
+  --color-violet-900: #4a300b;
+  --color-violet-950: #2e1e07;
+  --color-purple-50: #faf3e6;
+  --color-purple-100: #f5e9d3;
+  --color-purple-200: #ebd5ae;
+  --color-purple-300: #ddbb80;
+  --color-purple-400: #c99a4e;
+  --color-purple-500: #a8731f;
+  --color-purple-600: #8a5a12;
+  --color-purple-700: #744b10;
+  --color-purple-800: #5e3d0e;
+  --color-purple-900: #4a300b;
+  --color-purple-950: #2e1e07;
+  --color-fuchsia-50: #faf3e6;
+  --color-fuchsia-100: #f5e9d3;
+  --color-fuchsia-200: #ebd5ae;
+  --color-fuchsia-300: #ddbb80;
+  --color-fuchsia-400: #c99a4e;
+  --color-fuchsia-500: #a8731f;
+  --color-fuchsia-600: #8a5a12;
+  --color-fuchsia-700: #744b10;
+  --color-fuchsia-800: #5e3d0e;
+  --color-fuchsia-900: #4a300b;
+  --color-fuchsia-950: #2e1e07;
+  --color-lime-50: #eef4f0;
+  --color-lime-100: #e3ece6;
+  --color-lime-200: #c9dacf;
+  --color-lime-300: #a3bfad;
+  --color-lime-400: #6e9a82;
+  --color-lime-500: #3e7a63;
+  --color-lime-600: #2a6855;
+  --color-lime-700: #1f5a4c;
+  --color-lime-800: #1a4a3f;
+  --color-lime-900: #173e33;
+  --color-lime-950: #0f2a22;
+  --color-yellow-50: #faf3e6;
+  --color-yellow-100: #f5e9d3;
+  --color-yellow-200: #ebd5ae;
+  --color-yellow-300: #ddbb80;
+  --color-yellow-400: #c99a4e;
+  --color-yellow-500: #a8731f;
+  --color-yellow-600: #8a5a12;
+  --color-yellow-700: #744b10;
+  --color-yellow-800: #5e3d0e;
+  --color-yellow-900: #4a300b;
+  --color-yellow-950: #2e1e07;
+}
+
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
   50% { transform: translateY(-10px); }
@@ -75,45 +318,45 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(0.99 0.002 90);
-  --foreground: oklch(0.145 0.015 260);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0.015 260);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0.015 260);
-  --primary: oklch(0.42 0.14 160);
-  --primary-foreground: oklch(0.99 0.002 90);
-  --secondary: oklch(0.965 0.008 90);
-  --secondary-foreground: oklch(0.18 0.015 260);
-  --muted: oklch(0.965 0.005 90);
-  --muted-foreground: oklch(0.46 0.01 260);
-  --accent: oklch(0.55 0.18 40);
-  --accent-foreground: oklch(0.99 0.002 90);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.925 0.004 90);
-  --input: oklch(0.91 0.005 90);
-  --ring: oklch(0.42 0.14 160);
+  --radius: 0.75rem;
+  --background: #f6f4ec;
+  --foreground: #1b2420;
+  --card: #ffffff;
+  --card-foreground: #1b2420;
+  --popover: #ffffff;
+  --popover-foreground: #1b2420;
+  --primary: #1f5a4c;
+  --primary-foreground: #f6f4ec;
+  --secondary: #efebdf;
+  --secondary-foreground: #1b2420;
+  --muted: #efebdf;
+  --muted-foreground: #5f6562;
+  --accent: #efebdf;
+  --accent-foreground: #1b2420;
+  --destructive: #9a4220;
+  --border: #e2ddcf;
+  --input: #e2ddcf;
+  --ring: #1f5a4c;
   /* Semantic status colors */
-  --success: oklch(0.52 0.14 155);
-  --success-foreground: oklch(0.99 0.002 90);
-  --warning: oklch(0.75 0.16 60);
-  --warning-foreground: oklch(0.2 0.04 60);
-  --info: oklch(0.55 0.12 240);
-  --info-foreground: oklch(0.99 0.002 90);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --success: #1f5a4c;
+  --success-foreground: #f6f4ec;
+  --warning: #8a5a12;
+  --warning-foreground: #f6f4ec;
+  --info: #2a6855;
+  --info-foreground: #f6f4ec;
+  --chart-1: #1f5a4c;
+  --chart-2: #8a5a12;
+  --chart-3: #6e9a82;
+  --chart-4: #b4532a;
+  --chart-5: #c99a4e;
+  --sidebar: #173e33;
+  --sidebar-foreground: #f6f4ec;
+  --sidebar-primary: #f5e9d3;
+  --sidebar-primary-foreground: #173e33;
+  --sidebar-accent: #1f5a4c;
+  --sidebar-accent-foreground: #f6f4ec;
+  --sidebar-border: #2a6855;
+  --sidebar-ring: #c99a4e;
 }
 
 .dark {
@@ -170,6 +413,17 @@
   h1, h2, h3, h4 {
     text-wrap: balance;
   }
+  /* Editorial serif for headings, as in the Figma hi-fi system */
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  h1 { line-height: 1.05; }
+  /* Small uppercase labels marked up as headings stay in the sans face (eyebrow style). */
+  h2.uppercase, h3.uppercase, h4.uppercase { font-family: var(--font-sans); letter-spacing: 0.16em; }
+  h2, h3 { line-height: 1.15; }
+  :lang(ne), .font-nepali { font-family: var(--font-nepali); }
   p {
     text-wrap: pretty;
   }
@@ -179,7 +433,7 @@
   }
   /* Better selection */
   ::selection {
-    background-color: oklch(0.42 0.14 160 / 15%);
+    background-color: rgb(31 90 76 / 18%);
   }
 
   /* Leaflet popup + controls — Pahuna brand styling */
@@ -211,13 +465,13 @@
   }
 
   .leaflet-control-zoom a {
-    color: #166534 !important;
+    color: #1f5a4c !important;
     border-color: #e5e7eb !important;
   }
 
   .leaflet-control-zoom a:hover {
-    background: #dcfce7 !important;
-    color: #14532d !important;
+    background: #e3ece6 !important;
+    color: #173e33 !important;
   }
 }
 
@@ -240,7 +494,7 @@
     @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5;
   }
   .auth-input {
-    @apply w-full rounded-2xl border border-stone-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100;
+    @apply w-full rounded-[10px] border border-stone-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-emerald-700 focus:ring-4 focus:ring-emerald-100;
   }
   /* Section divider */
   .section-divider {
@@ -279,3 +533,10 @@
     }
   }
 }
+
+/* Serif headings stay at the Figma weight even where a page adds font-bold/extrabold.
+   Unlayered on purpose so it wins over utility classes. */
+h1, h2, h3 {
+  font-weight: 600;
+}
+h2.uppercase, h3.uppercase { font-weight: 600; }

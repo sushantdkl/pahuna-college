@@ -344,7 +344,7 @@ export default async function TripPlannerPage() {
         </Container>
       </section>
 
-      <section className="py-16 bg-linear-to-br from-slate-950 via-slate-900 to-emerald-950 text-white">
+      <section className="py-16 bg-emerald-900 text-white">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold">Need a human-reviewed Karnali plan?</h2>

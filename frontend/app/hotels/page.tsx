@@ -99,8 +99,7 @@ export default async function HotelsPage() {
       </section>
 
       {/* ── NEWSLETTER ── */}
-      <section className="py-20 bg-linear-to-br from-slate-950 via-slate-900 to-indigo-950 text-white relative overflow-hidden">
-        <div className="absolute -top-10 right-0 h-72 w-72 rounded-full bg-white/4 blur-3xl" />
+      <section className="py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             <div>

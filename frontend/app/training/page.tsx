@@ -73,27 +73,24 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HERO — Dark premium feel */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="relative bg-linear-to-br from-gray-900 via-gray-800 to-primary/30 text-white py-28 lg:py-32 overflow-hidden">
-        <div className="absolute top-10 right-10 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-10 left-10 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-primary/[0.04] rounded-full blur-3xl" />
+      <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-24 lg:py-28 overflow-hidden">
 
         <Container className="relative z-10">
           <div className="max-w-3xl">
             <Badge
               variant="secondary"
-              className="mb-4 bg-white/10 text-white border-white/20 backdrop-blur-sm"
+              className="mb-4 bg-white text-stone-900 border-stone-200 backdrop-blur-sm"
             >
               <GraduationCap className="mr-1.5 h-3.5 w-3.5" /> Pahuna
               Training Academy
             </Badge>
 
-            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.08]">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.08] text-emerald-900">
               Launch Your{" "}
               <span className="text-primary">Hospitality Career</span>
             </h1>
 
-            <p className="mt-5 text-lg text-white/60 max-w-2xl leading-relaxed">
+            <p className="mt-5 text-lg text-stone-600 max-w-2xl leading-relaxed">
               {trainingCopy.hero.description}
             </p>
 
@@ -102,12 +99,12 @@ export default async function TrainingPage() {
               {trustBadges.map((badge) => (
                 <div
                   key={badge.label}
-                  className="flex items-start gap-3 rounded-lg bg-white/5 border border-white/10 p-3"
+                  className="flex items-start gap-3 rounded-lg bg-white border border-stone-200 p-3"
                 >
                   <badge.icon className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                   <div>
                     <p className="text-sm font-medium">{badge.label}</p>
-                    <p className="text-xs text-white/60">{badge.desc}</p>
+                    <p className="text-xs text-stone-600">{badge.desc}</p>
                   </div>
                 </div>
               ))}
@@ -123,7 +120,7 @@ export default async function TrainingPage() {
                 asChild
                 variant="outline"
                 size="lg"
-                  className="border-white/70 bg-transparent text-white hover:bg-white hover:text-primary"
+                  className=""
               >
                 <a href="#enroll">Enroll Now</a>
               </Button>

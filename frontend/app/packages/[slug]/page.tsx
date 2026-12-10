@@ -329,8 +329,7 @@ export default async function PackageDetailPage({
       )}
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-linear-to-br from-slate-950 via-slate-900 to-indigo-950 text-white relative overflow-hidden">
-        <div className="absolute top-10 right-10 w-56 h-56 bg-white/5 rounded-full blur-3xl" />
+      <section className="py-16 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold mb-3">Book This Package</h2>

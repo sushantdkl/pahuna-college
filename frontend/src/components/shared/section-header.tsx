@@ -33,32 +33,26 @@ export function SectionHeader({
       {eyebrow && (
         <p
           className={cn(
-            "text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-3",
-            align === "center" && "mx-auto"
+            "mb-3 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-amber-600",
+            align === "center" && "justify-center"
           )}
         >
+          <span aria-hidden="true" className="h-px w-7 bg-amber-600" />
           {eyebrow}
         </p>
       )}
       <h2
         className={cn(
-          "text-3xl font-bold tracking-tight sm:text-4xl lg:text-[2.5rem]",
+          "text-3xl text-emerald-900 sm:text-4xl lg:text-[2.75rem]",
           align === "center" && "mx-auto max-w-2xl"
         )}
       >
         {title}
       </h2>
-      {/* Decorative accent line */}
-      <div
-        className={cn(
-          "mt-4 h-1 w-12 rounded-full bg-primary/80",
-          align === "center" && "mx-auto"
-        )}
-      />
       {subtitle && (
         <p
           className={cn(
-            "mt-4 text-lg leading-relaxed text-muted-foreground",
+            "mt-4 text-base leading-7 text-stone-600 sm:text-lg",
             align === "center" && "mx-auto max-w-2xl"
           )}
         >
@@ -72,7 +66,7 @@ export function SectionHeader({
             className="group inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline underline-offset-4 transition-colors"
           >
             {action.label}
-            <span className="transition-transform group-hover:translate-x-0.5">{"->"}</span>
+            <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
           </Link>
         </div>
       )}
