@@ -246,7 +246,7 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* ── FEATURES ── */}
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="What's Included"
@@ -280,7 +280,7 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* ── DELIVERABLES ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title="What You'll Receive"
@@ -317,7 +317,7 @@ export default async function ServiceDetailPage({
 
       {/* ── CASE STUDIES ── */}
       {relatedCases.length > 0 && (
-        <section className="py-20">
+        <section className="py-16 lg:py-20">
           <Container>
             <SectionHeader
               title="Results in Action"
@@ -342,7 +342,7 @@ export default async function ServiceDetailPage({
 
       {/* ── TESTIMONIALS ── */}
       {relatedTestimonials.length > 0 && (
-        <section className="py-16 bg-muted/30">
+        <section className="py-16 lg:py-20 bg-muted/30">
           <Container>
             <SectionHeader
               title="Client Feedback"
@@ -358,7 +358,7 @@ export default async function ServiceDetailPage({
       )}
 
       {/* ── OTHER SERVICES ── */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Explore Other Services"

@@ -169,7 +169,7 @@ export default async function PackageDetailPage({
       </section>
 
       {/* ── HIGHLIGHTS + COST SPLIT ── */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Highlights */}
@@ -242,7 +242,7 @@ export default async function PackageDetailPage({
       </section>
 
       {/* ── DAY-BY-DAY ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <h2 className="text-3xl font-bold tracking-tight mb-10">
             Day-by-Day Plan
@@ -311,7 +311,7 @@ export default async function PackageDetailPage({
 
       {/* ── RELATED PACKAGES ── */}
       {relatedPackages.length > 0 && (
-        <section className="py-16">
+        <section className="py-16 lg:py-20">
           <Container>
             <h2 className="text-2xl font-bold tracking-tight mb-2">
               Other {tierLabel} Packages
@@ -329,7 +329,7 @@ export default async function PackageDetailPage({
       )}
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-emerald-900 text-white relative overflow-hidden">
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold mb-3">Book This Package</h2>

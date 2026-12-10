@@ -273,7 +273,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-10 lg:py-14">
+      <section className="py-10 lg:py-20">
         <Container>
           <div className="mb-5 flex items-end justify-between gap-4">
             <div>
@@ -288,7 +288,7 @@ export default async function HomePage() {
               <Link
                 key={title}
                 href={href}
-                className="group rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-md"
+                className="group rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
               >
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Icon className="h-5 w-5" />
@@ -301,7 +301,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-linear-to-br from-amber-50 via-white to-emerald-50 py-16 lg:py-24">
+      <section className="bg-linear-to-br from-amber-50 via-white to-emerald-50 py-16 lg:py-20">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
@@ -321,7 +321,7 @@ export default async function HomePage() {
                   <Link
                     key={title}
                     href={href}
-                    className="group rounded-2xl border border-emerald-100 bg-white/85 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-md"
+                    className="group rounded-2xl border border-emerald-100 bg-white/85 p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
                   >
                     <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
                       <Icon className="h-4 w-4" />
@@ -355,7 +355,7 @@ export default async function HomePage() {
             </div>
 
             <div className="space-y-4">
-              <div className="relative overflow-hidden rounded-3xl border bg-white shadow-sm">
+              <div className="relative overflow-hidden rounded-2xl border bg-white shadow-sm">
                 <div className="relative aspect-[16/10]">
                   <Image
                     src={assets.hero.surkhet}
@@ -378,7 +378,7 @@ export default async function HomePage() {
                   <Link
                     key={card.title}
                     href={card.href}
-                    className="group overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-lg"
                   >
                     <div className="relative aspect-[4/3] bg-muted">
                       <Image
@@ -401,7 +401,7 @@ export default async function HomePage() {
                   <Link
                     key={place.name}
                     href="/explore"
-                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-md"
                   >
                     <div className="relative aspect-[5/4]">
                       <Image
@@ -433,7 +433,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Stays"
@@ -473,7 +473,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-muted/30 py-16 lg:py-24">
+      <section className="bg-muted/30 py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Food & Cafes"
@@ -506,7 +506,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Destinations"
@@ -520,7 +520,7 @@ export default async function HomePage() {
               <Link
                 key={destination.slug}
                 href={`/destinations/${destination.slug}`}
-                className="group overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-lg"
               >
                 <div className="relative aspect-[4/5] bg-muted">
                   <Image
@@ -551,7 +551,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-emerald-900 py-16 text-white lg:py-24">
+      <section className="bg-emerald-900 py-16 text-white lg:py-20">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
@@ -571,7 +571,7 @@ export default async function HomePage() {
                 </Link>
               </Button>
             </div>
-            <div className="rounded-3xl border border-white/12 bg-white/10 p-5 backdrop-blur">
+            <div className="rounded-2xl border border-white/12 bg-white/10 p-5 backdrop-blur">
               <div className="grid gap-3 sm:grid-cols-5">
                 {tripPlannerFields.map((field) => (
                   <div key={field} className="rounded-2xl bg-white/10 p-3">
@@ -594,7 +594,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Routes & Cost"
@@ -605,7 +605,7 @@ export default async function HomePage() {
           />
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
             {routeCards.map((item) => (
-              <Card key={item.route} className="rounded-3xl border-emerald-100 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+              <Card key={item.route} className="rounded-2xl border-emerald-100 shadow-sm transition hover:shadow-md">
                 <CardContent className="p-5">
                   <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
                     <Route className="h-5 w-5" />
@@ -630,9 +630,9 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
-          <div className="overflow-hidden rounded-3xl bg-linear-to-br from-primary via-emerald-800 to-slate-950 p-6 text-white sm:p-10">
+          <div className="overflow-hidden rounded-2xl bg-linear-to-br from-primary via-emerald-800 to-slate-950 p-6 text-white sm:p-10">
             <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <Badge className="mb-4 bg-white/15 text-white hover:bg-white/15">
@@ -694,7 +694,7 @@ function SectionIntro({
 
 function EmptyDiscoveryCard({ title, href }: { title: string; href: string }) {
   return (
-    <div className="rounded-3xl border border-dashed bg-muted/30 p-8 text-center">
+    <div className="rounded-2xl border border-dashed bg-muted/30 p-8 text-center">
       <p className="font-semibold">{title}</p>
       <p className="mt-2 text-sm text-muted-foreground">Some public listings are pending physical verification.</p>
       <Button asChild className="mt-4" variant="outline">

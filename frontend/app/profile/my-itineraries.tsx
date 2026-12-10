@@ -78,7 +78,7 @@ export function MyItineraries() {
         {loading ? <p className="py-8 text-center text-sm font-semibold text-stone-500">Loading your itineraries...</p> : itineraries.length ? (
           <div className="grid gap-4 lg:grid-cols-2">
             {itineraries.map((itinerary) => (
-              <article key={itinerary._id} className="rounded-[24px] border border-emerald-900/10 bg-[#fffaf0] p-5">
+              <article key={itinerary._id} className="rounded-2xl border border-emerald-900/10 bg-white p-5">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="text-xs font-black uppercase tracking-[0.14em] text-emerald-700">{referenceName(itinerary.destinationId)}</p>

@@ -161,7 +161,7 @@ export function CourseCard({ course, compact = false }: CourseCardProps) {
 
   // -- Full Featured Card (horizontal layout for featured section) --
   return (
-    <Card className={`overflow-hidden border ${colors.border} hover:shadow-xl transition-all duration-300 group`}>
+    <Card className={`overflow-hidden border ${colors.border} hover:shadow-md transition-all duration-300 group`}>
       <div className="grid grid-cols-1 md:grid-cols-[280px_1fr]">
         {/* Left panel */}
         <div className={`${colors.bg} relative min-h-[240px] overflow-hidden p-6 flex flex-col items-center justify-center text-center`}>

@@ -62,7 +62,7 @@ export default async function ExperiencesPage() {
       </section>
 
       {/* ── EXPERIENCES GRID ── */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           {experiences.length > 0 ? (
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -107,7 +107,7 @@ export default async function ExperiencesPage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-emerald-900 text-white relative overflow-hidden">
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold mb-3">Want a Customized Experience?</h2>

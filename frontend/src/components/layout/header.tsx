@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, ChevronDown, LogOut, Settings, UserRound, CalendarCheck, LayoutDashboard, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -24,6 +25,8 @@ import { useAuth } from "@/context/AuthContext";
 
 export function Header() {
   const { user, loading, logout } = useAuth();
+  const pathname = usePathname() || "/";
+  const isActive = (href?: string) => !!href && (href === "/" ? pathname === "/" : pathname.startsWith(href));
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const initials = (user?.fullName || user?.email || "User")
@@ -37,9 +40,9 @@ export function Header() {
   const navLabel = (item: { label?: string; title?: string }) => item.label || item.title || "";
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/30 bg-background/80 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 isolate z-[100] w-full border-b border-stone-200 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/85">
       <Container>
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-[72px] items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
             <Image
@@ -90,7 +93,7 @@ export function Header() {
                         setOpenDropdown(openDropdown === key ? null : key);
                       }
                     }}
-                    className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-accent/50">
+                    className="flex items-center gap-1 px-3 py-2 text-sm font-medium text-stone-600 transition-colors hover:text-emerald-900">
                     {label}
                     <ChevronDown className="h-3.5 w-3.5 transition-transform duration-200" style={{
                       transform: openDropdown === key ? 'rotate(180deg)' : 'rotate(0deg)'
@@ -129,7 +132,8 @@ export function Header() {
                 <Link
                   key={key}
                   href={item.href}
-                  className="rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-accent/50"
+                  aria-current={isActive(item.href) ? "page" : undefined}
+                  className={`px-3 py-2 text-sm font-medium underline-offset-[10px] decoration-2 transition-colors hover:text-emerald-900 ${isActive(item.href) ? "text-emerald-900 underline decoration-emerald-700" : "text-stone-600"}`}
                 >
                   {label}
                 </Link>
@@ -153,8 +157,8 @@ export function Header() {
                 <Link href="/login">Login</Link>
               </Button>
             )}
-            <Button asChild size="sm" className="hidden sm:inline-flex shadow-sm">
-              <Link href="/contact">Get in Touch</Link>
+            <Button asChild size="sm" className="hidden sm:inline-flex">
+              <Link href="/trip-planner">Plan a trip</Link>
             </Button>
 
             {/* Mobile Menu */}

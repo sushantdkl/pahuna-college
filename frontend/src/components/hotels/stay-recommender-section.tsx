@@ -88,7 +88,7 @@ function RecommendationCard({
             <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-white/80 text-sm font-semibold shadow-sm backdrop-blur">
               {initials || recommendation.rank}
             </div>
-            <Badge className="bg-slate-950 text-white hover:bg-slate-950">
+            <Badge className="bg-emerald-900 text-white hover:bg-slate-950">
               #{recommendation.rank}
             </Badge>
           </div>
@@ -279,7 +279,7 @@ export function StayRecommenderSection() {
               </div>
             </div>
 
-            <div className="rounded-3xl border border-white/80 bg-slate-950 p-5 text-white shadow-lg shadow-slate-950/10">
+            <div className="rounded-2xl border border-white/80 bg-emerald-900 p-5 text-white shadow-lg shadow-emerald-900/10">
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10">
                   <Wand2 className="h-5 w-5" />
@@ -543,7 +543,7 @@ export function StayRecommenderSection() {
             <div className="min-h-0 bg-slate-50/70">
               <ScrollArea className="h-full max-h-[90vh]">
                 <div className="space-y-6 p-6">
-                  <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                     <div className="flex items-center gap-3">
                       <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700">
                         <CalendarDays className="h-5 w-5" />
@@ -588,7 +588,7 @@ export function StayRecommenderSection() {
                       </Card>
 
                       {result.warnings.length > 0 ? (
-                        <div className="rounded-3xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+                        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
                           {result.warnings.join(" ")}
                         </div>
                       ) : null}

@@ -139,7 +139,7 @@ export default async function HotelDetailPage({
         </Container>
       </section>
 
-      <section className="py-12">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-10 lg:grid-cols-3">
             <div className="space-y-8 lg:col-span-2">
@@ -507,7 +507,7 @@ export default async function HotelDetailPage({
       </section>
 
       {relatedProviders.length > 0 && (
-        <section className="bg-muted/30 py-16">
+        <section className="bg-muted/30 py-16 lg:py-20">
           <Container>
             <SectionHeader
               title="Related Stays & Services"

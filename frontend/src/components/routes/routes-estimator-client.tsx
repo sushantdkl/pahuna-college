@@ -106,7 +106,7 @@ export function RoutesEstimatorClient({
 
   return (
     <div className="space-y-12">
-      <section id="route-builder" className="rounded-3xl border border-border/70 bg-card p-5 shadow-sm md:p-8">
+      <section id="route-builder" className="rounded-2xl border border-border/70 bg-card p-5 shadow-sm md:p-8">
         <div className="mb-8 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-sm font-medium uppercase tracking-wide text-primary">
@@ -161,7 +161,7 @@ export function RoutesEstimatorClient({
               />
             ))
           ) : (
-            <div className="rounded-3xl border border-dashed border-border bg-muted/30 p-8">
+            <div className="rounded-2xl border border-dashed border-border bg-muted/30 p-8">
               <div className="flex flex-col gap-4 md:flex-row md:items-start">
                 <AlertTriangle className="h-8 w-8 shrink-0 text-primary" />
                 <div>
@@ -208,7 +208,7 @@ export function RoutesEstimatorClient({
         </div>
       </section>
 
-      <div className="rounded-3xl border border-amber-200 bg-amber-50/70 p-5 text-sm leading-relaxed text-amber-950 shadow-sm">
+      <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-5 text-sm leading-relaxed text-amber-950 shadow-sm">
         <div className="flex gap-3">
           <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0" />
           <p>
@@ -268,7 +268,7 @@ function RouteOptionPanel({
   const plannerHref = `/trip-planner?from=${encodeURIComponent(option.from)}&to=${encodeURIComponent(option.to)}&style=${encodeURIComponent(travelStyle)}&group=${encodeURIComponent(groupType)}`;
 
   return (
-    <article className="overflow-hidden rounded-3xl border border-border/70 bg-background shadow-sm">
+    <article className="overflow-hidden rounded-2xl border border-border/70 bg-background shadow-sm">
       <div className="border-b border-border/70 bg-linear-to-r from-emerald-50 via-amber-50/70 to-background p-5 md:p-6">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
           <div>
@@ -376,7 +376,7 @@ function FeaturedRouteCard({
   const image = getImageOrPlaceholder(ROUTE_IMAGES[option.id], "route");
 
   return (
-    <article className="overflow-hidden rounded-3xl border border-border/70 bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
+    <article className="overflow-hidden rounded-2xl border border-border/70 bg-card shadow-sm transition-all hover:shadow-lg">
       <div className="relative aspect-[16/10] bg-muted">
         <Image
           src={image}

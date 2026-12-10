@@ -70,7 +70,7 @@ export function AdminPreviewToolbar({ enabled }: AdminPreviewToolbarProps) {
   }
 
   return (
-    <div className="sticky top-0 z-[60] border-b border-emerald-900/10 bg-[#fffdf7]/95 px-3 py-2 text-stone-900 shadow-sm backdrop-blur">
+    <div className="sticky top-0 z-[60] border-b border-emerald-900/10 bg-white/95 px-3 py-2 text-stone-900 shadow-sm backdrop-blur">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-2 text-xs font-black">
         <span className="rounded-full bg-emerald-700 px-3 py-1.5 uppercase tracking-[0.18em] text-white">
           Admin Preview

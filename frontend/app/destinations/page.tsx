@@ -43,7 +43,7 @@ export default async function DestinationsPage() {
       </PageHero>
 
       {featuredDestinations.length > 0 && (
-        <section className="py-16">
+        <section className="py-16 lg:py-20">
           <Container>
             <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
@@ -69,15 +69,15 @@ export default async function DestinationsPage() {
         </section>
       )}
 
-      <section className="bg-muted/30 py-16">
+      <section className="bg-muted/30 py-16 lg:py-20">
         <Container>
           <DestinationsExplorer destinations={destinations} />
         </Container>
       </section>
 
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
-          <div className="rounded-3xl border border-border/70 bg-linear-to-br from-emerald-50 via-amber-50/70 to-background p-8 shadow-sm md:p-10">
+          <div className="rounded-2xl border border-border/70 bg-linear-to-br from-emerald-50 via-amber-50/70 to-background p-8 shadow-sm md:p-10">
             <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <p className="text-sm font-medium uppercase tracking-wide text-primary">

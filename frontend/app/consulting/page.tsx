@@ -161,7 +161,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* WHO WE SERVE                                                       */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-14 border-b">
+      <section className="py-16 lg:py-20 border-b">
         <Container>
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-muted-foreground">
             <span className="font-semibold text-foreground">We serve:</span>
@@ -178,7 +178,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* SERVICE CATEGORIES                                                 */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title={consultingCopy.services.title}
@@ -214,7 +214,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* CASE STUDIES                                                        */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title={consultingCopy.caseStudies.title}
@@ -231,7 +231,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* TESTIMONIALS                                                        */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-20 bg-muted/20">
+      <section className="py-16 lg:py-20 bg-muted/20">
         <Container>
           <SectionHeader
             title={consultingCopy.testimonials.title}
@@ -248,7 +248,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* WHY CHOOSE US                                                       */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <section className="py-32">
+    <section className="py-16 lg:py-20">
       <Container>
         <div className="mx-auto max-w-md text-center">
           <p className="text-8xl font-bold text-primary/20 leading-none">

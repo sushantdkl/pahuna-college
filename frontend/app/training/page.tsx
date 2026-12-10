@@ -73,7 +73,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HERO — Dark premium feel */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-24 lg:py-28 overflow-hidden">
+      <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-16 lg:py-20 overflow-hidden">
 
         <Container className="relative z-10">
           <div className="max-w-3xl">
@@ -153,7 +153,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* WHY TRAIN WITH US */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title={trainingCopy.whyTrainWithUs.title}
@@ -192,7 +192,7 @@ export default async function TrainingPage() {
                 desc: "Competitive fees with installment options. Morning and afternoon batches for working students.",
               },
             ].map((item) => (
-              <Card key={item.title} className="border-0 shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
+              <Card key={item.title} className="border-0 shadow-sm transition-all duration-300 hover:shadow-lg">
                 <CardContent className="pt-6">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/8 mb-3">
                     <item.icon className="h-5 w-5 text-primary" />
@@ -227,7 +227,7 @@ export default async function TrainingPage() {
       {/* ALL COURSES GRID — Compact cards */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {otherCourses.length > 0 && (
-        <section className="py-24 bg-muted/30">
+        <section className="py-16 lg:py-20 bg-muted/30">
           <Container>
             <SectionHeader
               title={trainingCopy.morePrograms.title}
@@ -245,7 +245,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HOW ENROLLMENT WORKS */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_400px] gap-12">
             <div>
@@ -304,7 +304,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* STUDENT SUCCESS STORIES */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title={trainingCopy.studentStories.title}
@@ -321,7 +321,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* FAQ */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-3xl">
             <SectionHeader
@@ -355,7 +355,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* BOTTOM CTA */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <TrainingCta variant="dark" />
         </Container>

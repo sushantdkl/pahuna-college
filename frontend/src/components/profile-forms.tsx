@@ -183,7 +183,7 @@ export function ProfileSettingsPanel({
   return (
     <div className="space-y-6">
       {section === "all" || section === "profile" ? (
-      <section id="profile-settings" className="rounded-[28px] border border-emerald-900/10 bg-white p-5 shadow-lg shadow-emerald-900/5 sm:p-7">
+      <section id="profile-settings" className="rounded-2xl border border-emerald-900/10 bg-white p-5 shadow-lg shadow-emerald-900/5 sm:p-7">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-xs font-black uppercase tracking-[0.22em] text-emerald-700">Profile Settings</p>
@@ -213,7 +213,7 @@ export function ProfileSettingsPanel({
                 setIsDragging(false);
                 handleImageChange(event.dataTransfer.files?.[0] || null);
               }}
-              className={`rounded-3xl border border-dashed p-5 transition ${isDragging ? "border-emerald-500 bg-emerald-50" : "border-emerald-900/20 bg-stone-50"}`}
+              className={`rounded-2xl border border-dashed p-5 transition ${isDragging ? "border-emerald-500 bg-emerald-50" : "border-emerald-900/20 bg-stone-50"}`}
             >
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-start gap-3">
@@ -292,7 +292,7 @@ export function ProfileSettingsPanel({
       ) : null}
 
       {section === "all" || section === "security" ? (
-      <section id="password" className="rounded-[28px] border border-emerald-900/10 bg-white p-5 shadow-lg shadow-emerald-900/5 sm:p-7">
+      <section id="password" className="rounded-2xl border border-emerald-900/10 bg-white p-5 shadow-lg shadow-emerald-900/5 sm:p-7">
         <p className="text-xs font-black uppercase tracking-[0.22em] text-emerald-700">Security & Password</p>
         <h2 className="mt-2 text-2xl font-black text-stone-950">Change password</h2>
         <form className="mt-6 grid gap-4 lg:grid-cols-3" onSubmit={handlePasswordSubmit}>
@@ -303,7 +303,7 @@ export function ProfileSettingsPanel({
             {passwordStatus ? <p className="mb-4 rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">{passwordStatus}</p> : null}
             <button
               disabled={isSavingPassword}
-              className="rounded-full bg-stone-900 px-6 py-3 text-sm font-black text-white shadow-lg shadow-stone-900/10 transition hover:bg-stone-950 disabled:cursor-not-allowed disabled:opacity-60"
+              className="rounded-full bg-emerald-900 px-6 py-3 text-sm font-black text-white shadow-lg shadow-stone-900/10 transition hover:bg-stone-950 disabled:cursor-not-allowed disabled:opacity-60"
             >
               {isSavingPassword ? "Updating password..." : "Update Password"}
             </button>

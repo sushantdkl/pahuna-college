@@ -19,7 +19,7 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <section className="py-32">
+    <section className="py-16 lg:py-20">
       <Container>
         <div className="mx-auto max-w-md text-center">
           <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-destructive/10">

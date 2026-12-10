@@ -38,7 +38,7 @@ export default async function BlogPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-linear-to-br from-slate-100/80 via-indigo-50/40 to-background py-20">
+      <section className="relative bg-stone-100 border-b border-stone-200 py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <Badge variant="secondary" className="mb-4">
@@ -57,7 +57,7 @@ export default async function BlogPage() {
       </section>
 
       {/* Blog Grid */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {posts.map((post) => {

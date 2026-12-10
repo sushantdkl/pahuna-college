@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <section className="py-20">
+    <section className="py-16 lg:py-20">
       <Container>
         <div className="mx-auto max-w-3xl prose prose-neutral">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">

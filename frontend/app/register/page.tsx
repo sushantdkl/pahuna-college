@@ -66,7 +66,7 @@ export default function RegisterPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8f1e4] text-stone-950">
+    <main className="min-h-screen bg-stone-100 text-stone-950">
       <div className="grid min-h-screen lg:grid-cols-[0.92fr_1.08fr]">
         <section className="flex items-center justify-center px-4 py-10 sm:px-6">
           <div className="w-full max-w-lg rounded-[32px] border border-emerald-900/10 bg-white p-6 shadow-2xl shadow-emerald-900/10 sm:p-8">

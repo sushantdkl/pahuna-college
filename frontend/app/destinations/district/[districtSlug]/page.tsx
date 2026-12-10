@@ -79,7 +79,7 @@ export default async function DistrictDestinationPage({
         </div>
       </PageHero>
 
-      <section className="py-14">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[1fr_24rem]">
             <DistrictDestinationSection
@@ -88,7 +88,7 @@ export default async function DistrictDestinationPage({
             />
 
             <aside className="space-y-6">
-              <div className="rounded-3xl border border-border/70 bg-card p-6 shadow-sm">
+              <div className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm">
                 <div className="mb-4 flex items-center gap-3">
                   <div className="rounded-2xl bg-primary/10 p-3 text-primary">
                     <Compass className="h-5 w-5" />
@@ -111,7 +111,7 @@ export default async function DistrictDestinationPage({
                 </div>
               </div>
 
-              <div className="rounded-3xl border border-primary/20 bg-primary/5 p-6">
+              <div className="rounded-2xl border border-primary/20 bg-primary/5 p-6">
                 <Badge variant="secondary" className="mb-3">
                   Planning status
                 </Badge>
@@ -128,7 +128,7 @@ export default async function DistrictDestinationPage({
         </Container>
       </section>
 
-      <section className="bg-muted/30 py-14">
+      <section className="bg-muted/30 py-16 lg:py-20">
         <Container>
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -172,7 +172,7 @@ export default async function DistrictDestinationPage({
               ))}
             </div>
           ) : (
-            <div className="rounded-3xl border border-dashed border-border bg-card p-8 text-center text-muted-foreground">
+            <div className="rounded-2xl border border-dashed border-border bg-card p-8 text-center text-muted-foreground">
               Nearby stays and services are being verified by Pahuna.
             </div>
           )}

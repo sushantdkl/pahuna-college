@@ -4,7 +4,7 @@ import { consultingProcess } from "@/lib/services";
 
 export function ProcessTimeline() {
   return (
-    <section className="py-16 bg-muted/30">
+    <section className="py-16 lg:py-20 bg-muted/30">
       <Container>
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight">

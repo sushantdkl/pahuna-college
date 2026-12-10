@@ -86,11 +86,11 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
         </Container>
       </section>
 
-      <section className="py-12">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[1fr_24rem]">
             <div className="space-y-8">
-              <div className="relative aspect-video overflow-hidden rounded-3xl bg-muted">
+              <div className="relative aspect-video overflow-hidden rounded-2xl bg-muted">
                 <Image
                   src={image}
                   alt={provider.name}
@@ -149,7 +149,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
                 ))}
               </div>
 
-              <div className="rounded-3xl border bg-white p-6 shadow-sm">
+              <div className="rounded-2xl border bg-white p-6 shadow-sm">
                 <h2 className="text-2xl font-bold tracking-tight">About this food place</h2>
                 <p className="mt-4 leading-7 text-muted-foreground">
                   {provider.longDescription ?? provider.shortDescription}
@@ -174,7 +174,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
             </div>
 
             <aside className="space-y-6">
-              <Card className="sticky top-20 rounded-3xl">
+              <Card className="sticky top-20 rounded-2xl">
                 <CardContent className="p-6">
                   <h2 className="text-xl font-bold tracking-tight">Food inquiry</h2>
                   <p className="mt-2 text-sm leading-6 text-muted-foreground">
@@ -233,7 +233,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
       </section>
 
       {nearbyStays.length > 0 && (
-        <section className="bg-muted/30 py-14">
+        <section className="bg-muted/30 py-16 lg:py-20">
           <Container>
             <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
@@ -277,7 +277,7 @@ export default async function FoodDetailPage({ params }: FoodDetailPageProps) {
       )}
 
       {relatedFood.length > 0 && (
-        <section className="py-14">
+        <section className="py-16 lg:py-20">
           <Container>
             <div className="mb-8">
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">

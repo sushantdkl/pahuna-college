@@ -90,7 +90,7 @@ export default function LoginPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f8f1e4] text-stone-950">
+    <main className="min-h-screen bg-stone-100 text-stone-950">
       <div className="grid min-h-screen lg:grid-cols-[1.08fr_0.92fr]">
         <section className="relative hidden overflow-hidden lg:block">
           <Image src={images.hero} alt="Aakashe Tal landscape in Karnali" fill priority sizes="55vw" className="object-cover" />

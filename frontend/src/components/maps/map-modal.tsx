@@ -37,7 +37,7 @@ export function MapModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="h-[92vh] max-w-[calc(100%-1rem)] gap-3 overflow-hidden rounded-3xl border-amber-100 bg-amber-50/80 p-3 sm:h-[86vh] sm:max-w-6xl sm:p-4">
+      <DialogContent className="h-[92vh] max-w-[calc(100%-1rem)] gap-3 overflow-hidden rounded-2xl border-amber-100 bg-amber-50/80 p-3 sm:h-[86vh] sm:max-w-6xl sm:p-4">
         <DialogHeader className="sr-only">
           <DialogTitle>Karnali Map Explorer</DialogTitle>
           <DialogDescription>
@@ -45,7 +45,7 @@ export function MapModal({
           </DialogDescription>
         </DialogHeader>
 
-        <div className="relative h-full min-h-0 overflow-hidden rounded-3xl bg-white">
+        <div className="relative h-full min-h-0 overflow-hidden rounded-2xl bg-white">
           {open && (
             <ProviderMap
               providers={providers}

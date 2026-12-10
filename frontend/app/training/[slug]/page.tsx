@@ -131,7 +131,7 @@ export default async function TrainingDetailPage(
       {/* HERO — Color-coded per course */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       <section
-        className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-20 overflow-hidden"
+        className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-16 lg:py-20 overflow-hidden"
       >
         
         <Container className="relative z-10">
@@ -247,7 +247,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* CURRICULUM */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Course Curriculum"
@@ -285,7 +285,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* INSTRUCTOR */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="mx-auto max-w-3xl">
             <SectionHeader
@@ -329,7 +329,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* CERTIFICATION & CAREER OUTCOMES */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Certificate & Career Outcomes"
@@ -381,7 +381,7 @@ export default async function TrainingDetailPage(
       {/* STUDENT TESTIMONIALS (if any for this course) */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {testimonials.length > 0 && (
-        <section className="py-16 bg-muted/30">
+        <section className="py-16 lg:py-20 bg-muted/30">
           <Container>
             <SectionHeader
               title="Student Stories"
@@ -400,7 +400,7 @@ export default async function TrainingDetailPage(
       {/* COURSE FAQ */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {course.faqs.length > 0 && (
-        <section className="py-16">
+        <section className="py-16 lg:py-20">
           <Container>
             <div className="mx-auto max-w-3xl">
               <SectionHeader
@@ -436,7 +436,7 @@ export default async function TrainingDetailPage(
       {/* RELATED COURSES */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {relatedCourses.length > 0 && (
-        <section className="py-16">
+        <section className="py-16 lg:py-20">
           <Container>
             <SectionHeader
               title="Explore Other Courses"
@@ -461,7 +461,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* BOTTOM CTA */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <TrainingCta variant="gradient" />
         </Container>

@@ -132,7 +132,7 @@ export function AdminReplicaFrame({ children }: { children: ReactNode }) {
 
   if (loading || !user || !isAdmin) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-[#f7f4ed] px-4">
+      <main className="flex min-h-screen items-center justify-center bg-stone-100 px-4">
         <div className="rounded-xl border border-stone-200 bg-white px-6 py-4 text-sm font-medium text-stone-600 shadow-sm">
           Checking admin session...
         </div>
@@ -141,7 +141,7 @@ export function AdminReplicaFrame({ children }: { children: ReactNode }) {
   }
 
   return (
-    <main className="flex h-screen flex-col overflow-hidden bg-[#f7f4ed] text-stone-950">
+    <main className="flex h-screen flex-col overflow-hidden bg-stone-100 text-stone-950">
       <div className="flex min-h-0 flex-1 overflow-hidden">
         <DashboardSidebar onLogout={() => logout("/admin/login")} />
         <section className="flex min-w-0 flex-1 flex-col overflow-hidden">

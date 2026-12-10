@@ -67,14 +67,14 @@ export default async function HotelsPage() {
       <StayRecommenderSection />
 
       {/* ── LISTING + MAP EXPLORER ── */}
-      <section className="py-14">
+      <section className="py-16 lg:py-20">
         <Container>
           <HotelsExplorerClient hotels={explorerProviders} adminPreview={adminPreview.enabled} />
         </Container>
       </section>
 
       {/* ── ASSISTED BOOKING CTA ── */}
-      <section className="py-20 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-bold mb-3 tracking-tight">
@@ -99,7 +99,7 @@ export default async function HotelsPage() {
       </section>
 
       {/* ── NEWSLETTER ── */}
-      <section className="py-20 bg-emerald-900 text-white relative overflow-hidden">
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             <div>

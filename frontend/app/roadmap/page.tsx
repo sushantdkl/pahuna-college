@@ -88,7 +88,7 @@ export default function RoadmapPage() {
       />
 
       {/* ── TIMELINE ── */}
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="relative max-w-3xl mx-auto">
             {/* Vertical line */}
@@ -172,7 +172,7 @@ export default function RoadmapPage() {
       </section>
 
       {/* ── STATS ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-3xl mx-auto text-center">
             {roadmapCopy.stats.map(({ value, label }) => (
@@ -186,7 +186,7 @@ export default function RoadmapPage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-emerald-900 text-white relative overflow-hidden">
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold mb-3">

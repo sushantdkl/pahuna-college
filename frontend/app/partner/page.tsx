@@ -58,7 +58,7 @@ export default function PartnerPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-linear-to-br from-primary/10 via-primary/5 to-background py-20">
+      <section className="relative bg-linear-to-br from-primary/10 via-primary/5 to-background py-16 lg:py-20">
         <Container>
           <div className="max-w-3xl">
             <Badge variant="secondary" className="mb-4">
@@ -80,7 +80,7 @@ export default function PartnerPage() {
       </section>
 
       {/* Partner Types */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title={partnerCopy.partnerTypes.title}
@@ -105,7 +105,7 @@ export default function PartnerPage() {
       </section>
 
       {/* Benefits */}
-      <section className="py-16 bg-muted/50">
+      <section className="py-16 lg:py-20 bg-muted/50">
         <Container>
           <SectionHeader
             title={partnerCopy.benefits.title}

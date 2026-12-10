@@ -123,7 +123,7 @@ export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerP
         onSelectProvider={setSelectedSlug}
       />
 
-      <div className="mt-8 rounded-3xl border border-amber-100/70 bg-amber-50/30 p-4 shadow-[0_10px_30px_rgba(15,23,42,0.06)] sm:p-6">
+      <div className="mt-8 rounded-2xl border border-amber-100/70 bg-amber-50/30 p-4 shadow-[0_10px_30px_rgba(15,23,42,0.06)] sm:p-6">
         <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary/70">

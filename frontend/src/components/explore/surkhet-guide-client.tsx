@@ -237,7 +237,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
 
   return (
     <>
-      <section className="py-18 bg-[#f7f1e6]">
+      <section className="py-18 bg-stone-100">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div>
@@ -281,7 +281,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
               return (
                 <Card
                   key={place.slug}
-                  className="group overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+                  className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-md"
                 >
                   <div className={cn("relative h-48 overflow-hidden bg-linear-to-br", place.accent)}>
                     <Image
@@ -336,7 +336,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 max-w-3xl">
             <Badge variant="outline" className="mb-3 border-primary/20 text-primary">
@@ -356,7 +356,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
               return (
                 <Card
                   key={route.title}
-                  className="rounded-3xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg lg:col-span-1"
+                  className="rounded-2xl border bg-white shadow-sm transition hover:shadow-lg lg:col-span-1"
                 >
                   <CardContent className="flex h-full flex-col p-5">
                     <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
@@ -386,10 +386,10 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
         </div>
       </section>
 
-      <section className="bg-[#f8f4eb] py-20">
+      <section className="bg-stone-100 py-16 lg:py-20">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-stretch">
-            <div className="rounded-3xl border bg-white p-5 shadow-sm sm:p-6">
+            <div className="rounded-2xl border bg-white p-5 shadow-sm sm:p-6">
               <div className="mb-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   <Badge variant="outline" className="mb-3 border-primary/20 text-primary">
@@ -409,7 +409,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                 </div>
               </div>
 
-              <div className="relative min-h-[430px] overflow-hidden rounded-3xl border bg-linear-to-br from-emerald-50 via-stone-100 to-amber-50">
+              <div className="relative min-h-[430px] overflow-hidden rounded-2xl border bg-linear-to-br from-emerald-50 via-stone-100 to-amber-50">
                 <div className="absolute inset-0 opacity-50 [background-image:linear-gradient(rgba(15,82,57,0.08)_1px,transparent_1px),linear-gradient(90deg,rgba(15,82,57,0.08)_1px,transparent_1px)] [background-size:48px_48px]" />
                 <div className="absolute left-[11%] top-[20%] h-28 w-28 rounded-full border border-emerald-300/70 bg-emerald-200/25" />
                 <div className="absolute right-[13%] top-[18%] h-36 w-36 rounded-full border border-amber-300/70 bg-amber-200/30" />
@@ -453,7 +453,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
               </div>
             </div>
 
-            <Card className="rounded-3xl border bg-white shadow-sm">
+            <Card className="rounded-2xl border bg-white shadow-sm">
               <CardContent className="p-6">
                 <div className="mb-5 flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
@@ -512,9 +512,9 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="overflow-hidden rounded-3xl border bg-linear-to-br from-primary via-emerald-700 to-stone-900 text-white shadow-xl">
+          <div className="overflow-hidden rounded-2xl border bg-linear-to-br from-primary via-emerald-700 to-stone-900 text-white shadow-xl">
             <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-[0.9fr_1.1fr] lg:p-10">
               <div>
                 <Badge className="mb-4 bg-white/15 text-white hover:bg-white/20">
@@ -538,7 +538,7 @@ export function SurkhetGuideClient({ stays }: SurkhetGuideClientProps) {
                 </div>
               </div>
 
-              <div className="rounded-3xl bg-white p-5 text-foreground shadow-lg sm:p-6">
+              <div className="rounded-2xl bg-white p-5 text-foreground shadow-lg sm:p-6">
                 <PlannerGroup
                   label="Days"
                   options={PLANNER_OPTIONS.days}

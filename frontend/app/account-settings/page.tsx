@@ -15,8 +15,8 @@ export default function AccountSettingsPage() {
   const { logout } = useAuth();
 
   return (
-    <main className="min-h-screen bg-[#f8f3e8] text-stone-950">
-      <nav className="sticky top-0 z-50 border-b border-emerald-900/10 bg-[#fffdf7]/95 backdrop-blur-xl">
+    <main className="min-h-screen bg-stone-100 text-stone-950">
+      <nav className="sticky top-0 z-50 border-b border-emerald-900/10 bg-white/95 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
           <Link href="/dashboard" className="flex items-center gap-2">
             <Image src="/pahuna-icon.svg" alt="Pahuna" width={32} height={32} />
@@ -40,13 +40,13 @@ export default function AccountSettingsPage() {
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[280px_1fr]">
-          <aside className="h-fit rounded-[28px] border border-emerald-900/10 bg-white p-4 shadow-lg shadow-emerald-900/5 lg:sticky lg:top-24">
+          <aside className="h-fit rounded-2xl border border-emerald-900/10 bg-white p-4 shadow-lg shadow-emerald-900/5 lg:sticky lg:top-24">
             {navItems.map((item) => (
               <a key={item.href} href={item.href} className="block rounded-2xl px-4 py-3 text-sm font-black text-stone-600 transition hover:bg-emerald-50 hover:text-emerald-800">
                 {item.label}
               </a>
             ))}
-            <Link href="/dashboard" className="mt-3 block rounded-2xl bg-stone-900 px-4 py-3 text-center text-sm font-black text-white hover:bg-stone-950">
+            <Link href="/dashboard" className="mt-3 block rounded-2xl bg-emerald-900 px-4 py-3 text-center text-sm font-black text-white hover:bg-stone-950">
               Back to Dashboard
             </Link>
           </aside>

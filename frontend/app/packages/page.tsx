@@ -74,7 +74,7 @@ export default async function PackagesPage() {
       </PageHero>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-12 border-b">
+      <section className="py-16 lg:py-20 border-b">
         <Container>
           <div className="grid sm:grid-cols-3 gap-8 max-w-3xl mx-auto">
             {[
@@ -163,7 +163,7 @@ export default async function PackagesPage() {
       })}
 
       {/* ── COMPARISON ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title="Quick Comparison"
@@ -238,7 +238,7 @@ export default async function PackagesPage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-emerald-900 text-white relative overflow-hidden">
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold mb-3">

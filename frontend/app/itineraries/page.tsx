@@ -42,7 +42,7 @@ export default async function ItinerariesPage() {
       </PageHero>
 
       {/* ── ITINERARIES EXPLORER ── */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           {itineraries.length > 0 ? (
             <ItinerariesExplorerClient itineraries={itineraries} />
@@ -60,7 +60,7 @@ export default async function ItinerariesPage() {
       {/* ── AI CUSTOM ITINERARY ── */}
       <section className="py-10">
         <Container>
-          <div className="rounded-3xl border border-emerald-100/70 bg-linear-to-br from-emerald-50 via-amber-50/60 to-background p-6 shadow-sm sm:p-8">
+          <div className="rounded-2xl border border-emerald-100/70 bg-linear-to-br from-emerald-50 via-amber-50/60 to-background p-6 shadow-sm sm:p-8">
             <div className="grid gap-4 md:grid-cols-[1fr_auto] md:items-center">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary/80">
@@ -82,7 +82,7 @@ export default async function ItinerariesPage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-muted/40">
+      <section className="py-16 lg:py-20 bg-muted/40">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-bold mb-3">Need a Custom Itinerary?</h2>

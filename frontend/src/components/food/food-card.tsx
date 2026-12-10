@@ -20,7 +20,7 @@ export function FoodCard({ provider }: { provider: PublicFoodProvider }) {
   const image = getImageOrPlaceholder(provider.images[0], "food");
 
   return (
-    <Card className="overflow-hidden rounded-2xl border-emerald-100/80 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+    <Card className="gap-0 overflow-hidden rounded-2xl border-stone-200 bg-white py-0 transition-shadow hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]">
       <div className="relative aspect-[4/3] bg-muted">
         <Image
           src={image}
@@ -37,7 +37,7 @@ export function FoodCard({ provider }: { provider: PublicFoodProvider }) {
           {trustBadge && (
             <Badge
               variant={trustBadge === "Verified" ? "default" : "secondary"}
-              className={trustBadge === "Verified" ? "bg-green-600 text-white" : "bg-white text-foreground"}
+              className={trustBadge === "Verified" ? "bg-emerald-700 text-white" : "bg-white text-foreground"}
             >
               {trustBadge === "Verified" && <CheckCircle className="mr-1 h-3 w-3" />}
               {trustBadge}
@@ -48,19 +48,19 @@ export function FoodCard({ provider }: { provider: PublicFoodProvider }) {
       <CardContent className="p-5">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <h3 className="line-clamp-2 text-lg font-semibold leading-snug">
-              <Link href={`/food/${provider.slug}`} className="hover:text-primary">
+            <h3 className="line-clamp-2 text-2xl leading-tight text-emerald-900">
+              <Link href={`/food/${provider.slug}`} className="hover:underline underline-offset-4">
                 {provider.name}
               </Link>
             </h3>
-            <p className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+            <p className="mt-1 flex items-center gap-1 text-xs text-stone-500">
               <MapPin className="h-3.5 w-3.5" />
               {[provider.area, provider.district].filter(Boolean).join(" / ")}
             </p>
           </div>
           {provider.rating != null && (
             <div className="flex shrink-0 items-center gap-1 rounded-full bg-amber-50 px-2 py-1 text-xs font-semibold text-amber-700">
-              <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+              <Star className="h-3.5 w-3.5 fill-amber-500 text-amber-500" />
               {provider.rating}
             </div>
           )}
@@ -72,7 +72,7 @@ export function FoodCard({ provider }: { provider: PublicFoodProvider }) {
 
         <div className="mt-4 flex flex-wrap gap-2">
           {provider.cuisines.slice(0, 3).map((cuisine) => (
-            <Badge key={cuisine} variant="outline" className="border-emerald-100 bg-emerald-50/60">
+            <Badge key={cuisine} variant="outline" className="border-transparent bg-stone-100 text-stone-700">
               {cuisine}
             </Badge>
           ))}

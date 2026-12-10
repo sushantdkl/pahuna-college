@@ -97,7 +97,7 @@ export default async function RoutesPage() {
         </div>
       </PageHero>
 
-      <section className="py-14">
+      <section className="py-16 lg:py-20">
         <Container>
           <RoutesEstimatorClient
             routeOptions={routeOptions}

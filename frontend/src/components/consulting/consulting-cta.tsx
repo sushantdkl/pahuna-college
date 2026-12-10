@@ -21,7 +21,7 @@ export function ConsultingCta({
 }: ConsultingCtaProps) {
   const bgClass =
     variant === "dark"
-      ? "bg-slate-900 text-white"
+      ? "bg-emerald-900 text-white"
       : variant === "light"
         ? "bg-muted/50 text-foreground"
         : "bg-linear-to-br from-primary via-primary/95 to-primary/80 text-white";
