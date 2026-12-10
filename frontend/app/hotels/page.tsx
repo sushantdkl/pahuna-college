@@ -64,17 +64,19 @@ export default async function HotelsPage() {
         subtitle={hotelsCopy.hero.subtitle}
       />
 
-      <StayRecommenderSection />
+      <Container>
+        <StayRecommenderSection />
+      </Container>
 
       {/* ── LISTING + MAP EXPLORER ── */}
-      <section className="py-14">
+      <section className="py-16 lg:py-20">
         <Container>
           <HotelsExplorerClient hotels={explorerProviders} adminPreview={adminPreview.enabled} />
         </Container>
       </section>
 
       {/* ── ASSISTED BOOKING CTA ── */}
-      <section className="py-20 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-bold mb-3 tracking-tight">
@@ -99,8 +101,7 @@ export default async function HotelsPage() {
       </section>
 
       {/* ── NEWSLETTER ── */}
-      <section className="py-20 bg-linear-to-br from-slate-950 via-slate-900 to-indigo-950 text-white relative overflow-hidden">
-        <div className="absolute -top-10 right-0 h-72 w-72 rounded-full bg-white/4 blur-3xl" />
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             <div>

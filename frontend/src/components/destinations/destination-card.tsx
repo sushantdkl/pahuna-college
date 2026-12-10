@@ -17,7 +17,7 @@ export function DestinationCard({ destination, compact = false }: DestinationCar
   const image = getImageOrPlaceholder(destination.gallery[0], "destination");
 
   return (
-    <article className="group overflow-hidden rounded-3xl border border-border/70 bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl">
+    <article className="group overflow-hidden rounded-2xl border border-stone-200 bg-white transition-shadow hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]">
       <div className="relative aspect-[4/3] overflow-hidden bg-primary/5">
         <Image
           src={image}
@@ -25,13 +25,13 @@ export function DestinationCard({ destination, compact = false }: DestinationCar
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           unoptimized={isBackendUploadImage(image)}
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
         <div className="absolute left-4 top-4 flex flex-wrap gap-2">
           <Badge className="bg-white/90 text-foreground shadow-sm backdrop-blur">
             {destination.categoryLabel}
           </Badge>
-          <Badge variant="secondary" className="bg-primary/90 text-primary-foreground">
+          <Badge variant="secondary" className="bg-emerald-700 text-white">
             {destination.difficultyLabel}
           </Badge>
         </div>
@@ -39,17 +39,17 @@ export function DestinationCard({ destination, compact = false }: DestinationCar
 
       <div className={compact ? "p-5" : "p-6"}>
         <div className="mb-3 flex items-center gap-2 text-sm text-muted-foreground">
-          <MapPin className="h-4 w-4 text-primary" />
+          <MapPin className="h-4 w-4 text-stone-500" aria-hidden="true" />
           <Link
             href={`/destinations/district/${destination.districtSlug}`}
-            className="hover:text-primary"
+            className="hover:underline underline-offset-4"
           >
             {destination.district}
           </Link>
         </div>
 
-        <h3 className="text-xl font-semibold tracking-tight text-foreground">
-          <Link href={`/destinations/${destination.slug}`} className="hover:text-primary">
+        <h3 className="text-2xl leading-tight text-emerald-900">
+          <Link href={`/destinations/${destination.slug}`} className="hover:underline underline-offset-4">
             {destination.name}
           </Link>
         </h3>

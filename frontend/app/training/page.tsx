@@ -73,27 +73,24 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HERO — Dark premium feel */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="relative bg-linear-to-br from-gray-900 via-gray-800 to-primary/30 text-white py-28 lg:py-32 overflow-hidden">
-        <div className="absolute top-10 right-10 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-10 left-10 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-primary/[0.04] rounded-full blur-3xl" />
+      <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-16 lg:py-20 overflow-hidden">
 
         <Container className="relative z-10">
           <div className="max-w-3xl">
             <Badge
               variant="secondary"
-              className="mb-4 bg-white/10 text-white border-white/20 backdrop-blur-sm"
+              className="mb-4 bg-white text-stone-900 border-stone-200 backdrop-blur-sm"
             >
               <GraduationCap className="mr-1.5 h-3.5 w-3.5" /> Pahuna
               Training Academy
             </Badge>
 
-            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.08]">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.08] text-emerald-900">
               Launch Your{" "}
               <span className="text-primary">Hospitality Career</span>
             </h1>
 
-            <p className="mt-5 text-lg text-white/60 max-w-2xl leading-relaxed">
+            <p className="mt-5 text-lg text-stone-600 max-w-2xl leading-relaxed">
               {trainingCopy.hero.description}
             </p>
 
@@ -102,12 +99,12 @@ export default async function TrainingPage() {
               {trustBadges.map((badge) => (
                 <div
                   key={badge.label}
-                  className="flex items-start gap-3 rounded-lg bg-white/5 border border-white/10 p-3"
+                  className="flex items-start gap-3 rounded-lg bg-white border border-stone-200 p-3"
                 >
                   <badge.icon className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                   <div>
                     <p className="text-sm font-medium">{badge.label}</p>
-                    <p className="text-xs text-white/60">{badge.desc}</p>
+                    <p className="text-xs text-stone-600">{badge.desc}</p>
                   </div>
                 </div>
               ))}
@@ -123,7 +120,7 @@ export default async function TrainingPage() {
                 asChild
                 variant="outline"
                 size="lg"
-                  className="border-white/70 bg-transparent text-white hover:bg-white hover:text-primary"
+                  className=""
               >
                 <a href="#enroll">Enroll Now</a>
               </Button>
@@ -156,7 +153,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* WHY TRAIN WITH US */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title={trainingCopy.whyTrainWithUs.title}
@@ -195,7 +192,7 @@ export default async function TrainingPage() {
                 desc: "Competitive fees with installment options. Morning and afternoon batches for working students.",
               },
             ].map((item) => (
-              <Card key={item.title} className="border-0 shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
+              <Card key={item.title} className="border-0 shadow-sm transition-all duration-300 hover:shadow-lg">
                 <CardContent className="pt-6">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/8 mb-3">
                     <item.icon className="h-5 w-5 text-primary" />
@@ -230,7 +227,7 @@ export default async function TrainingPage() {
       {/* ALL COURSES GRID — Compact cards */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {otherCourses.length > 0 && (
-        <section className="py-24 bg-muted/30">
+        <section className="py-16 lg:py-20 bg-muted/30">
           <Container>
             <SectionHeader
               title={trainingCopy.morePrograms.title}
@@ -248,7 +245,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HOW ENROLLMENT WORKS */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_400px] gap-12">
             <div>
@@ -307,7 +304,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* STUDENT SUCCESS STORIES */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title={trainingCopy.studentStories.title}
@@ -324,7 +321,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* FAQ */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-3xl">
             <SectionHeader
@@ -358,7 +355,7 @@ export default async function TrainingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* BOTTOM CTA */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <TrainingCta variant="dark" />
         </Container>

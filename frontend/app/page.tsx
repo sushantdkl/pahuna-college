@@ -201,75 +201,79 @@ export default async function HomePage() {
       <JsonLd data={organizationJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
 
-      <section className="relative overflow-hidden bg-stone-950 text-white">
-        <div className="absolute inset-0">
-          <Image
-            src={assets.hero.surkhet}
-            alt="Surkhet valley and Karnali travel gateway"
-            fill
-            sizes="100vw"
-            priority
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-linear-to-br from-emerald-950/85 via-stone-950/62 to-amber-950/30" />
-          <div className="absolute inset-x-0 bottom-0 h-28 bg-linear-to-t from-background to-transparent" />
-        </div>
-
-        <Container className="relative z-10 py-16 sm:py-20 lg:py-28">
-          <div className="grid gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:items-end">
-            <div className="max-w-3xl">
-              <Badge className="mb-5 border-white/20 bg-white/12 text-white hover:bg-white/12">
-                Surkhet-first Karnali tourism platform
-              </Badge>
-              <h1 className="text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-                Discover Surkhet & Plan Your Karnali Stay
-              </h1>
-              <p className="mt-5 max-w-2xl text-base leading-7 text-white/78 sm:text-lg">
-                Pahuna helps you explore Surkhet, find stays, discover cafes and restaurants,
-                compare Karnali destinations, check routes and cost ranges, and send trip inquiries.
+      {/* Hero — matches the Figma hi-fi: cream canvas, serif headline, Rara photo, quick-start bar */}
+      <section className="relative bg-background">
+        <Container className="pt-10 pb-8 sm:pt-14 lg:pt-20">
+          <div className="grid gap-10 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-16">
+            <div className="max-w-xl">
+              <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-amber-600">
+                <span aria-hidden="true" className="h-px w-7 bg-amber-600" />
+                Surkhet-first Karnali tourism
               </p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Button asChild size="lg" className="bg-white px-7 font-semibold text-primary hover:bg-white/90">
+              <h1 className="mt-5 text-5xl text-emerald-900 sm:text-6xl lg:text-7xl">
+                Discover the soul of <em className="italic">Karnali.</em>
+              </h1>
+              <p lang="ne" className="mt-4 text-lg font-semibold text-stone-900">स्वागत छ, सुर्खेतमा</p>
+              <p className="mt-5 text-base leading-7 text-stone-600 sm:text-lg">
+                Explore Surkhet, find stays, discover cafes and restaurants, compare Karnali destinations,
+                check routes and cost ranges, and send trip inquiries — all in one place.
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <Button asChild size="lg" className="px-7">
                   <Link href="/explore">
-                    Explore Surkhet <ArrowRight className="ml-2 h-4 w-4" />
+                    Explore Surkhet <ArrowRight className="ml-1 h-4 w-4" />
                   </Link>
                 </Button>
-                <Button asChild size="lg" variant="outline" className="border-white/70 bg-transparent px-7 font-semibold text-white hover:bg-white hover:text-primary">
-                  <Link href="/hotels">Find Stays</Link>
+                <Button asChild size="lg" variant="outline" className="px-7">
+                  <Link href="/trip-planner">Plan a trip</Link>
                 </Button>
-                <Link
-                  href="/trip-planner"
-                  className="inline-flex h-11 items-center justify-center rounded-xl px-3 text-sm font-semibold text-white/90 underline-offset-4 hover:text-white hover:underline sm:h-auto"
-                >
-                  Plan a Trip
-                </Link>
               </div>
             </div>
 
-            <div className="rounded-3xl border border-white/15 bg-white/12 p-4 backdrop-blur-md sm:p-5">
-              <p className="text-sm font-semibold text-white">Start here</p>
-              <div className="mt-4 grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
-                {[
-                  ["Stay", "Find hotels and local stays", "/hotels"],
-                  ["Food", "Cafes, momo, restaurants", "/food"],
-                  ["Trip", "Routes, cost, inquiry", "/trip-planner"],
-                ].map(([label, text, href]) => (
-                  <Link
-                    key={label}
-                    href={href}
-                    className="rounded-2xl border border-white/12 bg-white/10 p-4 transition hover:bg-white/16"
-                  >
-                    <p className="text-lg font-bold">{label}</p>
-                    <p className="mt-1 text-sm text-white/70">{text}</p>
-                  </Link>
-                ))}
+            <figure className="relative">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+                <Image
+                  src={assets.karnali.rara}
+                  alt="Rara Lake in Mugu, the largest lake in Nepal"
+                  fill
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  priority
+                  className="object-cover"
+                />
               </div>
-            </div>
+              <figcaption className="mt-2 text-xs text-stone-500">Rara Lake, Mugu — a classic Karnali route from Surkhet</figcaption>
+            </figure>
           </div>
+
+          {/* Quick-start bar (Hick's law: three clear choices + one primary action) */}
+          <nav aria-label="Start here" className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-stone-200 bg-stone-200 sm:grid-cols-[1fr_1fr_1fr_auto]">
+            {[
+              { label: "Hotels & Stays", text: "Find hotels and local stays", href: "/hotels", icon: Hotel },
+              { label: "Food & Cafes", text: "Cafes, momo, restaurants", href: "/food", icon: UtensilsCrossed },
+              { label: "Destinations", text: "Surkhet and Karnali guides", href: "/destinations", icon: Mountain },
+            ].map(({ label, text, href, icon: Icon }) => (
+              <Link key={label} href={href} className="group flex items-center gap-4 bg-white px-6 py-5 transition-colors hover:bg-emerald-50">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+                  <Icon className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <span>
+                  <span className="block text-sm font-semibold text-stone-900 group-hover:text-emerald-800">{label}</span>
+                  <span className="block text-xs text-stone-500">{text}</span>
+                </span>
+              </Link>
+            ))}
+            <div className="flex items-center bg-white p-4">
+              <Button asChild size="lg" className="w-full px-6">
+                <Link href="/hotels">
+                  Explore stays <ArrowRight className="ml-1 h-4 w-4" />
+                </Link>
+              </Button>
+            </div>
+          </nav>
         </Container>
       </section>
 
-      <section className="py-10 lg:py-14">
+      <section className="py-10 lg:py-20">
         <Container>
           <div className="mb-5 flex items-end justify-between gap-4">
             <div>
@@ -284,7 +288,7 @@ export default async function HomePage() {
               <Link
                 key={title}
                 href={href}
-                className="group rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-md"
+                className="group rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
               >
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Icon className="h-5 w-5" />
@@ -297,7 +301,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-linear-to-br from-amber-50 via-white to-emerald-50 py-16 lg:py-24">
+      <section className="bg-linear-to-br from-amber-50 via-white to-emerald-50 py-16 lg:py-20">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
@@ -317,7 +321,7 @@ export default async function HomePage() {
                   <Link
                     key={title}
                     href={href}
-                    className="group rounded-2xl border border-emerald-100 bg-white/85 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-md"
+                    className="group rounded-2xl border border-emerald-100 bg-white/85 p-4 shadow-sm transition hover:border-primary/30 hover:shadow-md"
                   >
                     <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
                       <Icon className="h-4 w-4" />
@@ -351,7 +355,7 @@ export default async function HomePage() {
             </div>
 
             <div className="space-y-4">
-              <div className="relative overflow-hidden rounded-3xl border bg-white shadow-sm">
+              <div className="relative overflow-hidden rounded-2xl border bg-white shadow-sm">
                 <div className="relative aspect-[16/10]">
                   <Image
                     src={assets.hero.surkhet}
@@ -374,7 +378,7 @@ export default async function HomePage() {
                   <Link
                     key={card.title}
                     href={card.href}
-                    className="group overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-lg"
                   >
                     <div className="relative aspect-[4/3] bg-muted">
                       <Image
@@ -397,7 +401,7 @@ export default async function HomePage() {
                   <Link
                     key={place.name}
                     href="/explore"
-                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                    className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-md"
                   >
                     <div className="relative aspect-[5/4]">
                       <Image
@@ -429,7 +433,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Stays"
@@ -469,7 +473,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-muted/30 py-16 lg:py-24">
+      <section className="bg-muted/30 py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Food & Cafes"
@@ -502,7 +506,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Destinations"
@@ -516,7 +520,7 @@ export default async function HomePage() {
               <Link
                 key={destination.slug}
                 href={`/destinations/${destination.slug}`}
-                className="group overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:shadow-lg"
               >
                 <div className="relative aspect-[4/5] bg-muted">
                   <Image
@@ -547,7 +551,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-linear-to-br from-emerald-950 via-slate-950 to-stone-950 py-16 text-white lg:py-24">
+      <section className="bg-emerald-900 py-16 text-white lg:py-20">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
@@ -567,7 +571,7 @@ export default async function HomePage() {
                 </Link>
               </Button>
             </div>
-            <div className="rounded-3xl border border-white/12 bg-white/10 p-5 backdrop-blur">
+            <div className="rounded-2xl border border-white/12 bg-white/10 p-5 backdrop-blur">
               <div className="grid gap-3 sm:grid-cols-5">
                 {tripPlannerFields.map((field) => (
                   <div key={field} className="rounded-2xl bg-white/10 p-3">
@@ -590,7 +594,7 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionIntro
             eyebrow="Routes & Cost"
@@ -601,7 +605,7 @@ export default async function HomePage() {
           />
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
             {routeCards.map((item) => (
-              <Card key={item.route} className="rounded-3xl border-emerald-100 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+              <Card key={item.route} className="rounded-2xl border-emerald-100 shadow-sm transition hover:shadow-md">
                 <CardContent className="p-5">
                   <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
                     <Route className="h-5 w-5" />
@@ -626,9 +630,9 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-20">
         <Container>
-          <div className="overflow-hidden rounded-3xl bg-linear-to-br from-primary via-emerald-800 to-slate-950 p-6 text-white sm:p-10">
+          <div className="overflow-hidden rounded-2xl bg-linear-to-br from-primary via-emerald-800 to-slate-950 p-6 text-white sm:p-10">
             <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <Badge className="mb-4 bg-white/15 text-white hover:bg-white/15">
@@ -690,7 +694,7 @@ function SectionIntro({
 
 function EmptyDiscoveryCard({ title, href }: { title: string; href: string }) {
   return (
-    <div className="rounded-3xl border border-dashed bg-muted/30 p-8 text-center">
+    <div className="rounded-2xl border border-dashed bg-muted/30 p-8 text-center">
       <p className="font-semibold">{title}</p>
       <p className="mt-2 text-sm text-muted-foreground">Some public listings are pending physical verification.</p>
       <Button asChild className="mt-4" variant="outline">

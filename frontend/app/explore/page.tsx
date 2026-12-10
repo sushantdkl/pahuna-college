@@ -85,7 +85,7 @@ export default async function ExplorePage() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-[#f8f1e4] py-20 sm:py-24">
+      <section className="relative overflow-hidden bg-stone-100 py-16 sm:py-20">
         <div className="absolute inset-x-0 bottom-0 h-28 bg-linear-to-t from-background to-transparent" />
         <Container className="relative">
           <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center">
@@ -116,7 +116,7 @@ export default async function ExplorePage() {
             </div>
 
             <div className="relative">
-              <div className="overflow-hidden rounded-3xl border bg-white p-4 shadow-xl">
+              <div className="overflow-hidden rounded-2xl border bg-white p-4 shadow-xl">
                 <div className="relative min-h-[430px] overflow-hidden rounded-[1.25rem] bg-muted">
                   <Image
                     src={assets.hero.surkhet}
@@ -166,11 +166,11 @@ export default async function ExplorePage() {
         </Container>
       </section>
 
-      <section className="py-14">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {QUICK_FACTS.map(({ label, value, description, icon: Icon }) => (
-              <Card key={label} className="rounded-3xl border bg-white shadow-sm">
+              <Card key={label} className="rounded-2xl border bg-white shadow-sm">
                 <CardContent className="p-5">
                   <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
                     <Icon className="h-5 w-5" />
@@ -208,7 +208,7 @@ export default async function ExplorePage() {
 
       <section className="py-10">
         <Container>
-          <div className="rounded-3xl border border-emerald-100 bg-white p-6 shadow-sm">
+          <div className="rounded-2xl border border-emerald-100 bg-white p-6 shadow-sm">
             <div className="mb-4">
               <h2 className="text-2xl font-bold tracking-tight">Surkhet trip confidence</h2>
               <p className="mt-1 text-sm text-muted-foreground">
@@ -239,7 +239,7 @@ export default async function ExplorePage() {
         </Container>
       </section>
 
-      <section className="py-14">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -265,14 +265,14 @@ export default async function ExplorePage() {
               ))}
             </div>
           ) : (
-            <div className="rounded-3xl border border-dashed bg-card p-8 text-center text-muted-foreground">
+            <div className="rounded-2xl border border-dashed bg-card p-8 text-center text-muted-foreground">
               Food listings are being prepared for Surkhet.
             </div>
           )}
         </Container>
       </section>
 
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
@@ -319,7 +319,7 @@ export default async function ExplorePage() {
                   text: "Stay and service availability should be confirmed before travelers commit to remote plans.",
                 },
               ].map((item) => (
-                <Card key={item.title} className="rounded-3xl border bg-[#fbf8f0] shadow-sm">
+                <Card key={item.title} className="rounded-2xl border bg-stone-100 shadow-sm">
                   <CardContent className="p-5">
                     <h3 className="font-semibold">{item.title}</h3>
                     <p className="mt-2 text-sm leading-6 text-muted-foreground">
@@ -337,7 +337,7 @@ export default async function ExplorePage() {
 
       <section className="pb-20">
         <Container>
-          <div className="rounded-3xl border bg-[#f8f1e4] p-6 shadow-sm sm:p-8">
+          <div className="rounded-2xl border bg-stone-100 p-6 shadow-sm sm:p-8">
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               <div>
                 <Badge variant="outline" className="mb-3 border-primary/20 text-primary">

@@ -47,8 +47,8 @@ export default function ForgotPasswordPage() {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[#f8f3e8] px-4 py-12 text-stone-950">
-      <Card className="w-full max-w-md rounded-[28px] border-emerald-900/10 bg-white/95 shadow-xl shadow-emerald-950/10">
+    <main className="flex min-h-screen items-center justify-center bg-stone-100 px-4 py-12 text-stone-950">
+      <Card className="w-full max-w-md rounded-2xl border-emerald-900/10 bg-white/95 shadow-xl shadow-emerald-950/10">
         <CardContent className="p-8">
           <p className="text-xs font-black uppercase tracking-[0.28em] text-emerald-700">
             Pahuna Account

@@ -21,7 +21,7 @@ export function ConsultingCta({
 }: ConsultingCtaProps) {
   const bgClass =
     variant === "dark"
-      ? "bg-slate-900 text-white"
+      ? "bg-emerald-900 text-white"
       : variant === "light"
         ? "bg-muted/50 text-foreground"
         : "bg-linear-to-br from-primary via-primary/95 to-primary/80 text-white";
@@ -38,9 +38,6 @@ export function ConsultingCta({
     <section
       className={`py-20 ${bgClass} relative overflow-hidden`}
     >
-      {variant !== "light" && (
-        <div className="absolute top-10 right-10 w-56 h-56 bg-white/5 rounded-full blur-3xl" />
-      )}
       <Container className="relative z-10">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold mb-3 leading-[1.15]">{title}</h2>

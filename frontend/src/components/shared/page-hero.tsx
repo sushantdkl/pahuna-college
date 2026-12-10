@@ -1,5 +1,4 @@
-﻿// @ts-nocheck
-import { Badge } from "@/components/ui/badge";
+// @ts-nocheck
 import { Container } from "@/components/layout/container";
 import { cn } from "@/lib/utils";
 
@@ -12,11 +11,13 @@ interface PageHeroProps {
   highlight?: string;
   subtitle?: string;
   children?: React.ReactNode;
+  /** "gradient" = sand panel, "light" = page background. Both follow the Pahuna editorial hero. */
   variant?: "gradient" | "light";
   align?: "left" | "center";
   className?: string;
 }
 
+/** Editorial page hero from the Pahuna hi-fi system: eyebrow rule, serif headline with an italic accent. */
 export function PageHero({
   badge,
   title,
@@ -24,62 +25,38 @@ export function PageHero({
   subtitle,
   children,
   variant = "gradient",
-  align = "center",
+  align = "left",
   className,
 }: PageHeroProps) {
-  const isGradient = variant === "gradient";
+  const centered = align === "center";
 
   return (
     <section
       className={cn(
-        "relative py-24 overflow-hidden",
-        isGradient
-          ? "bg-linear-to-br from-slate-950 via-slate-900 to-indigo-950 text-white"
-          : "bg-linear-to-b from-slate-100/60 via-indigo-50/30 to-background",
+        "relative border-b border-stone-200 py-16 sm:py-20",
+        variant === "gradient" ? "bg-stone-100" : "bg-background",
         className
       )}
     >
-      {isGradient && (
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,0.08),transparent_42%,rgba(16,185,129,0.12))]" />
-      )}
-
-      <Container className="relative z-10">
-        <div
-          className={cn(
-            "max-w-3xl",
-            align === "center" && "mx-auto text-center"
-          )}
-        >
+      <Container>
+        <div className={cn("max-w-3xl", centered && "mx-auto text-center")}>
           {badge && (
-            <Badge
-              variant="secondary"
+            <p
               className={cn(
-                "mb-5 px-3 py-1",
-                isGradient
-                  ? "bg-white/[0.12] text-white border-white/20 backdrop-blur-sm"
-                  : "bg-primary/8 text-primary border-primary/15"
+                "mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-amber-600",
+                centered && "justify-center"
               )}
             >
-              {badge.icon && <span className="mr-1.5">{badge.icon}</span>}
+              <span aria-hidden="true" className="h-px w-7 bg-amber-600" />
+              {badge.icon && <span className="[&_svg]:h-3.5 [&_svg]:w-3.5">{badge.icon}</span>}
               {badge.label}
-            </Badge>
+            </p>
           )}
 
-          <h1
-            className={cn(
-              "text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.1]",
-              isGradient ? "text-white" : ""
-            )}
-          >
+          <h1 className="text-4xl text-emerald-900 sm:text-5xl lg:text-6xl">
             {highlight ? (
               <>
-                {title}{" "}
-                <span className={cn(
-                  "relative",
-                  isGradient ? "text-amber-300" : "text-primary"
-                )}>
-                  {highlight}
-                </span>
+                {title} <em className="italic">{highlight}</em>
               </>
             ) : (
               title
@@ -89,20 +66,17 @@ export function PageHero({
           {subtitle && (
             <p
               className={cn(
-                "mt-5 text-lg leading-relaxed sm:text-xl",
-                isGradient ? "text-white/75" : "text-muted-foreground",
-                align === "center" && "max-w-2xl mx-auto"
+                "mt-5 max-w-2xl text-base leading-7 text-stone-600 sm:text-lg",
+                centered && "mx-auto"
               )}
             >
               {subtitle}
             </p>
           )}
 
-          {children && <div className="mt-10">{children}</div>}
+          {children && <div className="mt-8">{children}</div>}
         </div>
       </Container>
     </section>
   );
 }
-
-

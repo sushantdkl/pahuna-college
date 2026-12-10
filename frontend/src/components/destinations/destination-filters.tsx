@@ -48,7 +48,7 @@ export function DestinationFilters({
     selectedDifficulty !== "all";
 
   return (
-    <div className="rounded-3xl border border-border/70 bg-card p-4 shadow-sm sm:p-5">
+    <div className="rounded-2xl border border-border/70 bg-card p-4 shadow-sm sm:p-5">
       <div className="relative">
         <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
         <input

@@ -23,7 +23,7 @@ export default function AITripPlannerPage() {
         subtitle="Tell us your days, budget, interests, and travel style. Pahuna AI will suggest routes, stays, places, and estimated cost ranges using real platform data."
       />
 
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <AITripPlanner />
         </Container>

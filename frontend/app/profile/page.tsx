@@ -25,18 +25,18 @@ export default function ProfilePage() {
 
   if (loading) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-[#f8f3e8]">
-        <p className="rounded-[24px] bg-white px-6 py-4 text-sm font-bold text-stone-600 shadow-lg">Loading profile...</p>
+      <main className="flex min-h-screen items-center justify-center bg-stone-100">
+        <p className="rounded-2xl bg-white px-6 py-4 text-sm font-bold text-stone-600 shadow-lg">Loading profile...</p>
       </main>
     );
   }
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#f8f3e8] text-stone-950">
+    <main className="min-h-screen overflow-x-hidden bg-stone-100 text-stone-950">
       <ProfileNav onLogout={() => logout()} />
 
       <section className="relative">
-        <div className="relative h-72 bg-stone-950 sm:h-80">
+        <div className="relative h-72 bg-emerald-900 sm:h-80">
           <Image src={images.hero} alt="Karnali landscape profile banner" fill priority sizes="100vw" className="object-cover opacity-85" />
           <div className="absolute inset-0 bg-gradient-to-r from-emerald-950/85 via-stone-950/45 to-amber-900/10" />
         </div>
@@ -141,7 +141,7 @@ export default function ProfilePage() {
 
 function ProfileNav({ onLogout }: { onLogout: () => void }) {
   return (
-    <nav className="sticky top-0 z-50 border-b border-emerald-900/10 bg-[#fffdf7]/95 backdrop-blur-xl">
+    <nav className="sticky top-0 z-50 border-b border-emerald-900/10 bg-white/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
           <Image src="/pahuna-icon.svg" alt="Pahuna" width={32} height={32} />
@@ -184,7 +184,7 @@ function ProfileCard({ eyebrow, title, children }: { eyebrow: string; title: str
 
 function InfoRow({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl bg-[#fffaf0] p-4">
+    <div className="rounded-2xl bg-white p-4">
       <p className="text-[11px] font-black uppercase tracking-[0.18em] text-stone-500">{label}</p>
       <p className="mt-1 break-words text-sm font-semibold text-stone-800">{value}</p>
     </div>

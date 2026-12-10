@@ -56,7 +56,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   return (
     <>
-      <section className="bg-linear-to-br from-slate-100/80 via-indigo-50/40 to-background py-16">
+      <section className="bg-stone-100 border-b border-stone-200 py-16 lg:py-20">
         <Container>
           <nav className="mb-6 flex items-center gap-2 text-sm text-muted-foreground">
             <Link href="/" className="hover:text-primary">
@@ -98,7 +98,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </Container>
       </section>
 
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <article className="mx-auto max-w-3xl prose prose-neutral">
             <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-2xl bg-muted">

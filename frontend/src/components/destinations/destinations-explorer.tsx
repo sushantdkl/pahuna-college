@@ -115,7 +115,7 @@ export function DestinationsExplorer({ destinations }: DestinationsExplorerProps
           ))}
         </div>
       ) : (
-        <div className="rounded-3xl border border-dashed border-border bg-muted/30 p-10 text-center">
+        <div className="rounded-2xl border border-dashed border-border bg-muted/30 p-10 text-center">
           <MapPin className="mx-auto mb-4 h-10 w-10 text-primary" />
           <h3 className="text-xl font-semibold">No destinations found</h3>
           <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">

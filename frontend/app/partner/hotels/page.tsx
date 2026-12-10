@@ -99,7 +99,7 @@ export default function HotelPartnerPage() {
       />
 
       {/* ── WHY LIST ── */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Why List With Us?"
@@ -122,7 +122,7 @@ export default function HotelPartnerPage() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title="How It Works"
@@ -143,7 +143,7 @@ export default function HotelPartnerPage() {
       </section>
 
       {/* ── LEAD CAPTURE FORM ── */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid lg:grid-cols-5 gap-10">
             <div className="lg:col-span-2 space-y-6">
@@ -215,7 +215,7 @@ export default function HotelPartnerPage() {
       </section>
 
       {/* ── FAQ-ISH ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl font-bold text-center mb-8">

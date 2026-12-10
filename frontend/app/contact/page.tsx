@@ -50,7 +50,7 @@ export default function ContactPage() {
       <JsonLd data={localBusinessJsonLd()} />
 
       {/* Hero */}
-      <section className="relative bg-linear-to-b from-slate-100/60 via-indigo-50/30 to-background py-24">
+      <section className="relative bg-stone-100 border-b border-stone-200 py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl leading-[1.1]">
@@ -64,11 +64,11 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Info Cards */}
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {contactInfo.map((info) => (
-              <Card key={info.title} className="text-center hover:shadow-md transition-all duration-300 hover:-translate-y-0.5">
+              <Card key={info.title} className="text-center hover:shadow-md transition-all duration-300">
                 <CardContent className="pt-8 pb-6">
                   <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-primary/8">
                     <info.icon className="h-6 w-6 text-primary" />
@@ -85,7 +85,7 @@ export default function ContactPage() {
       </section>
 
       {/* Form Section */}
-      <section className="py-20 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="mx-auto max-w-2xl">
             <SectionHeader
@@ -98,7 +98,7 @@ export default function ContactPage() {
       </section>
 
       {/* Map Section */}
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Our Location"

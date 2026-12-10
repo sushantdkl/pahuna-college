@@ -181,7 +181,7 @@ export function SimplePlannerSection() {
   return (
     <section id="planner" className="py-14">
       <Container>
-        <div className="rounded-3xl border border-emerald-100 bg-amber-50/50 p-5 shadow-sm sm:p-6">
+        <div className="rounded-2xl border border-emerald-100 bg-amber-50/50 p-5 shadow-sm sm:p-6">
           <div className="mb-5">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary/80">
               Simple planner

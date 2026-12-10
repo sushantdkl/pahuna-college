@@ -39,7 +39,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-linear-to-b from-slate-100/60 via-indigo-50/30 to-background py-24">
+      <section className="relative bg-stone-100 border-b border-stone-200 py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-3xl text-center">
             <Badge variant="secondary" className="mb-5">
@@ -56,7 +56,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-12 md:grid-cols-2">
             <div className="rounded-2xl bg-primary/[0.04] p-8 border border-primary/8">
@@ -82,7 +82,7 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="py-20 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title={aboutCopy.values.title}
@@ -90,7 +90,7 @@ export default function AboutPage() {
           />
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((value) => (
-              <Card key={value.title} className="text-center hover:shadow-md transition-all duration-300 hover:-translate-y-0.5">
+              <Card key={value.title} className="text-center hover:shadow-md transition-all duration-300">
                 <CardContent className="pt-8 pb-6">
                   <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary/10">
                     <value.icon className="h-7 w-7 text-primary" />
@@ -107,7 +107,7 @@ export default function AboutPage() {
       </section>
 
       {/* Journey / Milestones */}
-      <section className="py-20">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title={aboutCopy.journey.title}
@@ -134,7 +134,7 @@ export default function AboutPage() {
       </section>
 
       {/* Contact Quick Info */}
-      <section className="py-20 bg-primary/[0.04]">
+      <section className="py-16 lg:py-20 bg-primary/[0.04]">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-bold">{aboutCopy.contact.heading}</h2>

@@ -56,7 +56,7 @@ export default async function ItineraryDetailPage({
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-linear-to-br from-slate-100/80 via-indigo-50/40 to-background py-16">
+      <section className="relative bg-stone-100 border-b border-stone-200 py-16 lg:py-20">
         <Container>
           <nav className="mb-6 flex items-center gap-2 text-sm text-muted-foreground">
             <Link href="/" className="hover:text-primary">
@@ -134,7 +134,7 @@ export default async function ItineraryDetailPage({
       </section>
 
       {/* Trip Map Panel */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <h2 className="text-3xl font-bold tracking-tight mb-10">
             Day-by-Day Itinerary

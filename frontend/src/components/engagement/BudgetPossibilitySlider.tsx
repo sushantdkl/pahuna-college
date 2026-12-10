@@ -24,7 +24,7 @@ export function BudgetPossibilitySlider({
     BUDGET_OPTIONS.find((option) => option.value === selectedValue) ?? BUDGET_OPTIONS[1];
 
   return (
-    <Card className="rounded-3xl border-amber-100 bg-[#fbf8f0] shadow-sm">
+    <Card className="rounded-2xl border-amber-100 bg-stone-100 shadow-sm">
       <CardHeader>
         <Badge className="w-fit bg-primary/10 text-primary" variant="secondary">
           <CircleDollarSign className="h-3.5 w-3.5" />
@@ -56,7 +56,7 @@ export function BudgetPossibilitySlider({
           ))}
         </div>
 
-        <div className="rounded-3xl border bg-white p-5">
+        <div className="rounded-2xl border bg-white p-5">
           <p className="text-sm text-muted-foreground">
             With this budget, you may be able to plan...
           </p>

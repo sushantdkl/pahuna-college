@@ -93,19 +93,18 @@ export function HotelCard({
   return (
     <Card
       className={cn(
-        "group overflow-hidden rounded-3xl border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl",
-        isActive && "border-primary shadow-[0_18px_45px_rgba(22,101,52,0.18)] ring-2 ring-primary/20 -translate-y-0.5",
+        "group gap-0 overflow-hidden rounded-2xl border border-stone-200 bg-white py-0 transition-shadow duration-300 hover:shadow-[0_12px_32px_rgba(23,62,51,0.10)]",
+        isActive && "border-emerald-700 ring-2 ring-emerald-700/20",
       )}
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-        <div className="absolute inset-0 z-10 bg-linear-to-t from-black/60 via-black/10 to-transparent" />
         <Image
           src={image}
           alt={`${name} listing image`}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           unoptimized={isBackendUploadImage(image)}
-          className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
         />
 
         {adminPreview && (
@@ -148,7 +147,7 @@ export function HotelCard({
               className={cn(
                 "text-xs shadow-sm",
                 trustBadge === "Verified"
-                  ? "bg-emerald-600 text-white"
+                  ? "bg-emerald-700 text-white"
                   : "bg-white/95 text-foreground",
               )}
               variant={trustBadge === "Verified" ? "default" : "secondary"}
@@ -167,21 +166,13 @@ export function HotelCard({
           </div>
         )}
 
-        {displayPrice != null && (
-          <div className="absolute bottom-3 right-3 z-20 rounded-2xl bg-white/95 px-3.5 py-2 text-right shadow-md backdrop-blur-sm">
-            <div className="text-[10px] font-medium uppercase text-muted-foreground">from</div>
-            <div className="text-lg font-bold leading-tight text-foreground">
-              {formatPrice(displayPrice, currency)}
-            </div>
-          </div>
-        )}
       </div>
 
       <CardContent className="p-5">
         <div className="mb-2 flex items-center justify-between gap-3">
           {displayRating != null && displayRating > 0 ? (
             <div className="flex items-center gap-1 text-sm" aria-label={`${displayRating} rating`}>
-              <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
+              <Star className="h-4 w-4 fill-amber-500 text-amber-500" aria-hidden="true" />
               <span className="font-semibold">{displayRating}</span>
             </div>
           ) : (
@@ -194,12 +185,12 @@ export function HotelCard({
           )}
         </div>
 
-        <h3 className="mb-1.5 text-lg font-semibold leading-tight transition-colors group-hover:text-primary">
+        <h3 className="mb-1 text-2xl leading-tight text-emerald-900">
           {name}
         </h3>
 
         <div className="mb-3 flex items-center gap-1.5 text-sm text-muted-foreground">
-          <MapPin className="h-3.5 w-3.5 shrink-0 text-primary/60" />
+          <MapPin className="h-3.5 w-3.5 shrink-0 text-stone-500" aria-hidden="true" />
           <span className="line-clamp-1">{displayLocation || "Karnali Province"}</span>
         </div>
 
@@ -211,7 +202,7 @@ export function HotelCard({
           {chips.slice(0, 4).map((chip, index) => (
             <span
               key={`${chip}-${index}`}
-              className="inline-flex items-center rounded-full bg-secondary px-2.5 py-0.5 text-xs text-secondary-foreground/75"
+              className="inline-flex items-center rounded-full bg-stone-100 px-2.5 py-0.5 text-xs text-stone-700"
             >
               {chip}
             </span>
@@ -222,6 +213,14 @@ export function HotelCard({
             </span>
           )}
         </div>
+
+        {displayPrice != null && (
+          <div className="mb-4 flex items-baseline gap-1.5 border-t border-stone-200 pt-4">
+            <span className="text-xs text-stone-500">from</span>
+            <span className="text-lg font-semibold text-emerald-900">{formatPrice(displayPrice, currency)}</span>
+            {isStay && <span className="text-xs text-stone-500">/ night</span>}
+          </div>
+        )}
 
         {consentStatus === "PENDING" && (
           <div className="mb-4 rounded-xl bg-primary/5 px-3 py-2 text-xs font-medium text-primary">

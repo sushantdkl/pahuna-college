@@ -15,7 +15,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer role="contentinfo" className="bg-foreground text-background">
+    <footer role="contentinfo" className="bg-emerald-900 text-stone-50">
       {/* Main Footer */}
       <Container className="py-20">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
@@ -29,30 +29,30 @@ export function Footer() {
                 height={94}
                 className="h-11 w-auto"
               />
-              <span className="text-[10px] font-medium uppercase tracking-[0.15em] text-background/50">
+              <span className="text-[10px] font-medium uppercase tracking-[0.15em] text-stone-50/70">
                 {SITE_CONFIG.tagline}
               </span>
             </Link>
-            <p className="text-sm text-background/60 leading-relaxed max-w-xs">
+            <p className="text-sm text-stone-50/75 leading-relaxed max-w-xs">
               {SITE_CONFIG.description}
             </p>
-            <div className="space-y-3 text-sm text-background/60">
+            <div className="space-y-3 text-sm text-stone-50/75">
               <a
                 href={`tel:${SITE_CONFIG.phone}`}
-                className="flex items-center gap-2.5 hover:text-background transition-colors"
+                className="flex items-center gap-2.5 hover:text-white transition-colors"
               >
-                <Phone className="h-4 w-4 text-primary" />
+                <Phone className="h-4 w-4 text-amber-300" />
                 {SITE_CONFIG.phone}
               </a>
               <a
                 href={`mailto:${SITE_CONFIG.email}`}
-                className="flex items-center gap-2.5 hover:text-background transition-colors"
+                className="flex items-center gap-2.5 hover:text-white transition-colors"
               >
-                <Mail className="h-4 w-4 text-primary" />
+                <Mail className="h-4 w-4 text-amber-300" />
                 {SITE_CONFIG.email}
               </a>
               <div className="flex items-start gap-2.5">
-                <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-primary" />
+                <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-amber-300" />
                 <span>{SITE_CONFIG.address}</span>
               </div>
             </div>
@@ -60,7 +60,7 @@ export function Footer() {
 
           {/* Discover */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-background/40 mb-5">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-50/70 mb-5">
               Discover
             </h3>
             <ul className="space-y-3">
@@ -68,7 +68,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-background/65 hover:text-background transition-colors"
+                    className="text-sm text-stone-50/65 hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -79,7 +79,7 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-background/40 mb-5">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-50/70 mb-5">
               Services
             </h3>
             <ul className="space-y-3">
@@ -87,7 +87,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-background/65 hover:text-background transition-colors"
+                    className="text-sm text-stone-50/65 hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -98,7 +98,7 @@ export function Footer() {
 
           {/* Company */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-background/40 mb-5">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-50/70 mb-5">
               Company
             </h3>
             <ul className="space-y-3">
@@ -106,7 +106,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-background/65 hover:text-background transition-colors"
+                    className="text-sm text-stone-50/65 hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -119,7 +119,7 @@ export function Footer() {
                 href={SITE_CONFIG.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-9 w-9 items-center justify-center rounded-xl bg-background/8 hover:bg-background/15 transition-all duration-200 hover:scale-105"
+                className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/8 hover:bg-white/15 transition-all duration-200 hover:scale-105"
                 aria-label="Facebook"
               >
                 <span aria-hidden="true" className="text-xs font-semibold">f</span>
@@ -128,7 +128,7 @@ export function Footer() {
                 href={SITE_CONFIG.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-9 w-9 items-center justify-center rounded-xl bg-background/8 hover:bg-background/15 transition-all duration-200 hover:scale-105"
+                className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/8 hover:bg-white/15 transition-all duration-200 hover:scale-105"
                 aria-label="Instagram"
               >
                 <span aria-hidden="true" className="text-xs font-semibold">ig</span>
@@ -137,7 +137,7 @@ export function Footer() {
                 href={SITE_CONFIG.social.twitter}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-9 w-9 items-center justify-center rounded-xl bg-background/8 hover:bg-background/15 transition-all duration-200 hover:scale-105"
+                className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/8 hover:bg-white/15 transition-all duration-200 hover:scale-105"
                 aria-label="Twitter"
               >
                 <span aria-hidden="true" className="text-xs font-semibold">x</span>
@@ -148,9 +148,9 @@ export function Footer() {
       </Container>
 
       {/* Bottom Bar */}
-      <Separator className="bg-background/8" />
+      <Separator className="bg-white/8" />
       <Container>
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-6 text-xs text-background/40">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-6 text-xs text-stone-50/70">
           <p>&copy; {currentYear} {SITE_CONFIG.name}. All rights reserved.</p>
           <p>Built with heart in Surkhet, Nepal</p>
         </div>

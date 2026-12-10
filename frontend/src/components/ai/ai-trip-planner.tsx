@@ -253,7 +253,7 @@ export function AITripPlanner() {
 
   return (
     <div className="space-y-8">
-      <Card className="rounded-3xl border-emerald-100 bg-white">
+      <Card className="rounded-2xl border-emerald-100 bg-white">
         <CardHeader>
           <div className="flex flex-wrap items-center gap-2">
             <Badge className="bg-emerald-700 text-white">Ask Pahuna AI</Badge>
@@ -307,7 +307,7 @@ export function AITripPlanner() {
             <div className="space-y-4" aria-live="polite">
               {messages.map((message) =>
                 message.role === "user" ? (
-                  <div key={message.id} className="ml-auto max-w-2xl rounded-2xl bg-stone-900 px-4 py-3 text-sm leading-6 text-white">
+                  <div key={message.id} className="ml-auto max-w-2xl rounded-2xl bg-emerald-900 px-4 py-3 text-sm leading-6 text-white">
                     {message.content}
                   </div>
                 ) : (
@@ -320,7 +320,7 @@ export function AITripPlanner() {
       </Card>
 
       <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-      <Card ref={formRef} className="rounded-3xl border-amber-100/70 bg-amber-50/40">
+      <Card ref={formRef} className="rounded-2xl border-amber-100/70 bg-amber-50/40">
         <CardHeader className="gap-2">
           <div className="flex items-center gap-2">
             <Badge variant="secondary" className="bg-primary/10 text-primary">
@@ -581,7 +581,7 @@ export function AITripPlanner() {
       </Card>
 
       <div className="space-y-6">
-        <Card className="rounded-3xl border border-emerald-100/80">
+        <Card className="rounded-2xl border border-emerald-100/80">
           <CardHeader>
             <CardTitle className="text-xl">Your AI Plan</CardTitle>
             <p className="text-sm text-muted-foreground">
@@ -887,7 +887,7 @@ export function AITripPlanner() {
 
 function AIResponseCard({ content, onCopy }: { content: string; onCopy: () => void }) {
   return (
-    <article className="max-w-3xl rounded-3xl border border-emerald-100 bg-white p-5 shadow-sm">
+    <article className="max-w-3xl rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-emerald-100 pb-3">
         <div className="flex items-center gap-3">
           <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-emerald-700 text-white">

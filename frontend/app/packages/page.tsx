@@ -51,7 +51,7 @@ export default async function PackagesPage() {
         highlight="Packages"
         subtitle="Complete travel plans designed for every budget. Each package includes accommodation, meals, transport, and activities with transparent pricing."
       >
-        <div className="flex items-center justify-center gap-4">
+        <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
           <Button
             asChild
             size="lg"
@@ -74,7 +74,7 @@ export default async function PackagesPage() {
       </PageHero>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-12 border-b">
+      <section className="py-16 lg:py-20 border-b">
         <Container>
           <div className="grid sm:grid-cols-3 gap-8 max-w-3xl mx-auto">
             {[
@@ -163,7 +163,7 @@ export default async function PackagesPage() {
       })}
 
       {/* ── COMPARISON ── */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <SectionHeader
             title="Quick Comparison"
@@ -238,8 +238,7 @@ export default async function PackagesPage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-16 bg-linear-to-br from-slate-950 via-slate-900 to-indigo-950 text-white relative overflow-hidden">
-        <div className="absolute top-10 right-10 w-56 h-56 bg-white/5 rounded-full blur-3xl" />
+      <section className="py-16 lg:py-20 bg-emerald-900 text-white relative overflow-hidden">
         <Container className="relative z-10">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold mb-3">
@@ -249,7 +248,7 @@ export default async function PackagesPage() {
               These packages are starting points. Tell us your dates, group
               size, and preferences — we&apos;ll build a personalized plan.
             </p>
-            <div className="flex items-center justify-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <Button
                 asChild
                 size="lg"

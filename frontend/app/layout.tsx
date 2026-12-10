@@ -7,12 +7,17 @@ import { AuthProvider } from "@/context/AuthContext";
 import { AppChrome } from "@/components/layout/app-chrome";
 import { getAdminPreviewState } from "@/lib/admin-preview";
 import Script from "next/script";
+import { Cormorant_Garamond, Plus_Jakarta_Sans, Mukta } from "next/font/google";
+
+const display = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600"], style: ["normal", "italic"], variable: "--font-display", display: "swap" });
+const body = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-body", display: "swap" });
+const devanagari = Mukta({ subsets: ["devanagari"], weight: ["500", "600"], variable: "--font-devanagari", display: "swap" });
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: light)", color: "#f6f4ec" },
     { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
   ],
 };
@@ -92,7 +97,7 @@ export default async function RootLayout({
   const adminPreview = await getAdminPreviewState();
 
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={`scroll-smooth ${display.variable} ${body.variable} ${devanagari.variable}`}>
       <head>
         <link
           rel="stylesheet"

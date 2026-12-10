@@ -52,7 +52,7 @@ export function DashboardSidebar({ onLogout }: { onLogout?: () => void }) {
                 <Link
                   href={item.href}
                   className={`flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                    active ? "bg-[#e4f1ea] text-[#007a55]" : "text-slate-600 hover:bg-stone-100 hover:text-stone-950"
+                    active ? "bg-emerald-50 text-[#007a55]" : "text-slate-600 hover:bg-stone-100 hover:text-stone-950"
                   }`}
                 >
                   <SidebarIcon label={item.label} />
@@ -90,7 +90,7 @@ export function DashboardMobileNav() {
             key={item.href}
             href={item.href}
             className={`shrink-0 rounded-lg px-3 py-2 text-xs font-medium ${
-              active ? "bg-[#e4f1ea] text-[#007a55]" : "text-stone-500 hover:bg-stone-100"
+              active ? "bg-emerald-50 text-[#007a55]" : "text-stone-500 hover:bg-stone-100"
             }`}
           >
             {item.label}

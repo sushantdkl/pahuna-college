@@ -17,7 +17,7 @@ export function MapPreviewCard({ providers, onOpen }: MapPreviewCardProps) {
   const pendingCoordinatesCount = providers.length - coordinateCount;
 
   return (
-    <section className="mt-6 overflow-hidden rounded-3xl border border-amber-100/80 bg-linear-to-br from-amber-50 via-white to-emerald-50/80 shadow-[0_14px_45px_rgba(15,23,42,0.08)]">
+    <section className="mt-6 overflow-hidden rounded-2xl border border-amber-100/80 bg-linear-to-br from-amber-50 via-white to-emerald-50/80 shadow-[0_14px_45px_rgba(15,23,42,0.08)]">
       <div className="grid gap-5 p-5 sm:p-6 lg:grid-cols-[1fr_360px] lg:items-center">
         <div>
           <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
@@ -56,7 +56,7 @@ export function MapPreviewCard({ providers, onOpen }: MapPreviewCardProps) {
         <button
           type="button"
           onClick={onOpen}
-          className="group relative h-[220px] overflow-hidden rounded-3xl border border-emerald-100 bg-[#eef6e8] text-left shadow-inner transition hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-primary/25"
+          className="group relative h-[220px] overflow-hidden rounded-2xl border border-emerald-100 bg-[#eef6e8] text-left shadow-inner transition hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-primary/25"
           aria-label="Open stays map"
         >
           <div className="absolute inset-0 opacity-80">

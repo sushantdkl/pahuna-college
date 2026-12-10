@@ -37,7 +37,7 @@ export function DestinationCard({
     <Link href={`/explore#${slug}`}>
       <Card
         className={cn(
-          "group overflow-hidden border transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 h-full",
+          "group overflow-hidden border transition-all duration-300 hover:shadow-lg h-full",
           isActive && "ring-2 ring-primary shadow-xl -translate-y-0.5",
         )}
       >

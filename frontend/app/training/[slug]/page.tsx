@@ -131,45 +131,43 @@ export default async function TrainingDetailPage(
       {/* HERO — Color-coded per course */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       <section
-        className={`relative bg-linear-to-br ${colors.bg} text-white py-20 overflow-hidden`}
+        className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-16 lg:py-20 overflow-hidden"
       >
-        <div className="absolute top-10 right-10 w-72 h-72 bg-white/5 rounded-full blur-3xl" />
-        <div className="absolute bottom-10 left-10 w-80 h-80 bg-black/10 rounded-full blur-3xl" />
-
+        
         <Container className="relative z-10">
           {/* Breadcrumb */}
-          <nav className="flex items-center gap-2 text-sm text-white/60 mb-6">
-            <Link href="/training" className="hover:text-white transition-colors flex items-center gap-1">
+          <nav className="flex items-center gap-2 text-sm text-stone-600 mb-6">
+            <Link href="/training" className="hover:text-stone-900 transition-colors flex items-center gap-1">
               <ArrowLeft className="h-3.5 w-3.5" /> Training Academy
             </Link>
             <span>/</span>
-            <span className="text-white/90">{course.title}</span>
+            <span className="text-stone-800">{course.title}</span>
           </nav>
 
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-10">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white backdrop-blur-sm">
                   <Icon className="h-6 w-6" />
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  <Badge className="bg-white/20 text-white border-white/30">
+                  <Badge className="bg-white text-stone-900 border-stone-200">
                     {course.level}
                   </Badge>
-                  <Badge className="bg-white/20 text-white border-white/30">
+                  <Badge className="bg-white text-stone-900 border-stone-200">
                     {course.mode}
                   </Badge>
-                  <Badge className="bg-white/20 text-white border-white/30">
+                  <Badge className="bg-white text-stone-900 border-stone-200">
                     {course.category}
                   </Badge>
                 </div>
               </div>
 
-              <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl mb-3">
+              <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl mb-3 text-emerald-900">
                 {course.title}
               </h1>
-              <p className="text-lg text-white/80 mb-2">{course.tagline}</p>
-              <p className="text-sm text-white/70 max-w-2xl">
+              <p className="text-lg text-stone-800 mb-2">{course.tagline}</p>
+              <p className="text-sm text-stone-600 max-w-2xl">
                 {course.description}
               </p>
 
@@ -183,7 +181,7 @@ export default async function TrainingDetailPage(
                   asChild
                   variant="outline"
                   size="lg"
-                  className="border-white/70 bg-transparent text-white hover:bg-white hover:text-primary"
+                  className=""
                 >
                   <a href="tel:+977083520000">
                     <Phone className="mr-2 h-4 w-4" /> Call for Info
@@ -193,10 +191,10 @@ export default async function TrainingDetailPage(
             </div>
 
             {/* Quick Facts Card */}
-            <Card className="bg-white/10 border-white/20 backdrop-blur-sm text-white">
+            <Card className="bg-white border-stone-200 backdrop-blur-sm text-stone-900">
               <CardContent className="pt-6 space-y-3">
                 <h3 className="font-bold text-lg mb-2">Course Details</h3>
-                <Separator className="bg-white/20" />
+                <Separator className="bg-white" />
                 {[
                   { icon: Clock, label: "Duration", value: course.duration },
                   {
@@ -222,20 +220,20 @@ export default async function TrainingDetailPage(
                   },
                 ].map((item) => (
                   <div key={item.label} className="flex items-center gap-3 text-sm">
-                    <item.icon className="h-4 w-4 text-white/60 shrink-0" />
-                    <span className="text-white/60">{item.label}</span>
+                    <item.icon className="h-4 w-4 text-stone-600 shrink-0" />
+                    <span className="text-stone-600">{item.label}</span>
                     <span className="ml-auto text-right font-medium">
                       {item.value}
                     </span>
                   </div>
                 ))}
-                <Separator className="bg-white/20" />
-                <p className="text-xs text-white/60">
+                <Separator className="bg-white" />
+                <p className="text-xs text-stone-600">
                   <Calendar className="h-3 w-3 inline mr-1" />
                   {course.batchInfo}
                 </p>
                 {course.prerequisites && (
-                  <p className="text-xs text-white/60">
+                  <p className="text-xs text-stone-600">
                     <BookOpen className="h-3 w-3 inline mr-1" />
                     Prerequisites: {course.prerequisites}
                   </p>
@@ -249,7 +247,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* CURRICULUM */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Course Curriculum"
@@ -287,7 +285,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* INSTRUCTOR */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <div className="mx-auto max-w-3xl">
             <SectionHeader
@@ -331,7 +329,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* CERTIFICATION & CAREER OUTCOMES */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title="Certificate & Career Outcomes"
@@ -383,7 +381,7 @@ export default async function TrainingDetailPage(
       {/* STUDENT TESTIMONIALS (if any for this course) */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {testimonials.length > 0 && (
-        <section className="py-16 bg-muted/30">
+        <section className="py-16 lg:py-20 bg-muted/30">
           <Container>
             <SectionHeader
               title="Student Stories"
@@ -402,7 +400,7 @@ export default async function TrainingDetailPage(
       {/* COURSE FAQ */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {course.faqs.length > 0 && (
-        <section className="py-16">
+        <section className="py-16 lg:py-20">
           <Container>
             <div className="mx-auto max-w-3xl">
               <SectionHeader
@@ -438,7 +436,7 @@ export default async function TrainingDetailPage(
       {/* RELATED COURSES */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {relatedCourses.length > 0 && (
-        <section className="py-16">
+        <section className="py-16 lg:py-20">
           <Container>
             <SectionHeader
               title="Explore Other Courses"
@@ -463,7 +461,7 @@ export default async function TrainingDetailPage(
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* BOTTOM CTA */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-16 bg-muted/30">
+      <section className="py-16 lg:py-20 bg-muted/30">
         <Container>
           <TrainingCta variant="gradient" />
         </Container>

@@ -67,7 +67,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HERO — Dark, premium, authority-establishing                      */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="relative bg-linear-to-br from-slate-950 via-slate-900 to-slate-800 text-white overflow-hidden">
+      <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-primary/40 to-transparent" />
 
@@ -83,13 +83,13 @@ export default async function ConsultingPage() {
                 Registered Hotel Service Consultants
               </Badge>
 
-              <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.08]">
+              <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.08] text-emerald-900">
                 Grow Your{" "}
                 <span className="text-primary">Hospitality</span>{" "}
                 Business
               </h1>
 
-              <p className="mt-6 text-lg text-white/60 max-w-2xl leading-relaxed">
+              <p className="mt-6 text-lg text-stone-600 max-w-2xl leading-relaxed">
                 {consultingCopy.hero.description}
               </p>
 
@@ -108,7 +108,7 @@ export default async function ConsultingPage() {
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-white/70 bg-transparent text-white hover:bg-white hover:text-primary font-semibold px-8"
+                  className="font-semibold px-8"
                 >
                   <a href={`tel:${SITE_CONFIG.phone}`}>
                     <Phone className="h-4 w-4 mr-2" />
@@ -124,14 +124,14 @@ export default async function ConsultingPage() {
                     key={badge.label}
                     className="flex items-center gap-3 text-sm"
                   >
-                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/10">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-white">
                       <badge.icon className="h-4 w-4 text-primary" />
                     </div>
                     <div>
-                      <p className="font-medium text-white/90">
+                      <p className="font-medium text-stone-800">
                         {badge.label}
                       </p>
-                      <p className="text-xs text-white/50">{badge.desc}</p>
+                      <p className="text-xs text-stone-500">{badge.desc}</p>
                     </div>
                   </div>
                 ))}
@@ -143,13 +143,13 @@ export default async function ConsultingPage() {
               {consultingStats.map((stat) => (
                 <Card
                   key={stat.label}
-                  className="bg-white/5 border-white/10 backdrop-blur-sm"
+                  className="bg-white border-stone-200 backdrop-blur-sm"
                 >
                   <CardContent className="pt-5 pb-4 text-center">
                     <p className="text-3xl font-bold text-primary">
                       {stat.value}
                     </p>
-                    <p className="text-xs text-white/60 mt-1">{stat.label}</p>
+                    <p className="text-xs text-stone-600 mt-1">{stat.label}</p>
                   </CardContent>
                 </Card>
               ))}
@@ -161,7 +161,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* WHO WE SERVE                                                       */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-14 border-b">
+      <section className="py-16 lg:py-20 border-b">
         <Container>
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-muted-foreground">
             <span className="font-semibold text-foreground">We serve:</span>
@@ -178,7 +178,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* SERVICE CATEGORIES                                                 */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title={consultingCopy.services.title}
@@ -214,7 +214,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* CASE STUDIES                                                        */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <SectionHeader
             title={consultingCopy.caseStudies.title}
@@ -231,7 +231,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* TESTIMONIALS                                                        */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-20 bg-muted/20">
+      <section className="py-16 lg:py-20 bg-muted/20">
         <Container>
           <SectionHeader
             title={consultingCopy.testimonials.title}
@@ -248,7 +248,7 @@ export default async function ConsultingPage() {
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* WHY CHOOSE US                                                       */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      <section className="py-24">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>

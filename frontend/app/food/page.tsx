@@ -34,7 +34,7 @@ export default async function FoodPage() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-[#f8f1e4] py-20 sm:py-24">
+      <section className="relative overflow-hidden bg-stone-100 py-16 sm:py-20">
         <div className="absolute inset-x-0 bottom-0 h-24 bg-linear-to-t from-background to-transparent" />
         <Container className="relative">
           <div className="max-w-3xl">
@@ -69,7 +69,7 @@ export default async function FoodPage() {
         </Container>
       </section>
 
-      <section className="py-12">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-6">
             {FOOD_CATEGORIES.map((category) => (
@@ -87,7 +87,7 @@ export default async function FoodPage() {
       </section>
 
       {featuredProviders.length > 0 && (
-        <section className="py-12">
+        <section className="py-16 lg:py-20">
           <Container>
             <div className="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
@@ -135,9 +135,9 @@ export default async function FoodPage() {
         </Container>
       </section>
 
-      <section className="bg-muted/30 py-16">
+      <section className="bg-muted/30 py-16 lg:py-20">
         <Container>
-          <div className="rounded-3xl border border-primary/20 bg-white p-8 text-center shadow-sm">
+          <div className="rounded-2xl border border-primary/20 bg-white p-8 text-center shadow-sm">
             <MessageCircle className="mx-auto h-10 w-10 text-primary" />
             <h2 className="mt-4 text-2xl font-bold tracking-tight">
               Suggest a food place

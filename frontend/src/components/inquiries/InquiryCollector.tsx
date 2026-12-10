@@ -192,7 +192,7 @@ export function InquiryCollector({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[92vh] overflow-y-auto rounded-3xl border-emerald-100 bg-amber-50/95 p-0 shadow-2xl sm:max-w-2xl">
+      <DialogContent className="max-h-[92vh] overflow-y-auto rounded-2xl border-emerald-100 bg-amber-50/95 p-0 shadow-2xl sm:max-w-2xl">
         <div className="bg-card p-6 sm:p-8">
           <DialogHeader>
             <div className="mb-2 flex flex-wrap gap-2">

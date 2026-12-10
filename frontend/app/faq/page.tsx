@@ -33,7 +33,7 @@ export default function FAQPage() {
       />
 
       {/* Hero */}
-      <section className="relative bg-linear-to-br from-slate-100/80 via-indigo-50/40 to-background py-20">
+      <section className="relative bg-stone-100 border-b border-stone-200 py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <Badge variant="secondary" className="mb-4">
@@ -50,7 +50,7 @@ export default function FAQPage() {
       </section>
 
       {/* FAQ Accordion */}
-      <section className="py-16">
+      <section className="py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-3xl">
             <Accordion type="single" collapsible className="w-full">
