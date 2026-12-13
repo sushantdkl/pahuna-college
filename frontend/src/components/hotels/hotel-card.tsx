@@ -14,6 +14,7 @@ import {
 import { InquiryCollectorButton } from "@/components/inquiries/InquiryCollectorButton";
 import { AddToTripButton } from "@/components/trip-planner/add-to-trip-button";
 import { getImageOrPlaceholder, isBackendUploadImage } from "@/lib/assets";
+import { typeKey } from "@/lib/services/hotels";
 import { cn, formatPrice } from "@/lib/utils";
 
 interface HotelCardProps {
@@ -46,7 +47,7 @@ interface HotelCardProps {
   dashboardId?: string;
 }
 
-const STAY_TYPES = new Set(["HOTEL", "RESORT", "GUEST_HOUSE", "GUESTHOUSE", "HOMESTAY", "LODGE"]);
+const STAY_TYPES = new Set(["HOTEL", "RESORT", "GUEST_HOUSE", "GUESTHOUSE", "HOMESTAY", "LODGE", "INN"]);
 
 function verificationBadge(status?: string | null) {
   if (status === "VERIFIED" || status === "PARTNER") return "Verified";
@@ -86,7 +87,7 @@ export function HotelCard({
   const displayPrice = priceFrom ?? priceMin ?? null;
   const chips = [...(services ?? []), ...amenities].filter(Boolean);
   const displayLocation = [district, area || address].filter(Boolean).join(" / ");
-  const isStay = STAY_TYPES.has(propertyType);
+  const isStay = STAY_TYPES.has(typeKey(propertyType));
   const inquiryLabel = isStay ? "Ask Availability" : "Send Inquiry";
   const image = getImageOrPlaceholder(coverImage, isStay ? "stay" : "service");
 

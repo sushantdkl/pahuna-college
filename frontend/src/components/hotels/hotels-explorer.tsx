@@ -4,6 +4,7 @@
 import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Building2, Compass } from "lucide-react";
+import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { HotelCard } from "./hotel-card";
@@ -11,9 +12,10 @@ import { HotelFilterBar } from "./hotel-filters";
 import { MapModal } from "@/components/maps/map-modal";
 import { MapPreviewCard } from "@/components/maps/map-preview-card";
 import { hasVerifiedCoordinates } from "@/components/maps/provider-map";
-import { filterAndSortHotels } from "@/lib/services/hotels";
+import { filterAndSortHotels, filterChoices } from "@/lib/services/hotels";
+import { emptyHotelFilters, filtersFromQuery, queryFromFilters } from "@/lib/hotel-filter-url";
 import { EmptyState } from "@/components/shared/empty-state";
-import { PRICE_RANGES, PROVIDER_TYPES } from "@/lib/constants";
+import { PRICE_RANGES } from "@/lib/constants";
 import type { HotelFilters } from "@/lib/validations";
 
 interface ExplorerHotel {
@@ -50,17 +52,19 @@ interface HotelsExplorerProps {
 }
 
 export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerProps) {
-  const [filters, setFilters] = useState<HotelFilters>({
-    search: "",
-    propertyType: null,
-    district: null,
-    priceRange: null,
-    starRating: null,
-    verificationStatus: null,
-    amenities: [],
-    location: "",
-    sortBy: "featured",
-  });
+  const [filters, setFilters] = useState<HotelFilters>(() => filtersFromQuery(window.location.search));
+
+  const changeFilters = (next: HotelFilters) => {
+    setFilters(next);
+    const query = queryFromFilters(next);
+    window.history.replaceState(window.history.state, "", query ? `?${query}` : window.location.pathname);
+  };
+
+  const clearFilters = () => {
+    const previous = filters;
+    changeFilters(emptyHotelFilters);
+    toast("Filters cleared", { action: { label: "Undo", onClick: () => changeFilters(previous) } });
+  };
 
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [isMapOpen, setIsMapOpen] = useState(false);
@@ -71,18 +75,20 @@ export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerP
     [hotels, filters],
   );
 
+  const choices = useMemo(() => filterChoices(hotels), [hotels]);
+
   const filterSummary = useMemo(() => {
     const parts: string[] = [];
     if (filters.district) parts.push(`District: ${filters.district}`);
     if (filters.propertyType) {
       const label =
-        PROVIDER_TYPES.find((type) => type.value === filters.propertyType)?.label ??
+        choices.types.find((type) => type.value === filters.propertyType)?.label ??
         filters.propertyType.replace(/_/g, " ");
       parts.push(`Type: ${label}`);
     }
     if (filters.priceRange) {
       const label =
-        PRICE_RANGES.find((range) => range.label === filters.priceRange)?.label ??
+        PRICE_RANGES.find((range) => `${range.min}-${range.max ?? ""}` === filters.priceRange)?.label ??
         filters.priceRange;
       parts.push(label);
     }
@@ -97,7 +103,7 @@ export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerP
       parts.push(`Sort: ${sortLabel[filters.sortBy]}`);
     }
     return parts;
-  }, [filters]);
+  }, [filters, choices]);
 
   const openMapForHotel = (slug?: string) => {
     if (slug) setSelectedSlug(slug);
@@ -108,7 +114,10 @@ export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerP
     <div>
       <HotelFilterBar
         filters={filters}
-        onChange={setFilters}
+        onChange={changeFilters}
+        onClear={clearFilters}
+        types={choices.types}
+        amenities={choices.amenities}
         totalResults={filteredHotels.length}
         totalHotels={hotels.length}
       />
@@ -134,6 +143,12 @@ export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerP
             </h2>
             <p className="text-sm text-muted-foreground">
               Public listings and verified providers across Surkhet and Karnali.
+            </p>
+            <p className="mt-2 max-w-2xl text-xs leading-relaxed text-muted-foreground">
+              <strong className="font-semibold text-foreground">Public Listing:</strong> details come from public
+              sources, so ask before you travel.{" "}
+              <strong className="font-semibold text-foreground">Verified:</strong> the Pahuna team has checked the
+              details.
             </p>
             {filterSummary.length > 0 && (
               <p className="mt-2 text-xs text-muted-foreground">
@@ -194,7 +209,7 @@ export function HotelsExplorer({ hotels, adminPreview = false }: HotelsExplorerP
             icon={<Compass className="h-14 w-14" />}
             title="No stays or services found"
             description="Try changing your filters or search another district in Karnali."
-            action={{ label: "Clear filters", href: "/hotels" }}
+            action={{ label: "Clear filters", onClick: clearFilters }}
           />
         )}
 

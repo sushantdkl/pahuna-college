@@ -269,13 +269,13 @@ export function StayRecommenderSection() {
                 </h2>
                 <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
                   Tell Pahuna your route, budget, and stay style, and get a shortlist of suitable matches from
-                  verified and public stay listings without changing the rest of the hotel experience.
+                  verified and public listings.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2 text-xs font-medium text-slate-600">
-                <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm">Route-aware filtering</span>
-                <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm">Budget + amenity matching</span>
-                <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm">Travel Concierge ready</span>
+                <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm">Fits your route</span>
+                <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm">Fits your budget</span>
+                <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm">Ask Pahuna AI for help</span>
               </div>
             </div>
 
@@ -286,7 +286,7 @@ export function StayRecommenderSection() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold">Find My Best Stay</p>
-                  <p className="text-xs text-white/60">Polished cards, fast shortlist, no page redesign.</p>
+                  <p className="text-xs text-white/60">Answer a few questions and get a short list.</p>
                 </div>
               </div>
               <div className="mt-5 space-y-3 text-sm text-white/70">
@@ -299,7 +299,7 @@ export function StayRecommenderSection() {
                   <ArrowRight className="h-4 w-4" />
                 </div>
                 <div className="flex items-center justify-between rounded-lg bg-white/5 px-4 py-3">
-                  <span>Sent to inquiry flow</span>
+                  <span>Ask the host directly</span>
                   <ArrowRight className="h-4 w-4" />
                 </div>
               </div>

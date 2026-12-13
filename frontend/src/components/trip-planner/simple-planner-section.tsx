@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Compass, MapPinned, Sparkles, WalletCards } from "lucide-react";
+import { Check, Compass, MapPinned, Sparkles, WalletCards } from "lucide-react";
 import { toast } from "sonner";
 import { createInquiryApi } from "@/lib/api/inquiries";
 import { useAuth } from "@/context/AuthContext";
@@ -51,6 +51,16 @@ const initialPlan = {
   interests: "",
   transport: "",
 };
+
+const planKey = "pahuna.planBrief.v1";
+
+function savePlan(plan: typeof initialPlan) {
+  try {
+    window.localStorage.setItem(planKey, JSON.stringify(plan));
+  } catch {
+    // storage can be blocked; the planner still works
+  }
+}
 
 type PlanForm = typeof initialPlan;
 type PlanField = keyof PlanForm;
@@ -120,6 +130,31 @@ export function SimplePlannerSection() {
     toast.success("Package selected in your trip planner");
   }, [searchParams]);
 
+  // bring back the last choices, so nobody has to remember them
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(window.localStorage.getItem(planKey) || "null");
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- storage exists only in the browser
+      if (saved) setPlan({ ...initialPlan, ...saved, ...(initialDestination ? { destination: initialDestination } : {}) });
+    } catch {
+      // unreadable draft: start empty
+    }
+  }, [initialDestination]);
+
+  const changePlan = (next: PlanForm) => {
+    setPlan(next);
+    savePlan(next);
+  };
+
+  const hasPlan = Object.values(plan).some((value) => value.trim());
+
+  const clearPlan = () => {
+    const previous = plan;
+    changePlan(initialPlan);
+    setError("");
+    toast("Plan cleared", { action: { label: "Undo", onClick: () => changePlan(previous) } });
+  };
+
   const title = useMemo(() => {
     const destination = plan.destination.trim();
     return destination
@@ -128,15 +163,16 @@ export function SimplePlannerSection() {
   }, [plan.destination]);
 
   const updateField = (name: PlanField, value: string) => {
-    setPlan((current) => ({ ...current, [name]: value }));
+    changePlan({ ...plan, [name]: value });
   };
 
   const chooseOption = (field: PlanField, mode: "append" | "replace", option: string) => {
-    setPlan((current) => ({
-      ...current,
-      [field]: mode === "append" ? appendValue(current[field], option) : option,
-    }));
+    const value = mode === "append" ? appendValue(plan[field], option) : plan[field] === option ? "" : option;
+    changePlan({ ...plan, [field]: value });
   };
+
+  const isChosen = (field: PlanField, option: string) =>
+    plan[field].split(",").some((value) => value.trim() === option);
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -150,10 +186,8 @@ export function SimplePlannerSection() {
       return;
     }
 
-    const hasPlanDetails = Object.values(plan).some((value) => value.trim());
-
-    if (!hasPlanDetails) {
-      setError("Add at least one trip detail before sending the plan.");
+    if (!hasPlan) {
+      setError("Your plan is empty. Choose a destination or the number of days, then send it.");
       return;
     }
 
@@ -165,8 +199,8 @@ export function SimplePlannerSection() {
         inquiryType: "TRAVEL_SUPPORT",
         message: formatPlanMessage(plan),
       });
-      setNotice("Your plan was sent to Pahuna and is now available in admin leads.");
-      setPlan(initialPlan);
+      setNotice("Your plan was sent. The Pahuna team will check it, and the answer will show on your profile under My inquiries.");
+      changePlan(initialPlan);
     } catch (submitError) {
       setError(
         submitError instanceof Error
@@ -206,9 +240,18 @@ export function SimplePlannerSection() {
                       key={option}
                       type="button"
                       onClick={() => chooseOption(field, mode, option)}
+                      aria-pressed={isChosen(field, option)}
                       className="rounded-full"
                     >
-                      <Badge variant="outline" className="bg-emerald-50/60 text-emerald-900 hover:bg-emerald-100">
+                      <Badge
+                        variant="outline"
+                        className={
+                          isChosen(field, option)
+                            ? "border-transparent bg-primary text-primary-foreground"
+                            : "bg-emerald-50/60 text-emerald-900 hover:bg-emerald-100"
+                        }
+                      >
+                        {isChosen(field, option) && <Check aria-hidden="true" />}
                         {option}
                       </Badge>
                     </button>
@@ -230,19 +273,24 @@ export function SimplePlannerSection() {
                 />
               </label>
             ))}
-            <div className="flex items-end">
-              <Button type="submit" disabled={isSubmitting || loading} className="h-11 w-full">
+            <div className="flex items-end gap-2">
+              <Button type="submit" disabled={isSubmitting || loading} className="h-11 flex-1">
                 {isSubmitting ? "Sending..." : "Send this plan"}
               </Button>
+              {hasPlan && (
+                <Button type="button" variant="outline" className="h-11" onClick={clearPlan}>
+                  Clear
+                </Button>
+              )}
             </div>
           </form>
           {notice ? (
-            <p className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
+            <p role="status" className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
               {notice}
             </p>
           ) : null}
           {error ? (
-            <p className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
+            <p role="alert" className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
               {error}
             </p>
           ) : null}

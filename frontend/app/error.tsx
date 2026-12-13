@@ -26,11 +26,11 @@ export default function GlobalError({
             <AlertTriangle className="h-10 w-10 text-destructive" />
           </div>
           <h1 className="text-2xl font-bold tracking-tight">
-            Something went wrong
+            This page could not load
           </h1>
           <p className="mt-3 text-muted-foreground leading-relaxed">
-            We encountered an unexpected error. This has been logged and our
-            team will look into it.
+            The problem is on our side or with your connection. Press Try Again.
+            If it still does not load, go back to Home and try a little later.
           </p>
           {error.digest && (
             <p className="mt-2 text-xs text-muted-foreground/60 font-mono">
