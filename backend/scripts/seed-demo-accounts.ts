@@ -7,6 +7,7 @@ import { MONGODB_URL } from "../src/configs/constant";
 import { hotelSeedData } from "../src/data/hotel-seed.data";
 import { HotelModel } from "../src/models/hotel.model";
 import { InquiryModel } from "../src/models/inquiry.model";
+import { PartnerApplicationModel } from "../src/models/partner-application.model";
 import { ReservationModel } from "../src/models/reservation.model";
 import { UserModel } from "../src/models/user.model";
 import { ReservationService } from "../src/services/reservation.service";
@@ -89,6 +90,35 @@ async function main() {
         estimatedTotal: room.pricePerNight * 2,
       });
     }
+  }
+  // Work waiting for the administrator: one hidden listing and one application.
+  if (!(await HotelModel.exists({ ownerId: provider._id, name: "Demo Waiting Homestay" }))) {
+    await HotelModel.create({
+      ownerId: provider._id,
+      name: "Demo Waiting Homestay",
+      description: "A family homestay with three rooms near Bulbule Lake.",
+      address: "Birendranagar-6, Surkhet",
+      district: "Surkhet",
+      propertyType: "Homestay",
+      priceMin: 1500,
+      priceMax: 2500,
+      amenities: ["Wi-Fi", "Home-cooked meals"],
+      contactPhone: "9800000002",
+      totalRooms: 3,
+      availableRooms: 2,
+      isActive: false,
+    });
+  }
+  if (!(await PartnerApplicationModel.exists({ email: "demo.partner@pahuna.com" }))) {
+    await PartnerApplicationModel.create({
+      businessName: "Demo Hillside Lodge",
+      partnerType: "HOTEL",
+      ownerName: "Demo Applicant",
+      email: "demo.partner@pahuna.com",
+      phone: "9800000003",
+      address: "Birendranagar, Surkhet",
+      totalRooms: 5,
+    });
   }
   console.log(`Demo visitor and provider are ready. "${listing.name}" is managed by provider@pahuna.com.`);
 }

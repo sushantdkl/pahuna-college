@@ -143,7 +143,7 @@ cd backend
 npm run seed:demo
 ```
 
-This adds the accounts below, links one existing stay to the demo provider, and adds one sample inquiry and reservation. It never deletes or overwrites other records, and it refuses to run when `NODE_ENV` is `production`.
+This adds the accounts below, links one existing stay to the demo provider, and adds one sample inquiry, one reservation, one listing waiting for approval and one partner application. It never deletes or overwrites other records, and it refuses to run when `NODE_ENV` is `production`.
 
 | Role | Email | Password |
 |---|---|---|
