@@ -76,8 +76,8 @@ The outline asks for about 5,000 words. The report is longer than that, so check
 | Consent form | `Pahuna_Consent_Form_Updated.docx` and the PDF include the role tested |
 | Visitor form | Published |
 | Service provider and administrator forms | Built in Google Forms, not published |
-| Figma role screens | Ready to add: run `pahuna-roles-plugin` in the Figma desktop app |
-| FigJam board | Still has the 50 original stories and some long dashes |
+| Figma role screens | Added: 14 low-fidelity and 14 high-fidelity screens, linked, with starting points for each role. Not tested with participants yet |
+| FigJam board | 58 stories, Sprint 8 and the administrator proto-persona |
 | README | Roles, setup, demo accounts and tests |
 
 ## 6. Known limits
@@ -95,5 +95,4 @@ The outline asks for about 5,000 words. The report is longer than that, so check
 - [ ] Add paper sketch photos, testing videos and signed consent forms
 - [ ] Publish the two role forms and paste their links into Appendix P
 - [ ] Collect answers and add the charts to Appendices E and G
-- [ ] Run the Figma role screens plugin
 - [ ] Deploy the backend
