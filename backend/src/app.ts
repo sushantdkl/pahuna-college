@@ -28,6 +28,7 @@ import inquiryRoutes from "./routes/inquiry.route";
 import itineraryRoutes from "./routes/itinerary.route";
 import newsletterSubscriberRoutes from "./routes/newsletter-subscriber.route";
 import partnerApplicationRoutes from "./routes/partner-application.route";
+import providerRoutes from "./routes/provider.route";
 import publicCatalogRoutes from "./routes/public-catalog.route";
 import reservationRoutes from "./routes/reservation.route";
 import adminReservationRoutes from "./routes/admin-reservation.route";
@@ -62,6 +63,7 @@ app.get("/", (req: Request, res: Response) => {
 // Auth endpoints are grouped under /api/v1/auth before reaching the user route/controller layers.
 app.use("/api/v1/auth", userRoutes);
 app.use("/api/v1", publicCatalogRoutes);
+app.use("/api/v1/provider", providerRoutes);
 app.use("/api/v1/admin/users", adminUserRoutes);
 app.use("/api/v1/admin/dashboard", adminDashboardRoutes);
 app.use("/api/v1/blog-posts", blogPostRoutes);

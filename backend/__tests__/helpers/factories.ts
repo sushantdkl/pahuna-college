@@ -29,3 +29,12 @@ export async function createAdmin(overrides: Record<string, unknown> = {}) {
     ...overrides,
   });
 }
+
+export async function createProvider(overrides: Record<string, unknown> = {}) {
+  return createUser({
+    fullName: `QA-TEST Provider ${stamp()}`,
+    email: qaEmail("provider"),
+    role: "provider",
+    ...overrides,
+  });
+}

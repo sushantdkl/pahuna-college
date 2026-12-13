@@ -5,6 +5,7 @@ import {
 } from "../dtos/partner-application.dto";
 import { HttpException } from "../exceptions/http-exception";
 import { PartnerApplicationModel } from "../models/partner-application.model";
+import { UserModel } from "../models/user.model";
 
 function escapeRegex(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -127,6 +128,15 @@ export class AdminPartnerApplicationService {
 
     if (!application) {
       throw new HttpException(404, "Partner application not found");
+    }
+
+    // Approval turns the applicant's existing traveller account into a provider
+    // account. Only an admin reaches this line, and admins are never changed.
+    if (payload.status === "APPROVED") {
+      await UserModel.updateOne(
+        { email: existing.email.toLowerCase().trim(), role: "user" },
+        { role: "provider" },
+      );
     }
 
     return application;

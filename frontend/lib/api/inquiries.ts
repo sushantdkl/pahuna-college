@@ -1,4 +1,4 @@
-import { apiPost } from "./axios-instance";
+import { apiGet, apiPost } from "./axios-instance";
 import type {
   CreateInquiryFormData,
   InquiryKind,
@@ -21,4 +21,13 @@ export type CreatedInquiry = {
 
 export async function createInquiryApi(data: CreateInquiryFormData) {
   return apiPost<CreatedInquiry>("/inquiries", data, true);
+}
+
+export type MyInquiry = Pick<
+  CreatedInquiry,
+  "_id" | "title" | "message" | "status" | "response" | "createdAt"
+> & { hotelName?: string };
+
+export async function getMyInquiriesApi() {
+  return apiGet<MyInquiry[]>("/inquiries/me?page=1&limit=20", true);
 }

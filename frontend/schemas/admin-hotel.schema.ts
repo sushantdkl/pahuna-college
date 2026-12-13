@@ -10,6 +10,7 @@ const optionalNumberInput = z.preprocess(
 
 export const adminHotelFormSchema = z
   .object({
+    ownerId: z.string().trim().optional(),
     name: z.string().trim().min(1, "Hotel name is required"),
     description: z.string().trim().min(1, "Description is required"),
     address: z.string().trim().min(1, "Address is required"),

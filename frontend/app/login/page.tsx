@@ -17,16 +17,20 @@ function safeRedirectFor(role: string | undefined) {
   const search = new URLSearchParams(window.location.search);
   const requested = search.get("redirect") || search.get("callbackUrl");
   const isAdmin = role?.toLowerCase() === "admin";
+  const isProvider = role?.toLowerCase() === "provider";
 
   if (requested?.startsWith("/") && !requested.startsWith("//")) {
     if (requested.startsWith("/admin")) {
       return isAdmin ? requested : "/";
     }
+    if (requested.startsWith("/provider")) {
+      return isProvider ? requested : "/";
+    }
 
     return requested;
   }
 
-  return isAdmin ? "/admin" : "/";
+  return isAdmin ? "/admin" : isProvider ? "/provider" : "/";
 }
 
 export default function LoginPage() {
@@ -117,7 +121,7 @@ export default function LoginPage() {
                 <span className="text-xl font-black text-emerald-800">PAHUNA</span>
               </Link>
               <h1 className="mt-6 text-3xl font-black tracking-tight">Sign in to Pahuna</h1>
-              <p className="mt-2 text-sm leading-6 text-stone-600">Use your traveler account. Admins can use the dedicated admin portal.</p>
+              <p className="mt-2 text-sm leading-6 text-stone-600">Travelers and service providers sign in here. Admins can use the dedicated admin portal.</p>
             </div>
 
             <form className="mt-8 space-y-5" onSubmit={handleSubmit}>
