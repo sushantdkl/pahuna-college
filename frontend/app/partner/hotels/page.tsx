@@ -19,12 +19,12 @@ import { Badge } from "@/components/ui/badge";
 import { HotelLeadForm } from "@/components/forms/hotel-lead-form";
 
 export const metadata: Metadata = {
-  title: "List Your Hotel — Partner With Pahuna",
+  title: "List Your Hotel - Partner With Pahuna",
   description:
     "Get your hotel listed on Pahuna. Receive qualified booking inquiries, boost visibility, and grow your business with our tourism platform.",
   alternates: { canonical: "/partner/hotels" },
   openGraph: {
-    title: "List Your Hotel — Partner With Pahuna",
+    title: "List Your Hotel - Partner With Pahuna",
     description: "Get your hotel listed on Surkhet’s #1 hospitality platform.",
   },
 };
@@ -229,11 +229,11 @@ export default function HotelPartnerPage() {
                 },
                 {
                   q: "How do bookings work?",
-                  a: "We operate an inquiry-first model. Guests submit booking inquiries through our platform, and we connect them with you. You handle the final confirmation and payment — we assist with the process.",
+                  a: "We operate an inquiry-first model. Guests submit booking inquiries through our platform, and we connect them with you. You handle the final confirmation and payment - we assist with the process.",
                 },
                 {
                   q: "What if my hotel is small or budget-category?",
-                  a: "We welcome all property types — from budget guesthouses to premium resorts. Surkhet needs diverse accommodation options for different traveler segments.",
+                  a: "We welcome all property types - from budget guesthouses to premium resorts. Surkhet needs diverse accommodation options for different traveler segments.",
                 },
                 {
                   q: "Can I update my listing information?",

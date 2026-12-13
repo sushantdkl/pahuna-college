@@ -61,7 +61,7 @@ export async function generateMetadata({
   const service = await getServiceBySlug(slug);
   if (!service) return { title: "Service Not Found" };
   return {
-    title: `${service.title} — B2B Consulting`,
+    title: `${service.title} - B2B Consulting`,
     description: service.shortDesc,
   };
 }
@@ -284,7 +284,7 @@ export default async function ServiceDetailPage({
         <Container>
           <SectionHeader
             title="What You'll Receive"
-            subtitle="Tangible deliverables — not just advice."
+            subtitle="Tangible deliverables - not just advice."
           />
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
@@ -362,7 +362,7 @@ export default async function ServiceDetailPage({
         <Container>
           <SectionHeader
             title="Explore Other Services"
-            subtitle="We offer end-to-end consulting — combine services for maximum impact."
+            subtitle="We offer end-to-end consulting - combine services for maximum impact."
             action={{ label: "All Services", href: "/consulting" }}
           />
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">

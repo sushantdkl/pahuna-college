@@ -40,7 +40,7 @@ export function ItinerariesMapSection({ itineraries }: ItinerariesMapSectionProp
         center={SURKHET_CENTER}
         zoom={ZOOM.city}
         className="w-full h-[280px] md:h-[350px] rounded-xl overflow-hidden"
-        fallbackLabel="Trip Ideas — Surkhet"
+        fallbackLabel="Trip Ideas - Surkhet"
       >
         {mappable.map((itin) => (
           <PahunaMarker

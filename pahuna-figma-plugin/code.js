@@ -1,4 +1,4 @@
-// Pahuna Hi-fi Builder — builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
+// Pahuna Hi-fi Builder - builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
 // using the Pahuna design system (variables, text styles, components) already in this file.
 // Safe to re-run: pages with the same name are replaced.
 
@@ -244,9 +244,9 @@ page('Explore Surkhet', async (f) => {
   const s = block(f, { name: 'Start here', bg: 'surface' }); heading(s, 'Start with what you need', 'Four ways in', null);
   const r = row(s, 24); await iconCard(r, 'bed', 'Stays', '48 verified hotels, homestays and lodges.', { link: 'Browse stays' }); await iconCard(r, 'food', 'Food', 'Dal-bhat, sel roti and Karnali specials.', { link: 'Find food' }); await iconCard(r, 'compass', 'Destinations', 'Temples, lakes and ridges near the valley.', { link: 'Explore places' }); await iconCard(r, 'route', 'Routes & cost', 'Bus, jeep and flight options with prices.', { link: 'Check routes' });
   const t = block(f, { name: 'Top places' }); await sectionHead(t, 'Most visited', 'Places locals love', 'Short trips from Birendranagar you can do in a morning.', 'All destinations');
-  const g = row(t, 24); await stay(g, 'Bulbule Taal', 'Birendranagar · 2 km', 'Best Oct–Mar · Easy', '15 min', H.sunset, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Kakrebihar', 'Birendranagar · 4 km', 'Heritage · 2–3 h', '20 min', H.kakre, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Deuti Bajai Temple', 'Surkhet · 6 km', 'Pilgrimage · 1–2 h', '25 min', H.dest2, { unit: ' by taxi', cta: 'Read guide →' });
+  const g = row(t, 24); await stay(g, 'Bulbule Taal', 'Birendranagar · 2 km', 'Best Oct-Mar · Easy', '15 min', H.sunset, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Kakrebihar', 'Birendranagar · 4 km', 'Heritage · 2-3 h', '20 min', H.kakre, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Deuti Bajai Temple', 'Surkhet · 6 km', 'Pilgrimage · 1-2 h', '25 min', H.dest2, { unit: ' by taxi', cta: 'Read guide →' });
   const k = block(f, { name: 'Know before you go', bg: 'surface-alt', py: 56 }); heading(k, 'Know before you go', 'Practical basics', null);
-  const kr = row(k, 24); for (const [ic, a, b] of [['cal', 'Best time', 'October to April: clear skies, 15–28°C'], ['plane', 'Getting there', '1 h flight from Kathmandu, or 14 h by bus'], ['chat', 'Language', 'Nepali; English in most hotels'], ['wallet', 'Money', 'NPR cash; ATMs in Birendranagar']]) { const c = card(kr, { gap: 10 }); c.appendChild(icon(ic, 'marigold', 22)); c.appendChild(await T(a, 'Label M', 'ink')); await para(c, b, 'Body S', 'ink-2'); }
+  const kr = row(k, 24); for (const [ic, a, b] of [['cal', 'Best time', 'October to April: clear skies, 15-28°C'], ['plane', 'Getting there', '1 h flight from Kathmandu, or 14 h by bus'], ['chat', 'Language', 'Nepali; English in most hotels'], ['wallet', 'Money', 'NPR cash; ATMs in Birendranagar']]) { const c = card(kr, { gap: 10 }); c.appendChild(icon(ic, 'marigold', 22)); c.appendChild(await T(a, 'Label M', 'ink')); await para(c, b, 'Body S', 'ink-2'); }
   footer(f);
 });
 
@@ -317,7 +317,7 @@ page('Food Details', async (f) => {
   const t = col(r, 18); await eyebrow(t, 'Main · Served all day'); t.appendChild(await T('Thakali dal-bhat set', 'Display L', 'green-900', { w: 480 })); t.appendChild(await T('दाल भात तरकारी', 'Nepali', 'ink'));
   await para(t, 'Rice, black lentil dal, seasonal greens, pickles and ghee, refilled until you say “pugyo” (enough). The everyday meal of Karnali and the best value in town.', 'Body L', 'ink-2');
   const tags = row(t, 8); await pill(tags, 'Vegetarian option'); await pill(tags, 'Mild spice', 'gold'); await pill(tags, 'Gluten-free', 'grey');
-  await kv(t, 'Typical price', 'Rs 300–450', { strong: true }); await kv(t, 'Best time', 'Lunch, 11:00–14:00');
+  await kv(t, 'Typical price', 'Rs 300-450', { strong: true }); await kv(t, 'Best time', 'Lunch, 11:00-14:00');
   const w = block(f, { name: 'Where to try', bg: 'surface' }); heading(w, 'Where to try it', 'Three places we trust', null);
   const at = grid(w, 3); const pl = [['Thakali Bhanchha Ghar', 'Birendranagar Chowk · 0.4 km', '4.8 · 210 reviews', 'Rs 380', H.d5], ['Karnali Bhojanalaya', 'Near bus park · 1.2 km', '4.6 · 95 reviews', 'Rs 320', H.d6], ['Valley View Kitchen', 'Valley View Resort · 2 km', '4.9 · 64 reviews', 'Rs 450', H.valley]];
   for (let i = 0; i < 3; i++) await stay(at(i), pl[i][0], pl[i][1], pl[i][2], pl[i][3], pl[i][4], { unit: ' per set', cta: 'Get directions →' });
@@ -327,7 +327,7 @@ page('Food Details', async (f) => {
 page('Destinations', async (f) => {
   await splitHero(f, { eyebrow: '10 districts of Karnali', title: 'Lakes, ridges and old stones.', ital: 'old stones.', body: 'From Bulbule in the valley to Rara in Mugu. Guides written with locals, with travel times from Birendranagar.', img: H.rara, crop: RARA_CROP, caption: 'Rara Lake, Mugu', search: 'Search a place or district' });
   const g = block(f, { name: 'All destinations', gap: 24 }); await chips(g, ['All districts', 'Surkhet', 'Mugu', 'Jumla', 'Dailekh', 'Humla', 'Kalikot'], 0);
-  const at = grid(g, 6); const d = [['Rara Lake', 'Mugu', 'Best Apr–Nov · Moderate', '1 h flight', H.rara], ['Bulbule Taal', 'Surkhet', 'Best Oct–Mar · Easy', '15 min', H.sunset], ['Kakrebihar', 'Surkhet', 'Heritage · Easy', '20 min', H.kakre], ['Panchakoshi', 'Dailekh', 'Pilgrimage · Moderate', '3 h drive', H.dest1], ['Sinja Valley', 'Jumla', 'History · Moderate', '1 day', H.dest4], ['Limi Valley', 'Humla', 'Trek · Hard', '3 days', H.mountain]];
+  const at = grid(g, 6); const d = [['Rara Lake', 'Mugu', 'Best Apr-Nov · Moderate', '1 h flight', H.rara], ['Bulbule Taal', 'Surkhet', 'Best Oct-Mar · Easy', '15 min', H.sunset], ['Kakrebihar', 'Surkhet', 'Heritage · Easy', '20 min', H.kakre], ['Panchakoshi', 'Dailekh', 'Pilgrimage · Moderate', '3 h drive', H.dest1], ['Sinja Valley', 'Jumla', 'History · Moderate', '1 day', H.dest4], ['Limi Valley', 'Humla', 'Trek · Hard', '3 days', H.mountain]];
   for (let i = 0; i < 6; i++) { const c = await stay(at(i), d[i][0], d[i][1] + ' district', d[i][2], d[i][3], d[i][4], { unit: ' from Surkhet', cta: 'Read guide →' }); if (i === 0) { const im = c.findOne(x => x.name === 'Image'); IMG(im, H.rara, RARA_CROP); } }
   footer(f);
 });
@@ -341,7 +341,7 @@ page('Destination Guide', async (f) => {
   await articleBody(L, [['Overview', ['The stone ruins of a 12th-century Buddhist and Hindu temple sit in a quiet sal forest above Birendranagar. Carved stones lie where they fell, and a short loop walk takes you past all of them.']], ['How to get there', ['Taxi or scooter from Birendranagar takes about 20 minutes. Paths inside the site are gentle and suit most visitors.']], ['Good to know', []]]);
   await bullets(L, ['Go early: morning light is best and it is cooler.', 'Remove shoes near the main shrine.', 'There is no café on site; carry water.', 'Combine with Bulbule Taal on the way back.']);
   const R = col(body, 20, { w: 360 }); const c = card(R, { gap: 14, name: 'Facts' }); c.appendChild(await T('Quick facts', 'Display S', 'green-900'));
-  await kv(c, 'From Birendranagar', '4 km · 20 min'); await kv(c, 'Entry', 'Free'); await kv(c, 'Time needed', '2–3 hours'); await kv(c, 'Best time', 'Oct–Mar, mornings'); await kv(c, 'Difficulty', 'Easy');
+  await kv(c, 'From Birendranagar', '4 km · 20 min'); await kv(c, 'Entry', 'Free'); await kv(c, 'Time needed', '2-3 hours'); await kv(c, 'Best time', 'Oct-Mar, mornings'); await kv(c, 'Difficulty', 'Easy');
   const ab = btn('Add to my trip', 'Primary'); add(c, ab, { fw: true }); ab.primaryAxisAlignItems = 'CENTER';
   const n = card(R, { gap: 14, name: 'Nearby stays' }); n.appendChild(await T('Stay nearby', 'Display S', 'green-900'));
   for (const [nm, p, hs] of [['Kakrebihar Homestay', 'Rs 2,400', H.g2], ['Valley View Resort', 'Rs 5,500', H.valley]]) { const r = row(n, 12, { cross: 'CENTER' }); r.appendChild(pic(64, 56, hs, 'md')); const t = col(r, 2); t.appendChild(await T(nm, 'Label S', 'ink')); t.appendChild(await T(p + ' / night', 'Caption', 'ink-2')); }
@@ -351,7 +351,7 @@ page('Destination Guide', async (f) => {
 page('Experiences', async (f) => {
   await splitHero(f, { eyebrow: 'Beyond the stay', title: 'Experiences with local hands.', ital: 'local hands.', body: 'Rafting, Tharu evenings, heritage walks and cooking classes, run by people from Karnali.', img: H.raft, caption: 'Rafting the Karnali near Chisapani' });
   const g = block(f, { name: 'All experiences', gap: 24 }); await chips(g, ['All', 'Adventure', 'Culture', 'Nature', 'Food', 'Half day'], 0);
-  const at = grid(g, 6); const e = [['Adventure', 'Rafting the wild Karnali', 'Grade III–IV rapids with certified guides and riverside lunch.', 'Full day · from Rs 4,500', H.raft], ['Culture', 'A Tharu village evening', 'Stick dance, dinner and stories with a Tharu family.', '3 h · from Rs 1,800', H.tharu], ['Heritage', 'Kakrebihar sunrise walk', 'A guided loop through the ruins at first light.', '2 h · from Rs 900', H.kakre], ['Nature', 'Sunset boat at Bulbule', 'Quiet water, birds and the valley turning gold.', '1 h · from Rs 600', H.sunset], ['Food', 'Cook dal-bhat with Kamala', 'Market visit, cooking and lunch in a family kitchen.', '4 h · from Rs 2,200', H.tea], ['Trek', 'Ridge walk to Gutu', 'Villages, terraces and a homestay night.', '2 days · from Rs 7,500', H.flags]];
+  const at = grid(g, 6); const e = [['Adventure', 'Rafting the wild Karnali', 'Grade III-IV rapids with certified guides and riverside lunch.', 'Full day · from Rs 4,500', H.raft], ['Culture', 'A Tharu village evening', 'Stick dance, dinner and stories with a Tharu family.', '3 h · from Rs 1,800', H.tharu], ['Heritage', 'Kakrebihar sunrise walk', 'A guided loop through the ruins at first light.', '2 h · from Rs 900', H.kakre], ['Nature', 'Sunset boat at Bulbule', 'Quiet water, birds and the valley turning gold.', '1 h · from Rs 600', H.sunset], ['Food', 'Cook dal-bhat with Kamala', 'Market visit, cooking and lunch in a family kitchen.', '4 h · from Rs 2,200', H.tea], ['Trek', 'Ridge walk to Gutu', 'Villages, terraces and a homestay night.', '2 days · from Rs 7,500', H.flags]];
   for (let i = 0; i < 6; i++) story(at(i), ...e[i]);
   footer(f);
 });
@@ -359,7 +359,7 @@ page('Experiences', async (f) => {
 page('Itineraries', async (f) => {
   await textHero(f, { eyebrow: 'Ready-made plans', title: 'Itineraries you can start today.', ital: 'start today.', body: 'Tested routes with day-by-day stops, travel times and real costs. Use one as-is or change it in the planner.' });
   const b = block(f, { name: 'List', py: 24, gap: 28 });
-  const its = [['3 days · Easy', 'Surkhet valley weekend', ['Day 1  Arrive, Bulbule Taal at sunset', 'Day 2  Kakrebihar sunrise, Deuti Bajai, Tharu evening', 'Day 3  Market breakfast, fly home'], 'from Rs 12,000', H.sunset], ['5 days · Moderate', 'Karnali river and ridges', ['Day 1–2  Surkhet valley', 'Day 3  Drive to Chisapani, rafting', 'Day 4  Gutu ridge homestay', 'Day 5  Return to Birendranagar'], 'from Rs 26,500', H.raft], ['7 days · Adventurous', 'Rara Lake by air', ['Day 1  Surkhet', 'Day 2  Fly to Talcha, walk to Rara', 'Day 3–5  Around the lake', 'Day 6–7  Fly back via Surkhet'], 'from Rs 58,000', H.rara]];
+  const its = [['3 days · Easy', 'Surkhet valley weekend', ['Day 1  Arrive, Bulbule Taal at sunset', 'Day 2  Kakrebihar sunrise, Deuti Bajai, Tharu evening', 'Day 3  Market breakfast, fly home'], 'from Rs 12,000', H.sunset], ['5 days · Moderate', 'Karnali river and ridges', ['Day 1-2  Surkhet valley', 'Day 3  Drive to Chisapani, rafting', 'Day 4  Gutu ridge homestay', 'Day 5  Return to Birendranagar'], 'from Rs 26,500', H.raft], ['7 days · Adventurous', 'Rara Lake by air', ['Day 1  Surkhet', 'Day 2  Fly to Talcha, walk to Rara', 'Day 3-5  Around the lake', 'Day 6-7  Fly back via Surkhet'], 'from Rs 58,000', H.rara]];
   for (let i = 0; i < its.length; i++) {
     const c = AL('HORIZONTAL', { gap: 40, p: 24, bg: 'surface', radius: 'lg', stroke: 'line', cross: 'CENTER', name: 'Itinerary' }); add(b, c, { fw: true });
     c.appendChild(pic(380, 260, its[i][4], 'md', 'Image', i === 2 ? RARA_CROP : null)); const t = col(c, 12); await eyebrow(t, its[i][0]); t.appendChild(await T(its[i][1], 'Display M', 'green-900'));
@@ -375,11 +375,11 @@ page('Trip Planner', async (f) => {
   const b = block(f, { name: 'Planner', py: 16, gap: 32 }); await steps(b, ['Dates', 'Budget & pace', 'Interests', 'Review'], 1);
   const r = row(b, 32, { name: 'Body' }); r.counterAxisAlignItems = 'MIN';
   const L = card(r, { gap: 24, p: 36, name: 'Form' }); L.appendChild(await T('What budget feels right?', 'Display M', 'green-900')); await para(L, 'Per person, per day, including stay and food. Travel to Surkhet is added later.', 'Body S', 'ink-2');
-  const opts = row(L, 16); for (const [n, p, d, sel] of [['Simple', 'Rs 2–3k', 'Homestays and local food', false], ['Comfortable', 'Rs 4–6k', 'Good hotels, some guided trips', true], ['Special', 'Rs 8k+', 'Best rooms, private guides', false]]) { const o = card(opts, { gap: 8, p: 20, bg: sel ? 'green-100' : 'surface' }); if (sel) { o.strokes = [P('green-700')]; o.strokeWeight = 2; } o.appendChild(await T(n, 'Label M', sel ? 'green-900' : 'ink')); o.appendChild(await T(p, 'Display S', 'green-900')); await para(o, d, 'Caption', 'ink-2'); }
+  const opts = row(L, 16); for (const [n, p, d, sel] of [['Simple', 'Rs 2-3k', 'Homestays and local food', false], ['Comfortable', 'Rs 4-6k', 'Good hotels, some guided trips', true], ['Special', 'Rs 8k+', 'Best rooms, private guides', false]]) { const o = card(opts, { gap: 8, p: 20, bg: sel ? 'green-100' : 'surface' }); if (sel) { o.strokes = [P('green-700')]; o.strokeWeight = 2; } o.appendChild(await T(n, 'Label M', sel ? 'green-900' : 'ink')); o.appendChild(await T(p, 'Display S', 'green-900')); await para(o, d, 'Caption', 'ink-2'); }
   L.appendChild(await T('Pace', 'Label M', 'ink')); await chips(L, ['Slow', 'Balanced', 'Packed'], 1);
   const nav = row(L, 12, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); nav.paddingTop = 8; nav.appendChild(btn('Back', 'Link', false)); nav.appendChild(btn('Continue to interests', 'Primary'));
   const R = card(r, { w: 340, gap: 14, bg: 'surface-alt', stroke: false, name: 'Summary' }); R.appendChild(await T('Your trip so far', 'Display S', 'green-900'));
-  await kv(R, 'Dates', '14–17 Dec · 3 nights'); await kv(R, 'Travellers', '2 adults'); await kv(R, 'Budget', 'Comfortable'); await kv(R, 'Pace', 'Balanced'); divider(R); await kv(R, 'Estimated total', 'Rs 31,000', { strong: true, c: 'green-900' }); await para(R, 'Estimate only. Final prices come from hosts.', 'Caption', 'muted');
+  await kv(R, 'Dates', '14-17 Dec · 3 nights'); await kv(R, 'Travellers', '2 adults'); await kv(R, 'Budget', 'Comfortable'); await kv(R, 'Pace', 'Balanced'); divider(R); await kv(R, 'Estimated total', 'Rs 31,000', { strong: true, c: 'green-900' }); await para(R, 'Estimate only. Final prices come from hosts.', 'Caption', 'muted');
   footer(f);
 });
 
@@ -403,7 +403,7 @@ page('Routes & Cost', async (f) => {
   const b = block(f, { name: 'Calculator', py: 16, gap: 24 });
   const c = card(b, { gap: 20, p: 28, name: 'Route form' }); const r = row(c, 16, { cross: 'MAX' }); input(r, 'From', 'Kathmandu'); input(r, 'To', 'Birendranagar, Surkhet'); input(r, 'Travellers', '2'); const go = btn('Compare routes'); r.appendChild(go);
   await chips(c, ['All modes', 'Flight', 'Tourist bus', 'Night bus', 'Private jeep'], 0);
-  await table(b, ['Mode', 'Time', 'Cost per person', 'Departures', 'Comfort'], [['Flight (Buddha, Yeti)', '1 h', 'Rs 9,500–12,000', 'Daily · 3 flights', 'Best'], ['Tourist bus', '13–14 h', 'Rs 2,200', 'Daily · 06:30', 'Good'], ['Night bus', '15 h', 'Rs 1,800', 'Daily · 16:00', 'Basic'], ['Private jeep', '12 h', 'Rs 28,000 per jeep', 'On request', 'Good']], [300, 140, 240, 220, 180], 4);
+  await table(b, ['Mode', 'Time', 'Cost per person', 'Departures', 'Comfort'], [['Flight (Buddha, Yeti)', '1 h', 'Rs 9,500-12,000', 'Daily · 3 flights', 'Best'], ['Tourist bus', '13-14 h', 'Rs 2,200', 'Daily · 06:30', 'Good'], ['Night bus', '15 h', 'Rs 1,800', 'Daily · 16:00', 'Basic'], ['Private jeep', '12 h', 'Rs 28,000 per jeep', 'On request', 'Good']], [300, 140, 240, 220, 180], 4);
   const tips = block(f, { name: 'Tips', py: 48 }); heading(tips, 'Local tips', 'Before you book', null); const tr = row(tips, 24);
   await iconCard(tr, 'cal', 'Book flights early', 'Dashain and Tihar flights sell out weeks ahead.'); await iconCard(tr, 'bus', 'Pick a day bus', 'Daylight roads are safer and the views are better.'); await iconCard(tr, 'wallet', 'Carry cash', 'Bus counters and taxis rarely take cards.');
   footer(f);
@@ -511,7 +511,7 @@ page('Partner', async (f) => {
 page('Contact', async (f) => {
   const b = block(f, { name: 'Contact', dir: 'HORIZONTAL', gap: 72, py: 72 }); b.counterAxisAlignItems = 'MIN';
   const L = col(b, 24, { w: 440 }); await eyebrow(L, 'Contact us'); L.appendChild(await T('We are in Birendranagar. Say namaste.', 'Display L', 'green-900', { w: 440, ital: 'Say namaste.' })); await para(L, 'Questions about a stay, a route or partnering? We reply within one working day.', 'Body L', 'ink-2');
-  for (const [ic, t, s] of [['mail', 'hello@pahuna.app', 'Email · replies within 24 h'], ['phone', '+977 83-5XXXXX', 'Sun–Fri, 9:00–17:00'], ['pin', 'Ward 6, Birendranagar', 'Surkhet, Karnali Province']]) { const r = row(L, 16, { cross: 'CENTER' }); const bx = AL('HORIZONTAL', { p: 12, bg: 'green-100', radius: 'md' }); bx.appendChild(icon(ic, 'green-700', 20)); r.appendChild(bx); const tt = col(r, 2); tt.appendChild(await T(t, 'Label M', 'ink')); tt.appendChild(await T(s, 'Caption', 'muted')); }
+  for (const [ic, t, s] of [['mail', 'hello@pahuna.app', 'Email · replies within 24 h'], ['phone', '+977 83-5XXXXX', 'Sun-Fri, 9:00-17:00'], ['pin', 'Ward 6, Birendranagar', 'Surkhet, Karnali Province']]) { const r = row(L, 16, { cross: 'CENTER' }); const bx = AL('HORIZONTAL', { p: 12, bg: 'green-100', radius: 'md' }); bx.appendChild(icon(ic, 'green-700', 20)); r.appendChild(bx); const tt = col(r, 2); tt.appendChild(await T(t, 'Label M', 'ink')); tt.appendChild(await T(s, 'Caption', 'muted')); }
   const c = card(b, { gap: 20, p: 36, name: 'Form' }); c.appendChild(await T('Send a message', 'Display M', 'green-900'));
   const r = row(c, 16); input(r, 'Name', 'Emma Keller'); input(r, 'Email', 'emma@example.com'); c.appendChild(await T('Topic', 'Label S', 'ink')); await chips(c, ['A stay', 'Routes', 'Partnering', 'Something else'], 0);
   input(c, 'Message', 'How can we help?', { h: 140 }); const sb = btn('Send message'); c.appendChild(sb);
@@ -563,13 +563,13 @@ page('Dashboard', async (f) => {
   const st = row(M, 20); stat(st, 'Upcoming trips', '2', 'Next: Surkhet, 14 Dec'); stat(st, 'Open inquiries', '3', '1 reply waiting'); stat(st, 'Saved places', '14', '3 added this week'); stat(st, 'Trip budget', 'Rs 31k', 'Rs 4k under plan');
   const mid = row(M, 20, { name: 'Middle' }); mid.counterAxisAlignItems = 'MIN';
   const up = card(mid, { gap: 16, name: 'Next trip' }); const uh = row(up, 12, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); uh.appendChild(await T('Next trip', 'Display S', 'green-900')); await pill(uh, 'In 4 days', 'gold');
-  const ur = row(up, 20, { cross: 'CENTER' }); ur.appendChild(pic(200, 140, H.sunset, 'md')); const ut = col(ur, 6); ut.appendChild(await T('Surkhet valley weekend', 'Label M', 'ink')); ut.appendChild(await T('14–17 Dec · 2 adults · Valley View Resort', 'Body S', 'ink-2')); ut.appendChild(btn('Open itinerary', 'Link'));
+  const ur = row(up, 20, { cross: 'CENTER' }); ur.appendChild(pic(200, 140, H.sunset, 'md')); const ut = col(ur, 6); ut.appendChild(await T('Surkhet valley weekend', 'Label M', 'ink')); ut.appendChild(await T('14-17 Dec · 2 adults · Valley View Resort', 'Body S', 'ink-2')); ut.appendChild(btn('Open itinerary', 'Link'));
   for (const [tm, x, done] of [['14 Dec', 'Fly KTM → Surkhet, 10:40', true], ['14 Dec', 'Bulbule sunset walk', false], ['15 Dec', 'Kakrebihar sunrise + Tharu evening', false]]) { const r = row(up, 12, { cross: 'CENTER' }); r.appendChild(icon(done ? 'check' : 'clock', done ? 'green-700' : 'muted', 18)); const a = await T(tm, 'Label S', 'ink'); r.appendChild(a); a.resize(56, a.height); r.appendChild(await T(x, 'Body S', 'ink-2')); }
   const sv = card(mid, { w: 320, gap: 14, name: 'Saved' }); sv.appendChild(await T('Saved places', 'Display S', 'green-900'));
   for (const [n, s, hs] of [['Rara Lake', 'Mugu · Destination', H.rara], ['Kakrebihar Homestay', 'Rs 2,400 / night', H.g2], ['Rafting the Karnali', 'Full day · Rs 4,500', H.raft]]) { const r = row(sv, 12, { cross: 'CENTER' }); r.appendChild(pic(56, 48, hs, 'md', 'Image', hs === H.rara ? RARA_CROP : null)); const t = col(r, 2); t.appendChild(await T(n, 'Label S', 'ink')); t.appendChild(await T(s, 'Caption', 'muted')); }
   sv.appendChild(btn('See all 14', 'Link'));
   M.appendChild(await T('Recent inquiries', 'Display S', 'green-900'));
-  await table(M, ['Stay / service', 'Dates', 'Guests', 'Est. total', 'Status'], [['Valley View Resort', '14–17 Dec', '2', 'Rs 12,430', 'Confirmed'], ['Tharu village evening', '15 Dec', '2', 'Rs 3,600', 'Pending reply'], ['Karnali rafting', '16 Dec', '2', 'Rs 9,000', 'Pending reply'], ['Bulbule Heritage Inn', '2–4 Nov', '1', 'Rs 7,600', 'Done']], [260, 150, 90, 150, 160], 4);
+  await table(M, ['Stay / service', 'Dates', 'Guests', 'Est. total', 'Status'], [['Valley View Resort', '14-17 Dec', '2', 'Rs 12,430', 'Confirmed'], ['Tharu village evening', '15 Dec', '2', 'Rs 3,600', 'Pending reply'], ['Karnali rafting', '16 Dec', '2', 'Rs 9,000', 'Pending reply'], ['Bulbule Heritage Inn', '2-4 Nov', '1', 'Rs 7,600', 'Done']], [260, 150, 90, 150, 160], 4);
 });
 
 page('404', async (f) => {
@@ -589,28 +589,28 @@ page('Packages', async (f) => {
   const s = block(f, { name: 'How it works', py: 16 }); await steps(s, ['Choose your style', 'Select duration', 'Inquire & customise'], 0);
   const t = block(f, { name: 'Tiers', gap: 24 }); await sectionHead(t, 'Pick a style', 'Budget, standard or premium', null, 'Open cost estimator');
   const tr = row(t, 24);
-  for (const [n, p, d, items, sel] of [['Budget', 'NPR 2,500 – 5,000 / day', 'Homestays, local food, shared transport.', ['Homestay or lodge', 'Local dal-bhat and momo', 'Public bus and jeep', 'Self-guided walks'], false], ['Standard', 'NPR 5,000 – 10,000 / day', 'Balanced comfort and guided planning.', ['Comfort stay', 'Restaurant meals', 'Private/local transport mix', 'Guided city loop'], true], ['Premium', 'NPR 10,000+ / day', 'Best rooms, private car and guide.', ['Resort stay', 'Chosen restaurants', 'Private car', 'Private guide'], false]]) {
+  for (const [n, p, d, items, sel] of [['Budget', 'NPR 2,500 - 5,000 / day', 'Homestays, local food, shared transport.', ['Homestay or lodge', 'Local dal-bhat and momo', 'Public bus and jeep', 'Self-guided walks'], false], ['Standard', 'NPR 5,000 - 10,000 / day', 'Balanced comfort and guided planning.', ['Comfort stay', 'Restaurant meals', 'Private/local transport mix', 'Guided city loop'], true], ['Premium', 'NPR 10,000+ / day', 'Best rooms, private car and guide.', ['Resort stay', 'Chosen restaurants', 'Private car', 'Private guide'], false]]) {
     const c = card(tr, { gap: 14, p: 28, bg: sel ? 'green-100' : 'surface', name: 'Tier/' + n }); if (sel) { c.strokes = [P('green-700')]; c.strokeWeight = 2; }
     const h = row(c, 8, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); h.appendChild(await T(n, 'Display S', 'green-900')); if (sel) await pill(h, 'Most chosen', 'gold');
     c.appendChild(await T(p, 'Label M', 'ink')); await para(c, d, 'Body S', 'ink-2'); await bullets(c, items);
   }
   const l = block(f, { name: 'Packages', gap: 24, bg: 'surface' }); heading(l, 'Packages', 'Ready-made Surkhet plans', null);
   const c = AL('HORIZONTAL', { gap: 40, p: 24, bg: 'bg', radius: 'lg', stroke: 'line', cross: 'CENTER', name: 'Package card' }); add(l, c, { fw: true });
-  c.appendChild(pic(380, 260, H.sunset, 'md')); const ct = col(c, 12); const pr = row(ct, 8); await pill(pr, 'Standard', 'green'); await pill(pr, '2 days', 'grey'); await pill(pr, '2–8 people', 'grey'); await pill(pr, 'Oct – Mar', 'grey');
+  c.appendChild(pic(380, 260, H.sunset, 'md')); const ct = col(c, 12); const pr = row(ct, 8); await pill(pr, 'Standard', 'green'); await pill(pr, '2 days', 'grey'); await pill(pr, '2-8 people', 'grey'); await pill(pr, 'Oct - Mar', 'grey');
   ct.appendChild(await T('Surkhet City Package', 'Display M', 'green-900')); await para(ct, 'Comfortable stay, local food and a guided Birendranagar loop.', 'Body M', 'ink-2');
   const bar = AL('HORIZONTAL', { name: 'Budget split', radius: 'pill' }); add(ct, bar, { fw: true }); bar.clipsContent = true;
   for (const [w, cc] of [[40, 'green-900'], [25, 'green-700'], [20, 'marigold'], [10, 'terracotta'], [5, 'line']]) { const r = figma.createRectangle(); r.resize(w * 5, 8); fill(r, cc); bar.appendChild(r); r.layoutGrow = w; }
   const lg = row(ct, 16); for (const [n, cc] of [['Stay 40%', 'green-900'], ['Food 25%', 'green-700'], ['Transport 20%', 'marigold'], ['Activities 10%', 'terracotta']]) { const it = AL('HORIZONTAL', { gap: 6, cross: 'CENTER' }); const d = figma.createEllipse(); d.resize(8, 8); fill(d, cc); it.appendChild(d); it.appendChild(await T(n, 'Caption', 'ink-2')); lg.appendChild(it); }
-  const ft = row(ct, 16, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); ft.paddingTop = 8; ft.appendChild(await T('NPR 8,000 – 12,000 per person', 'Label M', 'ink')); ft.appendChild(btn('View details', 'Link'));
+  const ft = row(ct, 16, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); ft.paddingTop = 8; ft.appendChild(await T('NPR 8,000 - 12,000 per person', 'Label M', 'ink')); ft.appendChild(btn('View details', 'Link'));
   const q = block(f, { name: 'Comparison', gap: 24 }); heading(q, 'Quick comparison', 'What each style includes', 'All prices per person. Choose the style that fits your budget.');
-  await table(q, ['Feature', 'Budget', 'Standard', 'Premium'], [['Stay', 'Homestay / lodge', 'Comfort hotel', 'Resort'], ['Meals', 'Local food', 'Restaurant meals', 'Chosen restaurants'], ['Transport', 'Public bus, jeep', 'Mixed', 'Private car'], ['Guide', 'Self-guided', 'City loop guide', 'Private guide'], ['Per day', 'NPR 2.5–5k', 'NPR 5–10k', 'NPR 10k+']], [280, 280, 280, 260]);
+  await table(q, ['Feature', 'Budget', 'Standard', 'Premium'], [['Stay', 'Homestay / lodge', 'Comfort hotel', 'Resort'], ['Meals', 'Local food', 'Restaurant meals', 'Chosen restaurants'], ['Transport', 'Public bus, jeep', 'Mixed', 'Private car'], ['Guide', 'Self-guided', 'City loop guide', 'Private guide'], ['Per day', 'NPR 2.5-5k', 'NPR 5-10k', 'NPR 10k+']], [280, 280, 280, 260]);
   await ctaBand(f, 'Want a custom package?', 'custom package?', 'Tell us your dates, group size and budget. We reply with a tailored plan and a final quote.', 'Send an inquiry', 'Open trip planner');
   footer(f);
 });
 
 page('Package Detail', async (f) => {
   await splitHero(f, { crumbs: ['Home', 'Packages', 'Surkhet City Package'], eyebrow: 'Standard package', title: 'Surkhet City Package', ital: 'City Package', body: 'A practical package covering Surkhet stays, local food, heritage stops and a guided Birendranagar loop.', img: H.kakre, actions: [['Inquire now'], ['Cost estimator', 'Secondary']] });
-  const st = block(f, { name: 'Facts', py: 0 }); const sr = row(st, 20); stat(sr, 'Duration', '2 days', 'Arrive day 1, leave day 2'); stat(sr, 'Price / person', 'NPR 8–12k', 'Estimate, confirmed on inquiry'); stat(sr, 'Group size', '2–8', 'People per booking'); stat(sr, 'Best season', 'Oct–Mar', 'Clear skies, mild days');
+  const st = block(f, { name: 'Facts', py: 0 }); const sr = row(st, 20); stat(sr, 'Duration', '2 days', 'Arrive day 1, leave day 2'); stat(sr, 'Price / person', 'NPR 8-12k', 'Estimate, confirmed on inquiry'); stat(sr, 'Group size', '2-8', 'People per booking'); stat(sr, 'Best season', 'Oct-Mar', 'Clear skies, mild days');
   const body = block(f, { name: 'Body', dir: 'HORIZONTAL', gap: 64 }); body.counterAxisAlignItems = 'MIN';
   const L = col(body, 24); L.appendChild(await T('Day-by-day plan', 'Display M', 'green-900'));
   for (const [d, t, acts, meals, night] of [['Day 1', 'Arrival and city food walk', ['Check in', 'Bulbule Lake', 'Local dinner'], 'Dinner', 'Birendranagar'], ['Day 2', 'Temple and heritage loop', ['Deuti Bajai Temple', 'Kakrebihar', 'Departure support'], 'Breakfast', 'Optional']]) {
@@ -621,14 +621,14 @@ page('Package Detail', async (f) => {
   L.appendChild(await T('Package highlights', 'Display S', 'green-900')); await bullets(L, ['Comfortable stay', 'Local food', 'Guided Surkhet loop']);
   const R = col(body, 16, { w: 380 }); const c = card(R, { gap: 14, name: 'Where your money goes' }); c.appendChild(await T('Where your money goes', 'Display S', 'green-900'));
   for (const [k, v, w] of [['Accommodation', '40%', 40], ['Food', '25%', 25], ['Transport', '20%', 20], ['Activities', '10%', 10], ['Misc', '5%', 5]]) { await kv(c, k, v); const tr = AL('HORIZONTAL', { radius: 'pill', bg: 'surface-alt', name: 'Track' }); add(c, tr, { fw: true }); tr.clipsContent = true; const b = figma.createRectangle(); b.resize(3.2 * w, 6); fill(b, 'green-700'); tr.appendChild(b); }
-  divider(c); await kv(c, 'Total per person', 'NPR 8,000 – 12,000', { strong: true, c: 'green-900' });
+  divider(c); await kv(c, 'Total per person', 'NPR 8,000 - 12,000', { strong: true, c: 'green-900' });
   const bk = card(R, { gap: 12, bg: 'surface-alt', stroke: false, name: 'Book' }); bk.appendChild(await T('Book this package', 'Display S', 'green-900')); await para(bk, 'Send your dates and group size. We customise it and send a final quote. No payment now.', 'Body S', 'ink-2'); const ib = btn('Inquire now'); add(bk, ib, { fw: true }); ib.primaryAxisAlignItems = 'CENTER';
   footer(f);
 });
 
 page('Itinerary Detail', async (f) => {
-  await splitHero(f, { crumbs: ['Home', 'Itineraries', 'Surkhet Essentials'], eyebrow: 'Easy · Family-friendly', title: 'Surkhet Essentials – 3 days', ital: '3 days', body: 'The perfect introduction to Surkhet: temples, lakes, heritage sites and local cuisine.', img: H.sunset, actions: [['Use this itinerary'], ['Customise in planner', 'Secondary']] });
-  const st = block(f, { name: 'Facts', py: 0 }); const sr = row(st, 20); stat(sr, 'Duration', '3 days', 'Easy pace'); stat(sr, 'Est. cost', 'NPR 8–12k', 'Per person'); stat(sr, 'Best season', 'Oct–Mar', 'Dry and clear'); stat(sr, 'Group size', '2–8', 'People');
+  await splitHero(f, { crumbs: ['Home', 'Itineraries', 'Surkhet Essentials'], eyebrow: 'Easy · Family-friendly', title: 'Surkhet Essentials - 3 days', ital: '3 days', body: 'The perfect introduction to Surkhet: temples, lakes, heritage sites and local cuisine.', img: H.sunset, actions: [['Use this itinerary'], ['Customise in planner', 'Secondary']] });
+  const st = block(f, { name: 'Facts', py: 0 }); const sr = row(st, 20); stat(sr, 'Duration', '3 days', 'Easy pace'); stat(sr, 'Est. cost', 'NPR 8-12k', 'Per person'); stat(sr, 'Best season', 'Oct-Mar', 'Dry and clear'); stat(sr, 'Group size', '2-8', 'People');
   const body = block(f, { name: 'Body', dir: 'HORIZONTAL', gap: 64 }); body.counterAxisAlignItems = 'MIN';
   const L = col(body, 20); L.appendChild(await T('Day-by-day itinerary', 'Display M', 'green-900'));
   for (const [d, t, s] of [['Day 1', 'Birendranagar and Bulbule Lake', 'Arrive, check in, sunset walk at Bulbule, dinner in the bazaar.'], ['Day 2', 'Kakrebihar and Deuti Bajai', 'Sunrise at the Kakrebihar ruins, temple visit, Tharu evening.'], ['Day 3', 'Market morning, departure', 'Local breakfast, souvenir market, airport or bus park.']]) {
@@ -728,7 +728,7 @@ async function main() {
   const homeF = await figma.getNodeByIdAsync('2682:5');
   if (homeF) for (const inst of homeF.findAllWithCriteria({ types: ['INSTANCE'] })) { try { const mc = await inst.getMainComponentAsync(); if (mc && mc.id === IDS.heading) inst.layoutSizingVertical = 'HUG'; } catch (e) { } }
 
-  // v2: contrast fix — darker muted/marigold/terracotta pass WCAG AA (4.5:1) on all backgrounds
+  // v2: contrast fix - darker muted/marigold/terracotta pass WCAG AA (4.5:1) on all backgrounds
   { const col = (await figma.variables.getLocalVariableCollectionsAsync()).find(c => c.name === 'Pahuna'); const mode = col.modes[0].modeId;
     const rgb = h => { const x = parseInt(h.slice(1), 16); return { r: (x >> 16 & 255) / 255, g: (x >> 8 & 255) / 255, b: (x & 255) / 255, a: 1 }; };
     for (const [k, h] of [['muted', '#5F6562'], ['marigold', '#8A5A12'], ['terracotta', '#9A4220']]) V['color/' + k].setValueForMode(mode, rgb(h)); }
@@ -753,6 +753,6 @@ function navFor(n) {
 }
 
 main().then(failed => {
-  if (failed.length) { console.error('Failed pages:', failed); figma.closePlugin('Done with ' + failed.length + ' page(s) failed — see console: ' + failed.join(' | ').slice(0, 180)); }
+  if (failed.length) { console.error('Failed pages:', failed); figma.closePlugin('Done with ' + failed.length + ' page(s) failed - see console: ' + failed.join(' | ').slice(0, 180)); }
   else figma.closePlugin('✅ Built ' + (ONLY.length || PAGES.length) + ' Pahuna hi-fi pages + contrast fix');
 }).catch(e => { console.error(e); figma.closePlugin('❌ ' + (e && e.message)); });

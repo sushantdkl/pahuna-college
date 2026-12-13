@@ -1,4 +1,4 @@
-// Pahuna Hi-fi Builder — builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
+// Pahuna Hi-fi Builder - builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
 // using the Pahuna design system (variables, text styles, components) already in this file.
 // Safe to re-run: pages with the same name are replaced.
 
@@ -250,9 +250,9 @@ page('Explore Surkhet', async (f) => {
   const s = block(f, { name: 'Start here', bg: 'surface' }); heading(s, 'Start with what you need', 'Four ways in', null);
   const r = row(s, 24); await iconCard(r, 'bed', 'Stays', '48 verified hotels, homestays and lodges.', { link: 'Browse stays' }); await iconCard(r, 'food', 'Food', 'Dal-bhat, sel roti and Karnali specials.', { link: 'Find food' }); await iconCard(r, 'compass', 'Destinations', 'Temples, lakes and ridges near the valley.', { link: 'Explore places' }); await iconCard(r, 'route', 'Routes & cost', 'Bus, jeep and flight options with prices.', { link: 'Check routes' });
   const t = block(f, { name: 'Top places' }); await sectionHead(t, 'Most visited', 'Places locals love', 'Short trips from Birendranagar you can do in a morning.', 'All destinations');
-  const g = row(t, 24); await stay(g, 'Bulbule Taal', 'Birendranagar · 2 km', 'Best Oct–Mar · Easy', '15 min', H.sunset, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Kakrebihar', 'Birendranagar · 4 km', 'Heritage · 2–3 h', '20 min', H.kakre, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Deuti Bajai Temple', 'Surkhet · 6 km', 'Pilgrimage · 1–2 h', '25 min', H.dest2, { unit: ' by taxi', cta: 'Read guide →' });
+  const g = row(t, 24); await stay(g, 'Bulbule Taal', 'Birendranagar · 2 km', 'Best Oct-Mar · Easy', '15 min', H.sunset, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Kakrebihar', 'Birendranagar · 4 km', 'Heritage · 2-3 h', '20 min', H.kakre, { unit: ' by taxi', cta: 'Read guide →' }); await stay(g, 'Deuti Bajai Temple', 'Surkhet · 6 km', 'Pilgrimage · 1-2 h', '25 min', H.dest2, { unit: ' by taxi', cta: 'Read guide →' });
   const k = block(f, { name: 'Know before you go', bg: 'surface-alt', py: 56 }); heading(k, 'Know before you go', 'Practical basics', null);
-  const kr = row(k, 24); for (const [ic, a, b] of [['cal', 'Best time', 'October to April: clear skies, 15–28°C'], ['plane', 'Getting there', '1 h flight from Kathmandu, or 14 h by bus'], ['chat', 'Language', 'Nepali; English in most hotels'], ['wallet', 'Money', 'NPR cash; ATMs in Birendranagar']]) { const c = card(kr, { gap: 10 }); c.appendChild(icon(ic, 'marigold', 22)); c.appendChild(await T(a, 'Label M', 'ink')); await para(c, b, 'Body S', 'ink-2'); }
+  const kr = row(k, 24); for (const [ic, a, b] of [['cal', 'Best time', 'October to April: clear skies, 15-28°C'], ['plane', 'Getting there', '1 h flight from Kathmandu, or 14 h by bus'], ['chat', 'Language', 'Nepali; English in most hotels'], ['wallet', 'Money', 'NPR cash; ATMs in Birendranagar']]) { const c = card(kr, { gap: 10 }); c.appendChild(icon(ic, 'marigold', 22)); c.appendChild(await T(a, 'Label M', 'ink')); await para(c, b, 'Body S', 'ink-2'); }
   footer(f);
 });
 
@@ -323,7 +323,7 @@ page('Food Details', async (f) => {
   const t = col(r, 18); await eyebrow(t, 'Main · Served all day'); t.appendChild(await T('Thakali dal-bhat set', 'Display L', 'green-900', { w: 480 })); t.appendChild(await T('दाल भात तरकारी', 'Nepali', 'ink'));
   await para(t, 'Rice, black lentil dal, seasonal greens, pickles and ghee, refilled until you say “pugyo” (enough). The everyday meal of Karnali and the best value in town.', 'Body L', 'ink-2');
   const tags = row(t, 8); await pill(tags, 'Vegetarian option'); await pill(tags, 'Mild spice', 'gold'); await pill(tags, 'Gluten-free', 'grey');
-  await kv(t, 'Typical price', 'Rs 300–450', { strong: true }); await kv(t, 'Best time', 'Lunch, 11:00–14:00');
+  await kv(t, 'Typical price', 'Rs 300-450', { strong: true }); await kv(t, 'Best time', 'Lunch, 11:00-14:00');
   const w = block(f, { name: 'Where to try', bg: 'surface' }); heading(w, 'Where to try it', 'Three places we trust', null);
   const at = grid(w, 3); const pl = [['Thakali Bhanchha Ghar', 'Birendranagar Chowk · 0.4 km', '4.8 · 210 reviews', 'Rs 380', H.d5], ['Karnali Bhojanalaya', 'Near bus park · 1.2 km', '4.6 · 95 reviews', 'Rs 320', H.d6], ['Valley View Kitchen', 'Valley View Resort · 2 km', '4.9 · 64 reviews', 'Rs 450', H.valley]];
   for (let i = 0; i < 3; i++) await stay(at(i), pl[i][0], pl[i][1], pl[i][2], pl[i][3], pl[i][4], { unit: ' per set', cta: 'Get directions →' });
@@ -333,7 +333,7 @@ page('Food Details', async (f) => {
 page('Destinations', async (f) => {
   await splitHero(f, { eyebrow: '10 districts of Karnali', title: 'Lakes, ridges and old stones.', ital: 'old stones.', body: 'From Bulbule in the valley to Rara in Mugu. Guides written with locals, with travel times from Birendranagar.', img: H.rara, crop: RARA_CROP, caption: 'Rara Lake, Mugu', search: 'Search a place or district' });
   const g = block(f, { name: 'All destinations', gap: 24 }); await chips(g, ['All districts', 'Surkhet', 'Mugu', 'Jumla', 'Dailekh', 'Humla', 'Kalikot'], 0);
-  const at = grid(g, 6); const d = [['Rara Lake', 'Mugu', 'Best Apr–Nov · Moderate', '1 h flight', H.rara], ['Bulbule Taal', 'Surkhet', 'Best Oct–Mar · Easy', '15 min', H.sunset], ['Kakrebihar', 'Surkhet', 'Heritage · Easy', '20 min', H.kakre], ['Panchakoshi', 'Dailekh', 'Pilgrimage · Moderate', '3 h drive', H.dest1], ['Sinja Valley', 'Jumla', 'History · Moderate', '1 day', H.dest4], ['Limi Valley', 'Humla', 'Trek · Hard', '3 days', H.mountain]];
+  const at = grid(g, 6); const d = [['Rara Lake', 'Mugu', 'Best Apr-Nov · Moderate', '1 h flight', H.rara], ['Bulbule Taal', 'Surkhet', 'Best Oct-Mar · Easy', '15 min', H.sunset], ['Kakrebihar', 'Surkhet', 'Heritage · Easy', '20 min', H.kakre], ['Panchakoshi', 'Dailekh', 'Pilgrimage · Moderate', '3 h drive', H.dest1], ['Sinja Valley', 'Jumla', 'History · Moderate', '1 day', H.dest4], ['Limi Valley', 'Humla', 'Trek · Hard', '3 days', H.mountain]];
   for (let i = 0; i < 6; i++) { const c = await stay(at(i), d[i][0], d[i][1] + ' district', d[i][2], d[i][3], d[i][4], { unit: ' from Surkhet', cta: 'Read guide →' }); if (i === 0) { const im = c.findOne(x => x.name === 'Image'); IMG(im, H.rara, RARA_CROP); } }
   footer(f);
 });
@@ -347,7 +347,7 @@ page('Destination Guide', async (f) => {
   await articleBody(L, [['Overview', ['The stone ruins of a 12th-century Buddhist and Hindu temple sit in a quiet sal forest above Birendranagar. Carved stones lie where they fell, and a short loop walk takes you past all of them.']], ['How to get there', ['Taxi or scooter from Birendranagar takes about 20 minutes. Paths inside the site are gentle and suit most visitors.']], ['Good to know', []]]);
   await bullets(L, ['Go early: morning light is best and it is cooler.', 'Remove shoes near the main shrine.', 'There is no café on site; carry water.', 'Combine with Bulbule Taal on the way back.']);
   const R = col(body, 20, { w: 360 }); const c = card(R, { gap: 14, name: 'Facts' }); c.appendChild(await T('Quick facts', 'Display S', 'green-900'));
-  await kv(c, 'From Birendranagar', '4 km · 20 min'); await kv(c, 'Entry', 'Free'); await kv(c, 'Time needed', '2–3 hours'); await kv(c, 'Best time', 'Oct–Mar, mornings'); await kv(c, 'Difficulty', 'Easy');
+  await kv(c, 'From Birendranagar', '4 km · 20 min'); await kv(c, 'Entry', 'Free'); await kv(c, 'Time needed', '2-3 hours'); await kv(c, 'Best time', 'Oct-Mar, mornings'); await kv(c, 'Difficulty', 'Easy');
   const ab = btn('Add to my trip', 'Primary'); add(c, ab, { fw: true }); ab.primaryAxisAlignItems = 'CENTER';
   const n = card(R, { gap: 14, name: 'Nearby stays' }); n.appendChild(await T('Stay nearby', 'Display S', 'green-900'));
   for (const [nm, p, hs] of [['Kakrebihar Homestay', 'Rs 2,400', H.g2], ['Valley View Resort', 'Rs 5,500', H.valley]]) { const r = row(n, 12, { cross: 'CENTER' }); r.appendChild(pic(64, 56, hs, 'md')); const t = col(r, 2); t.appendChild(await T(nm, 'Label S', 'ink')); t.appendChild(await T(p + ' / night', 'Caption', 'ink-2')); }
@@ -357,7 +357,7 @@ page('Destination Guide', async (f) => {
 page('Experiences', async (f) => {
   await splitHero(f, { eyebrow: 'Beyond the stay', title: 'Experiences with local hands.', ital: 'local hands.', body: 'Rafting, Tharu evenings, heritage walks and cooking classes, run by people from Karnali.', img: H.raft, caption: 'Rafting the Karnali near Chisapani' });
   const g = block(f, { name: 'All experiences', gap: 24 }); await chips(g, ['All', 'Adventure', 'Culture', 'Nature', 'Food', 'Half day'], 0);
-  const at = grid(g, 6); const e = [['Adventure', 'Rafting the wild Karnali', 'Grade III–IV rapids with certified guides and riverside lunch.', 'Full day · from Rs 4,500', H.raft], ['Culture', 'A Tharu village evening', 'Stick dance, dinner and stories with a Tharu family.', '3 h · from Rs 1,800', H.tharu], ['Heritage', 'Kakrebihar sunrise walk', 'A guided loop through the ruins at first light.', '2 h · from Rs 900', H.kakre], ['Nature', 'Sunset boat at Bulbule', 'Quiet water, birds and the valley turning gold.', '1 h · from Rs 600', H.sunset], ['Food', 'Cook dal-bhat with Kamala', 'Market visit, cooking and lunch in a family kitchen.', '4 h · from Rs 2,200', H.tea], ['Trek', 'Ridge walk to Gutu', 'Villages, terraces and a homestay night.', '2 days · from Rs 7,500', H.flags]];
+  const at = grid(g, 6); const e = [['Adventure', 'Rafting the wild Karnali', 'Grade III-IV rapids with certified guides and riverside lunch.', 'Full day · from Rs 4,500', H.raft], ['Culture', 'A Tharu village evening', 'Stick dance, dinner and stories with a Tharu family.', '3 h · from Rs 1,800', H.tharu], ['Heritage', 'Kakrebihar sunrise walk', 'A guided loop through the ruins at first light.', '2 h · from Rs 900', H.kakre], ['Nature', 'Sunset boat at Bulbule', 'Quiet water, birds and the valley turning gold.', '1 h · from Rs 600', H.sunset], ['Food', 'Cook dal-bhat with Kamala', 'Market visit, cooking and lunch in a family kitchen.', '4 h · from Rs 2,200', H.tea], ['Trek', 'Ridge walk to Gutu', 'Villages, terraces and a homestay night.', '2 days · from Rs 7,500', H.flags]];
   for (let i = 0; i < 6; i++) story(at(i), ...e[i]);
   footer(f);
 });
@@ -365,7 +365,7 @@ page('Experiences', async (f) => {
 page('Itineraries', async (f) => {
   await textHero(f, { eyebrow: 'Ready-made plans', title: 'Itineraries you can start today.', ital: 'start today.', body: 'Tested routes with day-by-day stops, travel times and real costs. Use one as-is or change it in the planner.' });
   const b = block(f, { name: 'List', py: 24, gap: 28 });
-  const its = [['3 days · Easy', 'Surkhet valley weekend', ['Day 1  Arrive, Bulbule Taal at sunset', 'Day 2  Kakrebihar sunrise, Deuti Bajai, Tharu evening', 'Day 3  Market breakfast, fly home'], 'from Rs 12,000', H.sunset], ['5 days · Moderate', 'Karnali river and ridges', ['Day 1–2  Surkhet valley', 'Day 3  Drive to Chisapani, rafting', 'Day 4  Gutu ridge homestay', 'Day 5  Return to Birendranagar'], 'from Rs 26,500', H.raft], ['7 days · Adventurous', 'Rara Lake by air', ['Day 1  Surkhet', 'Day 2  Fly to Talcha, walk to Rara', 'Day 3–5  Around the lake', 'Day 6–7  Fly back via Surkhet'], 'from Rs 58,000', H.rara]];
+  const its = [['3 days · Easy', 'Surkhet valley weekend', ['Day 1  Arrive, Bulbule Taal at sunset', 'Day 2  Kakrebihar sunrise, Deuti Bajai, Tharu evening', 'Day 3  Market breakfast, fly home'], 'from Rs 12,000', H.sunset], ['5 days · Moderate', 'Karnali river and ridges', ['Day 1-2  Surkhet valley', 'Day 3  Drive to Chisapani, rafting', 'Day 4  Gutu ridge homestay', 'Day 5  Return to Birendranagar'], 'from Rs 26,500', H.raft], ['7 days · Adventurous', 'Rara Lake by air', ['Day 1  Surkhet', 'Day 2  Fly to Talcha, walk to Rara', 'Day 3-5  Around the lake', 'Day 6-7  Fly back via Surkhet'], 'from Rs 58,000', H.rara]];
   for (let i = 0; i < its.length; i++) {
     const c = AL('HORIZONTAL', { gap: 40, p: 24, bg: 'surface', radius: 'lg', stroke: 'line', cross: 'CENTER', name: 'Itinerary' }); add(b, c, { fw: true });
     c.appendChild(pic(380, 260, its[i][4], 'md', 'Image', i === 2 ? RARA_CROP : null)); const t = col(c, 12); await eyebrow(t, its[i][0]); t.appendChild(await T(its[i][1], 'Display M', 'green-900'));

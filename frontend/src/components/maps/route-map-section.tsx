@@ -58,7 +58,7 @@ export function RouteMapSection({ days, className }: RouteMapSectionProps) {
         center={{ lat: avgLat, lng: avgLng }}
         zoom={ZOOM.city}
         className={className ?? "w-full h-[280px] md:h-[350px] rounded-xl overflow-hidden"}
-        fallbackLabel="Trip Route — Surkhet"
+        fallbackLabel="Trip Route - Surkhet"
       >
         <RoutePolyline path={path} />
 

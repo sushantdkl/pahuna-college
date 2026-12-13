@@ -1,4 +1,4 @@
-// Pahuna Hi-fi Builder — builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
+// Pahuna Hi-fi Builder - builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
 // using the Pahuna design system (variables, text styles, components) already in this file.
 // Safe to re-run: pages with the same name are replaced.
 
@@ -262,7 +262,7 @@ page('Partner', async (f) => {
 page('Contact', async (f) => {
   const b = block(f, { name: 'Contact', dir: 'HORIZONTAL', gap: 72, py: 72 }); b.counterAxisAlignItems = 'MIN';
   const L = col(b, 24, { w: 440 }); await eyebrow(L, 'Contact us'); L.appendChild(await T('We are in Birendranagar. Say namaste.', 'Display L', 'green-900', { w: 440, ital: 'Say namaste.' })); await para(L, 'Questions about a stay, a route or partnering? We reply within one working day.', 'Body L', 'ink-2');
-  for (const [ic, t, s] of [['mail', 'hello@pahuna.app', 'Email · replies within 24 h'], ['phone', '+977 83-5XXXXX', 'Sun–Fri, 9:00–17:00'], ['pin', 'Ward 6, Birendranagar', 'Surkhet, Karnali Province']]) { const r = row(L, 16, { cross: 'CENTER' }); const bx = AL('HORIZONTAL', { p: 12, bg: 'green-100', radius: 'md' }); bx.appendChild(icon(ic, 'green-700', 20)); r.appendChild(bx); const tt = col(r, 2); tt.appendChild(await T(t, 'Label M', 'ink')); tt.appendChild(await T(s, 'Caption', 'muted')); }
+  for (const [ic, t, s] of [['mail', 'hello@pahuna.app', 'Email · replies within 24 h'], ['phone', '+977 83-5XXXXX', 'Sun-Fri, 9:00-17:00'], ['pin', 'Ward 6, Birendranagar', 'Surkhet, Karnali Province']]) { const r = row(L, 16, { cross: 'CENTER' }); const bx = AL('HORIZONTAL', { p: 12, bg: 'green-100', radius: 'md' }); bx.appendChild(icon(ic, 'green-700', 20)); r.appendChild(bx); const tt = col(r, 2); tt.appendChild(await T(t, 'Label M', 'ink')); tt.appendChild(await T(s, 'Caption', 'muted')); }
   const c = card(b, { gap: 20, p: 36, name: 'Form' }); c.appendChild(await T('Send a message', 'Display M', 'green-900'));
   const r = row(c, 16); input(r, 'Name', 'Emma Keller'); input(r, 'Email', 'emma@example.com'); c.appendChild(await T('Topic', 'Label S', 'ink')); await chips(c, ['A stay', 'Routes', 'Partnering', 'Something else'], 0);
   input(c, 'Message', 'How can we help?', { h: 140 }); const sb = btn('Send message'); c.appendChild(sb);
@@ -307,13 +307,13 @@ page('Dashboard', async (f) => {
   const st = row(M, 20); stat(st, 'Upcoming trips', '2', 'Next: Surkhet, 14 Dec'); stat(st, 'Open inquiries', '3', '1 reply waiting'); stat(st, 'Saved places', '14', '3 added this week'); stat(st, 'Trip budget', 'Rs 31k', 'Rs 4k under plan');
   const mid = row(M, 20, { name: 'Middle' }); mid.counterAxisAlignItems = 'MIN';
   const up = card(mid, { gap: 16, name: 'Next trip' }); const uh = row(up, 12, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); uh.appendChild(await T('Next trip', 'Display S', 'green-900')); await pill(uh, 'In 4 days', 'gold');
-  const ur = row(up, 20, { cross: 'CENTER' }); ur.appendChild(pic(200, 140, H.sunset, 'md')); const ut = col(ur, 6); ut.appendChild(await T('Surkhet valley weekend', 'Label M', 'ink')); ut.appendChild(await T('14–17 Dec · 2 adults · Valley View Resort', 'Body S', 'ink-2')); ut.appendChild(btn('Open itinerary', 'Link'));
+  const ur = row(up, 20, { cross: 'CENTER' }); ur.appendChild(pic(200, 140, H.sunset, 'md')); const ut = col(ur, 6); ut.appendChild(await T('Surkhet valley weekend', 'Label M', 'ink')); ut.appendChild(await T('14-17 Dec · 2 adults · Valley View Resort', 'Body S', 'ink-2')); ut.appendChild(btn('Open itinerary', 'Link'));
   for (const [tm, x, done] of [['14 Dec', 'Fly KTM → Surkhet, 10:40', true], ['14 Dec', 'Bulbule sunset walk', false], ['15 Dec', 'Kakrebihar sunrise + Tharu evening', false]]) { const r = row(up, 12, { cross: 'CENTER' }); r.appendChild(icon(done ? 'check' : 'clock', done ? 'green-700' : 'muted', 18)); const a = await T(tm, 'Label S', 'ink'); r.appendChild(a); a.resize(56, a.height); r.appendChild(await T(x, 'Body S', 'ink-2')); }
   const sv = card(mid, { w: 320, gap: 14, name: 'Saved' }); sv.appendChild(await T('Saved places', 'Display S', 'green-900'));
   for (const [n, s, hs] of [['Rara Lake', 'Mugu · Destination', H.rara], ['Kakrebihar Homestay', 'Rs 2,400 / night', H.g2], ['Rafting the Karnali', 'Full day · Rs 4,500', H.raft]]) { const r = row(sv, 12, { cross: 'CENTER' }); r.appendChild(pic(56, 48, hs, 'md', 'Image', hs === H.rara ? RARA_CROP : null)); const t = col(r, 2); t.appendChild(await T(n, 'Label S', 'ink')); t.appendChild(await T(s, 'Caption', 'muted')); }
   sv.appendChild(btn('See all 14', 'Link'));
   M.appendChild(await T('Recent inquiries', 'Display S', 'green-900'));
-  await table(M, ['Stay / service', 'Dates', 'Guests', 'Est. total', 'Status'], [['Valley View Resort', '14–17 Dec', '2', 'Rs 12,430', 'Confirmed'], ['Tharu village evening', '15 Dec', '2', 'Rs 3,600', 'Pending reply'], ['Karnali rafting', '16 Dec', '2', 'Rs 9,000', 'Pending reply'], ['Bulbule Heritage Inn', '2–4 Nov', '1', 'Rs 7,600', 'Done']], [260, 150, 90, 150, 160], 4);
+  await table(M, ['Stay / service', 'Dates', 'Guests', 'Est. total', 'Status'], [['Valley View Resort', '14-17 Dec', '2', 'Rs 12,430', 'Confirmed'], ['Tharu village evening', '15 Dec', '2', 'Rs 3,600', 'Pending reply'], ['Karnali rafting', '16 Dec', '2', 'Rs 9,000', 'Pending reply'], ['Bulbule Heritage Inn', '2-4 Nov', '1', 'Rs 7,600', 'Done']], [260, 150, 90, 150, 160], 4);
 });
 
 page('404', async (f) => {

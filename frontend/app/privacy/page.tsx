@@ -23,7 +23,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-xl font-semibold mt-8">1. Information We Collect</h2>
           <p className="text-muted-foreground">
-            We collect information you provide directly — such as your name,
+            We collect information you provide directly - such as your name,
             email, phone number, and messages when you submit inquiry forms,
             contact forms, partner applications, or newsletter sign-ups.
           </p>

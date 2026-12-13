@@ -93,7 +93,7 @@ export function ItinerariesInteractiveMap({
           className ??
           "w-full h-full min-h-[300px] rounded-xl overflow-hidden"
         }
-        fallbackLabel="Trip Ideas — Surkhet"
+        fallbackLabel="Trip Ideas - Surkhet"
       >
         <PreviewPolylines
           itineraries={itineraries}

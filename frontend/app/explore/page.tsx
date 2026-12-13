@@ -95,7 +95,7 @@ export default async function ExplorePage() {
                 Surkhet destination guide
               </Badge>
               <h1 className="text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-                Explore Surkhet — Gateway to Karnali
+                Explore Surkhet - Gateway to Karnali
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-muted-foreground">
                 Start your Karnali journey from Birendranagar with stays,

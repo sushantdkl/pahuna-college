@@ -60,8 +60,8 @@ export default function TermsPage() {
 
           <h2 className="text-xl font-semibold mt-8">6. Intellectual Property</h2>
           <p className="text-muted-foreground">
-            All content on this platform — including text, images, designs,
-            logos, and code — is the property of {SITE_CONFIG.name} unless
+            All content on this platform - including text, images, designs,
+            logos, and code - is the property of {SITE_CONFIG.name} unless
             otherwise noted. Unauthorized reproduction is prohibited.
           </p>
 

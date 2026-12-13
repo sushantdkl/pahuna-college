@@ -22,12 +22,12 @@ import {
 import { formatPrice } from "@server/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Trip Packages — Surkhet Travel Plans",
+  title: "Trip Packages - Surkhet Travel Plans",
   description:
     "Pre-planned trip packages for Surkhet at budget, standard, and premium levels. 3-day and 5-day options with full cost breakdowns.",
   alternates: { canonical: "/packages" },
   openGraph: {
-    title: "Trip Packages — Surkhet Travel Plans",
+    title: "Trip Packages - Surkhet Travel Plans",
     description: "Pre-planned trip packages for Surkhet at budget, standard, and premium levels.",
   },
 };
@@ -91,7 +91,7 @@ export default async function PackagesPage() {
               {
                 step: "3",
                 title: "Inquire & Customize",
-                desc: "Send an inquiry — we'll tailor dates, group size, and extras.",
+                desc: "Send an inquiry - we'll tailor dates, group size, and extras.",
               },
             ].map(({ step, title, desc }) => (
               <div key={step} className="text-center">
@@ -128,7 +128,7 @@ export default async function PackagesPage() {
                   variant="outline"
                   className="text-sm px-4 py-2 shrink-0"
                 >
-                  {formatPrice(tier.perDayMin)} — {formatPrice(tier.perDayMax)}{" "}
+                  {formatPrice(tier.perDayMin)} - {formatPrice(tier.perDayMax)}{" "}
                   / day
                 </Badge>
               </div>
@@ -207,15 +207,15 @@ export default async function PackagesPage() {
                   },
                   {
                     feature: "3-Day Cost",
-                    budget: "NPR 5,000 – 9,000",
-                    standard: "NPR 14,000 – 25,000",
-                    premium: "NPR 30,000 – 55,000",
+                    budget: "NPR 5,000 - 9,000",
+                    standard: "NPR 14,000 - 25,000",
+                    premium: "NPR 30,000 - 55,000",
                   },
                   {
                     feature: "5-Day Cost",
-                    budget: "NPR 8,000 – 16,000",
-                    standard: "NPR 22,000 – 42,000",
-                    premium: "NPR 55,000 – 1,00,000",
+                    budget: "NPR 8,000 - 16,000",
+                    standard: "NPR 22,000 - 42,000",
+                    premium: "NPR 55,000 - 1,00,000",
                   },
                 ].map(({ feature, budget, standard, premium }) => (
                   <tr key={feature} className="hover:bg-muted/50">
@@ -246,7 +246,7 @@ export default async function PackagesPage() {
             </h2>
             <p className="text-white/70 mb-6">
               These packages are starting points. Tell us your dates, group
-              size, and preferences — we&apos;ll build a personalized plan.
+              size, and preferences - we&apos;ll build a personalized plan.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <Button

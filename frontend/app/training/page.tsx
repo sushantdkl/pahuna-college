@@ -71,7 +71,7 @@ export default async function TrainingPage() {
   return (
     <>
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      {/* HERO — Dark premium feel */}
+      {/* HERO - Dark premium feel */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-16 lg:py-20 overflow-hidden">
 
@@ -174,7 +174,7 @@ export default async function TrainingPage() {
               {
                 icon: Star,
                 title: "Hands-On Practical Training",
-                desc: "Real equipment, real scenarios, and supervised internships — not just classroom lectures.",
+                desc: "Real equipment, real scenarios, and supervised internships - not just classroom lectures.",
               },
               {
                 icon: GraduationCap,
@@ -207,7 +207,7 @@ export default async function TrainingPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      {/* FEATURED COURSES — Full cards */}
+      {/* FEATURED COURSES - Full cards */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       <section id="courses" className="py-24">
         <Container>
@@ -224,7 +224,7 @@ export default async function TrainingPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      {/* ALL COURSES GRID — Compact cards */}
+      {/* ALL COURSES GRID - Compact cards */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {otherCourses.length > 0 && (
         <section className="py-16 lg:py-20 bg-muted/30">
@@ -269,9 +269,9 @@ export default async function TrainingPage() {
                   <div className="space-y-3 text-sm">
                     {[
                       ["Courses Available", `${trainingCourses.length} programs`],
-                      ["Batch Sizes", "15 – 25 students"],
-                      ["Duration", "2 weeks – 3 months"],
-                      ["Fees", "NPR 12,000 – 65,000"],
+                      ["Batch Sizes", "15 - 25 students"],
+                      ["Duration", "2 weeks - 3 months"],
+                      ["Fees", "NPR 12,000 - 65,000"],
                       ["Location", "Birendranagar, Surkhet"],
                       ["Payment", "Installments available"],
                       ["Certificate", "Industry-recognized"],

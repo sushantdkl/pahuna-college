@@ -15,7 +15,7 @@ interface HotelMapSectionProps {
 }
 
 /**
- * Hotel detail page map — single marker with "Get Directions" button.
+ * Hotel detail page map - single marker with "Get Directions" button.
  */
 export function HotelMapSection({ lat, lng, name, address }: HotelMapSectionProps) {
   const position = { lat, lng };
