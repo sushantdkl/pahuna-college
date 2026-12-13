@@ -37,7 +37,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | Check | Result |
 |---|---|
 | Backend tests | 170 passed, 12 of them for the provider role |
-| Frontend tests | 110 passed |
+| Frontend tests | 135 passed |
 | Type checks, backend and frontend build | Passed |
 | Browser journey across all three roles | Passed: provider answers, visitor sees it, admin publishes, listing is public |
 | Access rules | Passed: each role is sent away from the other areas, and the API refuses too |
@@ -53,7 +53,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | 3 Research, personas, affinity and empathy maps, findings | Written. Highlighted numbers are placeholders |
 | 4 Lo-fi prototype, user flow, testing, change log | Written. Test results are placeholders |
 | 5 Hi-fi prototype, testing, change log | Written. Test results are placeholders |
-| 6 Nielsen's ten heuristics | Complete, with screenshots and a provider check |
+| 6 Nielsen's ten heuristics | Complete: principle, screenshot, evaluation and improvement for each, plus a provider check, change log and map to the rest of the report |
 | 7 Scrum, sprints, tools | Complete, with Sprint 8 for the third role |
 | 8 At least ten UX laws | Complete (14 laws and Norman's principles) |
 | 9 Conclusion (250 to 350 words) | Complete |
@@ -75,7 +75,7 @@ The outline asks for about 5,000 words. The report is longer than that, so check
 | Test scenarios and test cases | In Appendix Q and R. Scenarios have not been run with people yet |
 | Consent form | `Pahuna_Consent_Form_Updated.docx` and the PDF include the role tested |
 | Visitor form | Published |
-| Service provider and administrator forms | Built in Google Forms, not published |
+| Service provider and administrator forms | Published in Google Forms, links in Appendix P |
 | Figma role screens | Added: 14 low-fidelity and 14 high-fidelity screens, linked, with starting points for each role. Not tested with participants yet |
 | FigJam board | 58 stories, Sprint 8 and the administrator proto-persona |
 | README | Roles, setup, demo accounts and tests |
@@ -93,6 +93,5 @@ The outline asks for about 5,000 words. The report is longer than that, so check
 - [ ] Replace every yellow highlighted value with your real results
 - [ ] Add your Student ID and the final video link
 - [ ] Add paper sketch photos, testing videos and signed consent forms
-- [ ] Publish the two role forms and paste their links into Appendix P
 - [ ] Collect answers and add the charts to Appendices E and G
 - [ ] Deploy the backend

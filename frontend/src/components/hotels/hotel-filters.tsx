@@ -1,7 +1,7 @@
 ﻿// @ts-nocheck
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { MapPin, Search, SlidersHorizontal, Star, X } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -16,36 +16,18 @@ import {
 import {
   KARNALI_DISTRICTS,
   PRICE_RANGES,
-  PROVIDER_TYPES,
   STAR_RATINGS,
 } from "@/lib/constants";
 import type { HotelFilters } from "@/lib/validations";
-
-const AMENITY_OPTIONS = [
-  "Accommodation",
-  "Restaurant",
-  "WiFi",
-  "Parking",
-  "Tour packages",
-  "Travel planning",
-  "Ticketing",
-  "Rafting",
-  "Jeep rental",
-  "Regional transport",
-  "Local guiding",
-  "Room Service",
-  "AC",
-  "Hot Water",
-  "Garden",
-  "Travel Desk",
-  "Conference Hall",
-];
 
 interface HotelFilterBarProps {
   filters: HotelFilters;
   onChange: (filters: HotelFilters) => void;
   totalResults: number;
   totalHotels: number;
+  onClear?: () => void;
+  types: Array<{ value: string; label: string }>;
+  amenities: string[];
 }
 
 export function HotelFilterBar({
@@ -53,7 +35,25 @@ export function HotelFilterBar({
   onChange,
   totalResults,
   totalHotels,
+  onClear,
+  types,
+  amenities,
 }: HotelFilterBarProps) {
+  const searchRef = useRef<HTMLInputElement>(null);
+
+  // "/" jumps to the search box, as on many sites; typing in a field or an open window is left alone
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement;
+      if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
+      if (target.closest("input, textarea, select, [contenteditable=true], [role=dialog]")) return;
+      event.preventDefault();
+      searchRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+
   const [showAdvanced, setShowAdvanced] = useState(false);
 
   const activeFilterCount = useMemo(() => {
@@ -88,6 +88,10 @@ export function HotelFilterBar({
   );
 
   const clearAll = useCallback(() => {
+    if (onClear) {
+      onClear();
+      return;
+    }
     onChange({
       search: "",
       propertyType: null,
@@ -99,7 +103,7 @@ export function HotelFilterBar({
       location: "",
       sortBy: "featured",
     });
-  }, [onChange]);
+  }, [onChange, onClear]);
 
   return (
     <div className="space-y-4">
@@ -107,6 +111,9 @@ export function HotelFilterBar({
         <div className="relative min-w-0 flex-1">
           <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
           <Input
+            ref={searchRef}
+            aria-label="Search stays and services"
+            aria-keyshortcuts="/"
             value={filters.search}
             onChange={(e) => updateFilter("search", e.target.value)}
             placeholder="Search stays, services, districts, or travel needs..."
@@ -115,6 +122,7 @@ export function HotelFilterBar({
           {filters.search && (
             <button
               onClick={() => updateFilter("search", "")}
+              type="button"
               aria-label="Clear search"
               className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
             >
@@ -151,7 +159,7 @@ export function HotelFilterBar({
         >
           All Types
         </button>
-        {PROVIDER_TYPES.map((type) => (
+        {types.map((type) => (
           <button
             key={type.value}
             type="button"
@@ -212,8 +220,8 @@ export function HotelFilterBar({
                 <SelectContent>
                   <SelectItem value="__all__">Any budget</SelectItem>
                   {PRICE_RANGES.map((range) => (
-                    <SelectItem key={range.label} value={`${range.min}-${range.max}`}>
-                      {range.label}
+                    <SelectItem key={range.label} value={`${range.min}-${range.max ?? ""}`}>
+                      {range.label} (NPR {range.min.toLocaleString("en-IN")}{range.max ? ` to ${range.max.toLocaleString("en-IN")}` : " and up"})
                     </SelectItem>
                   ))}
                 </SelectContent>
@@ -291,7 +299,7 @@ export function HotelFilterBar({
           <div>
             <label className="mb-2 block text-sm font-medium">Services & Amenities</label>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Service and amenity filters">
-              {AMENITY_OPTIONS.map((amenity) => (
+              {amenities.map((amenity) => (
                 <button
                   key={amenity}
                   type="button"
@@ -323,9 +331,18 @@ export function HotelFilterBar({
       )}
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-muted-foreground">
+        <p className="text-sm text-muted-foreground" aria-live="polite">
           Showing <span className="font-semibold text-foreground">{totalResults}</span> of{" "}
           {totalHotels} stays & services
+          {activeFilterCount > 0 ? (
+            <button type="button" onClick={clearAll} className="ml-3 font-semibold text-primary underline-offset-4 hover:underline">
+              Clear filters
+            </button>
+          ) : (
+            <span className="ml-3 hidden lg:inline">
+              Press <kbd className="rounded border bg-muted px-1.5 font-sans text-xs">/</kbd> to search
+            </span>
+          )}
         </p>
         <div className="flex min-w-0 items-center gap-2">
           <span className="text-sm text-muted-foreground">Sort:</span>

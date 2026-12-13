@@ -2,12 +2,7 @@ import type { Metadata } from "next";
 import { HelpCircle } from "lucide-react";
 import { Container } from "@/components/layout";
 import { Badge } from "@/components/ui/badge";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { FaqList } from "@/components/shared/faq-list";
 import { faqItems } from "@server/services";
 import { JsonLd, faqPageJsonLd } from "@server/lib/structured-data";
 import { faqCopy } from "@server/data/site-copy";
@@ -53,18 +48,7 @@ export default function FAQPage() {
       <section className="py-16 lg:py-20">
         <Container>
           <div className="mx-auto max-w-3xl">
-            <Accordion type="single" collapsible className="w-full">
-              {faqItems.map((faq, idx) => (
-                <AccordionItem key={idx} value={`item-${idx}`}>
-                  <AccordionTrigger className="text-left">
-                    {faq.question}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground">
-                    {faq.answer}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
+            <FaqList items={faqItems} />
           </div>
 
           <div className="mt-16 text-center">

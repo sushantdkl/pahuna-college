@@ -139,5 +139,5 @@ export function getVerificationBadge(provider: PublicServiceProvider) {
 }
 
 export function isStayProviderType(type?: string) {
-  return ["HOTEL", "RESORT", "HOMESTAY", "GUEST_HOUSE", "GUESTHOUSE", "LODGE"].includes(String(type ?? "").toUpperCase());
+  return ["HOTEL", "RESORT", "HOMESTAY", "GUEST_HOUSE", "GUESTHOUSE", "LODGE", "INN"].includes(String(type ?? "").toUpperCase().replace(/\s+/g, "_"));
 }

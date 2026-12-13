@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { HotelCard } from "@/components/hotels/hotel-card";
 import { HotelFilterBar } from "@/components/hotels/hotel-filters";
-import { filterAndSortHotels } from "@/lib/services/hotels";
+import { filterAndSortHotels, filterChoices } from "@/lib/services/hotels";
 import { EmptyState } from "@/components/shared/empty-state";
 import type { HotelFilters } from "@/lib/validations";
 
@@ -56,6 +56,7 @@ export function HotelListingClient({ hotels, adminPreview = false }: HotelListin
         onChange={setFilters}
         totalResults={filteredHotels.length}
         totalHotels={hotels.length}
+        {...filterChoices(hotels)}
       />
 
       {/* Results Grid */}

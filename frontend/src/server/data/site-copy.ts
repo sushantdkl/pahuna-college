@@ -133,7 +133,14 @@ export const trainingCopy: any = {
   enrollForm: { title: "Enroll in a Course", subtitle: "Fill out the form below and our team will contact you within 24 hours with next steps and payment details." },
 };
 
-export const faqCopy: any = { metadata: metadata("FAQ"), hero: { title: "Frequently Asked Questions" } };
+export const faqCopy: any = {
+  metadata: metadata("FAQ"),
+  hero: {
+    heading: "How can we help?",
+    title: "Frequently Asked Questions",
+    description: "Short answers with the steps to follow. Type a word to find the one you need.",
+  },
+};
 export const partnerCopy: any = {
   metadata: metadata("Partner With Pahuna"),
   hero: {

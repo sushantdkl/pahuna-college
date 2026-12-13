@@ -33,6 +33,7 @@ export default defineConfig({
   resolve: {
     alias: {
       "@/components": path.resolve(__dirname, "src/components"),
+      "@/lib/api": path.resolve(__dirname, "lib/api"),
       "@/lib": path.resolve(__dirname, "src/lib"),
       "@/actions": path.resolve(__dirname, "actions"),
       "@server": path.resolve(__dirname, "src/server"),

@@ -3,7 +3,7 @@
 
 import { AlertCircle, Map, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { hasMapLocation, hasVerifiedCoordinates, type MapProvider } from "./provider-map";
+import { hasVerifiedCoordinates, type MapProvider } from "./provider-map";
 
 interface MapPreviewCardProps {
   providers: MapProvider[];
@@ -13,7 +13,6 @@ interface MapPreviewCardProps {
 export function MapPreviewCard({ providers, onOpen }: MapPreviewCardProps) {
   const coordinateCount = providers.filter(hasVerifiedCoordinates).length;
   const googleMapLinkCount = providers.filter((provider) => provider.googleMapLink?.trim()).length;
-  const mapLocationCount = providers.filter(hasMapLocation).length;
   const pendingCoordinatesCount = providers.length - coordinateCount;
 
   return (
@@ -26,7 +25,7 @@ export function MapPreviewCard({ providers, onOpen }: MapPreviewCardProps) {
           </div>
           <h2 className="text-2xl font-bold tracking-tight">Explore stays on map</h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-            View nearby stays, services, and attractions around Karnali without squeezing the listing cards.
+            View nearby stays, services, and attractions around Karnali.
           </p>
 
           <div className="mt-5 grid gap-3 text-sm sm:grid-cols-3">
@@ -35,17 +34,17 @@ export function MapPreviewCard({ providers, onOpen }: MapPreviewCardProps) {
               <p className="text-xs text-muted-foreground">stays & services</p>
             </div>
             <div className="rounded-lg bg-white/80 p-3 shadow-sm">
-              <p className="text-xl font-bold text-primary">{mapLocationCount}</p>
-              <p className="text-xs text-muted-foreground">with map location</p>
+              <p className="text-xl font-bold text-primary">{coordinateCount}</p>
+              <p className="text-xs text-muted-foreground">shown on the map</p>
             </div>
             <div className="rounded-lg bg-white/80 p-3 shadow-sm">
               <p className="text-xl font-bold text-primary">{pendingCoordinatesCount}</p>
-              <p className="text-xs text-muted-foreground">pending coordinates</p>
+              <p className="text-xs text-muted-foreground">map position not added yet</p>
             </div>
           </div>
 
           <p className="mt-2 text-xs text-muted-foreground">
-            {coordinateCount} with map coordinates | {googleMapLinkCount} with Google Maps links
+            {googleMapLinkCount} have a link that opens the place in an online map.
           </p>
 
           <Button className="mt-5" onClick={onOpen}>
@@ -82,7 +81,7 @@ export function MapPreviewCard({ providers, onOpen }: MapPreviewCardProps) {
             <p className="text-sm font-semibold">Open full map explorer</p>
             <p className="mt-1 flex items-center gap-1.5 text-xs text-muted-foreground">
               <AlertCircle className="h-3 w-3" />
-              Markers show only listings with coordinates
+              Only places with an exact position are shown
             </p>
           </div>
         </button>

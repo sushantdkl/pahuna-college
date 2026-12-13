@@ -83,13 +83,14 @@ async function apiRequest<T>(
       body: requestBody,
     });
   } catch {
-    throw new Error(`Cannot connect to the backend API at ${apiBaseUrl}`);
+    if (typeof window === "undefined") console.error(`No answer from the API at ${apiBaseUrl}`);
+    throw new Error("We cannot reach Pahuna right now. Check your internet connection and try again in a moment.");
   }
 
   const data = (await response.json()) as ApiResponse<T>;
 
   if (!response.ok || !data.success) {
-    throw new Error(data.message || "Request failed");
+    throw Object.assign(new Error(data.message || "That did not work. Please try again."), { status: response.status });
   }
 
   return data;

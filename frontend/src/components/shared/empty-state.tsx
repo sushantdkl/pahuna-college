@@ -10,7 +10,8 @@ interface EmptyStateProps {
   description: string;
   action?: {
     label: string;
-    href: string;
+    href?: string;
+    onClick?: () => void;
   };
   className?: string;
 }
@@ -37,9 +38,13 @@ export function EmptyState({
         {description}
       </p>
       {action && (
-        <Button asChild variant="outline" size="sm">
-          <Link href={action.href}>{action.label}</Link>
-        </Button>
+        action.onClick ? (
+          <Button type="button" variant="outline" size="sm" onClick={action.onClick}>{action.label}</Button>
+        ) : (
+          <Button asChild variant="outline" size="sm">
+            <Link href={action.href}>{action.label}</Link>
+          </Button>
+        )
       )}
     </div>
   );

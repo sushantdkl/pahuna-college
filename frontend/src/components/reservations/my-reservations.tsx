@@ -24,6 +24,7 @@ export function MyReservations() {
   const [reservations, setReservations] = useState<Reservation[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [asking, setAsking] = useState("");
 
   async function load() {
     setLoading(true);
@@ -89,9 +90,21 @@ export function MyReservations() {
               <span>NPR {reservation.estimatedTotal.toLocaleString("en-IN")}</span>
             </div>
             {["PENDING", "CONFIRMED"].includes(reservation.status) ? (
-              <button onClick={() => cancel(reservation._id)} className="mt-4 rounded-full border border-red-100 px-4 py-2 text-xs font-black text-red-600 hover:bg-red-50">
-                Cancel request
-              </button>
+              asking === reservation._id ? (
+                <div role="group" aria-label="Cancel this request" className="mt-4 flex flex-wrap items-center gap-3">
+                  <p className="text-sm text-stone-700">Cancel this request? You cannot undo it.</p>
+                  <button type="button" autoFocus onClick={() => setAsking("")} className="rounded-full border border-stone-300 px-4 py-2 text-xs font-black text-stone-700 hover:bg-stone-50">
+                    Keep it
+                  </button>
+                  <button type="button" onClick={() => { setAsking(""); void cancel(reservation._id); }} className="rounded-full bg-red-600 px-4 py-2 text-xs font-black text-white hover:bg-red-700">
+                    Yes, cancel it
+                  </button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setAsking(reservation._id)} className="mt-4 rounded-full border border-red-100 px-4 py-2 text-xs font-black text-red-600 hover:bg-red-50">
+                  Cancel request
+                </button>
+              )
             ) : null}
           </article>
         ))}
