@@ -6,8 +6,31 @@ import { PasswordResetTokenModel } from "../src/models/password-reset-token.mode
 dotenv.config({ path: ".env.test" });
 dotenv.config();
 
+function buildFallbackTestDbUrl() {
+  const url = process.env.MONGODB_URL || process.env.DATABASE_URL;
+
+  if (!url) {
+    return "";
+  }
+
+  try {
+    const parsed = new URL(url);
+    const dbName = parsed.pathname.replace(/^\//, "");
+
+    if (!dbName) {
+      return "";
+    }
+
+    parsed.pathname = `/${dbName.endsWith("_test") ? dbName : `${dbName}_test`}`;
+    return parsed.toString();
+  } catch {
+    return "";
+  }
+}
+
 const testDbUrl = process.env.DATABASE_URL_TEST
-  || process.env.MONGODB_URL_TEST;
+  || process.env.MONGODB_URL_TEST
+  || buildFallbackTestDbUrl();
 
 function assertSafeTestDatabase(url: string) {
   const lowered = url.toLowerCase();

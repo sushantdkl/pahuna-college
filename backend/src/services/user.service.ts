@@ -221,12 +221,24 @@ export class UserService {
       expiresAt,
     });
 
-    await emailNotificationService.sendPasswordResetEmail({
+    const resetUrl = this.buildResetUrl(rawToken);
+    const emailResult = await emailNotificationService.sendPasswordResetEmail({
       to: user.email,
       fullName: user.fullName,
-      resetUrl: this.buildResetUrl(rawToken),
+      resetUrl,
       expiresMinutes: RESET_TOKEN_EXPIRY_MINUTES,
     });
+
+    if (process.env.NODE_ENV !== "production") {
+      if (emailResult.sent) {
+        console.info(`Password reset email accepted for ${user.email}`);
+      } else {
+        console.warn(
+          `Password reset email was not sent for ${user.email}: ${emailResult.reason}`,
+        );
+        console.info(`Development reset link for ${user.email}: ${resetUrl}`);
+      }
+    }
 
     return { message: PASSWORD_RESET_GENERIC_MESSAGE };
   }
