@@ -1,0 +1,99 @@
+# Pahuna - Coursework Compliance Report
+
+Checked on 13 December 2026 against the UX Design Report Outline (ST6012CEM) and the three-user-role requirement.
+
+## 1. The three user roles
+
+| Role | Signs in at | Starts at | Main functions |
+|---|---|---|---|
+| Visitor / Tourist (`user`) | `/login` | `/` | Explore, plan, request a room, send an inquiry, read reservations and replies on `/profile` |
+| Service provider (`provider`) | `/login` | `/provider` | Manage own listings, prices and free rooms, confirm or decline reservations, answer inquiries, see approval status |
+| Administrator (`admin`) | `/admin/login` | `/admin` | Manage users and content, approve partners and listings, link listings to providers |
+
+Hotels, homestays and other tourism businesses share the one provider role. They are not separate sign-in roles.
+
+## 2. What was reused and what changed
+
+**Reused as it was:** sign-in and tokens, the listing, reservation, inquiry, room type and partner application records, the admin dashboard, the profile page, and the existing `ownerId` field on listings, which nothing used before.
+
+**Backend changes**
+
+- Added `provider` to the list of roles.
+- Added `/api/v1/provider` (overview, listings, reservations, inquiries). Every query filters by the signed-in provider.
+- Approving a partner application upgrades the visitor account with the same email.
+- Added `npm run seed:demo` for demo accounts.
+
+**Frontend changes**
+
+- Added `/provider`, `/provider/listings`, `/provider/reservations` and `/provider/inquiries`.
+- Added "My Inquiries" to the visitor profile. The old menu link opened an admin page that visitors could not use.
+- Admin: the provider role on Users, and a "Managed by" field on Stays & Services.
+- Login and menus send each role to the right place.
+
+**Database changes:** one new allowed value for `role`. No migration, and no records changed or deleted.
+
+## 3. Test results
+
+| Check | Result |
+|---|---|
+| Backend tests | 170 passed, 12 of them for the provider role |
+| Frontend tests | 110 passed |
+| Type checks, backend and frontend build | Passed |
+| Browser journey across all three roles | Passed: provider answers, visitor sees it, admin publishes, listing is public |
+| Access rules | Passed: each role is sent away from the other areas, and the API refuses too |
+| Phone layout at 390 px | Passed on all provider pages |
+| Lint | Changed files pass, except one older warning in `app/login/page.tsx` that was there before |
+
+## 4. Report outline
+
+| Outline section | Status |
+|---|---|
+| 1 Introduction | Complete, now with the three roles |
+| 2 Literature review, three competitors, gaps | Complete |
+| 3 Research, personas, affinity and empathy maps, findings | Written. Highlighted numbers are placeholders |
+| 4 Lo-fi prototype, user flow, testing, change log | Written. Test results are placeholders |
+| 5 Hi-fi prototype, testing, change log | Written. Test results are placeholders |
+| 6 Nielsen's ten heuristics | Complete, with screenshots and a provider check |
+| 7 Scrum, sprints, tools | Complete, with Sprint 8 for the third role |
+| 8 At least ten UX laws | Complete (14 laws and Norman's principles) |
+| 9 Conclusion (250 to 350 words) | Complete |
+| References in APA 7 | Complete |
+| Appendices H to M (links, stories, backlog) | Complete |
+| Appendices A, C, D, F (video and sketches) | Waiting for your files |
+| Appendices B, E, G (signed forms, responses) | Waiting for real participants |
+
+The outline asks for about 5,000 words. The report is longer than that, so check with the module leader what counts.
+
+## 5. Other deliverables
+
+| Deliverable | Status |
+|---|---|
+| User stories and backlogs | 58 stories in the report, Google Sheet and Trello |
+| Sprint and change logs | Updated in the report and Google Sheet |
+| Use case diagram, journey maps, role flow | In report section 4.2 |
+| Architecture and ERD | In Appendix S |
+| Test scenarios and test cases | In Appendix Q and R. Scenarios have not been run with people yet |
+| Consent form | `Pahuna_Consent_Form_Updated.docx` and the PDF include the role tested |
+| Visitor form | Published |
+| Service provider and administrator forms | Built in Google Forms, not published |
+| Figma role screens | Ready to add: run `pahuna-roles-plugin` in the Figma desktop app |
+| FigJam board | Still has the 50 original stories and some long dashes |
+| README | Roles, setup, demo accounts and tests |
+
+## 6. Known limits
+
+- Providers cannot upload photos. An administrator adds them.
+- There is no email or SMS alert for a new request.
+- Edits to a published listing go live straight away. Only new listings need approval.
+- One listing has one provider, and an administrator can change the provider but not clear it.
+- The online site needs the updated backend deployed before the provider pages work there.
+
+## 7. Before you submit
+
+- [ ] Replace every yellow highlighted value with your real results
+- [ ] Add your Student ID and the final video link
+- [ ] Add paper sketch photos, testing videos and signed consent forms
+- [ ] Publish the two role forms and paste their links into Appendix P
+- [ ] Collect answers and add the charts to Appendices E and G
+- [ ] Run the Figma role screens plugin
+- [ ] Deploy the backend

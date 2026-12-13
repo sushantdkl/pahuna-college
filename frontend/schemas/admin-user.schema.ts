@@ -4,7 +4,7 @@ export const adminUserCreateSchema = z.object({
   fullName: z.string().trim().min(1, "Full name is required"),
   email: z.string().trim().email("Invalid email address"),
   password: z.string().min(6, "Password must be at least 6 characters long"),
-  role: z.enum(["admin", "user"], { message: "Role is required" }),
+  role: z.enum(["admin", "user", "provider"], { message: "Role is required" }),
   phoneNumber: z.string().trim().optional(),
   location: z.string().trim().optional(),
   bio: z.string().trim().max(500, "Bio must be 500 characters or less").optional(),

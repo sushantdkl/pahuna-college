@@ -7,7 +7,7 @@ import { FloatingAIAssistant } from "@/components/ai/floating-ai-assistant";
 import { AdminPreviewToolbar } from "@/components/admin-preview/admin-preview-toolbar";
 
 const selfContainedRoutes = new Set(["/login", "/register", "/admin/login", "/profile", "/account-settings"]);
-const selfContainedPrefixes = ["/admin", "/dashboard"];
+const selfContainedPrefixes = ["/admin", "/dashboard", "/provider"];
 
 export function AppChrome({
   children,

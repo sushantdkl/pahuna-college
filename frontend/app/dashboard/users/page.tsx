@@ -26,7 +26,7 @@ type UserFormState = {
   fullName: string;
   email: string;
   password: string;
-  role: "admin" | "user";
+  role: "admin" | "user" | "provider";
   phoneNumber: string;
   location: string;
   bio: string;
@@ -35,10 +35,16 @@ type UserFormState = {
   emailVerified: boolean;
 };
 
+function roleLabel(role: UserFormState["role"]) {
+  if (role === "admin") return "Administrator";
+  return role === "provider" ? "Service provider" : "Traveler";
+}
+
 const pageSizeOptions = [10, 20, 50];
 const roleFilterOptions = [
   { label: "All roles", value: "" },
   { label: "Travelers", value: "user" },
+  { label: "Service providers", value: "provider" },
   { label: "Administrators", value: "admin" },
 ];
 const activeFilterOptions = [
@@ -333,7 +339,7 @@ export default function DashboardUsersPage() {
                         </div>
                       </td>
                       <td className="py-3 pr-5 text-stone-700">{user.email}</td>
-                      <td className="py-3 pr-5"><ReplicaStatusBadge>{user.role === "admin" ? "Administrator" : "Traveler"}</ReplicaStatusBadge></td>
+                      <td className="py-3 pr-5"><ReplicaStatusBadge>{roleLabel(user.role)}</ReplicaStatusBadge></td>
                       <td className="py-3 pr-5"><ReplicaStatusBadge tone={user.isActive === false ? "warning" : "success"}>{user.isActive === false ? "Inactive" : "Active"}</ReplicaStatusBadge></td>
                       <td className="py-3 pr-5"><ReplicaStatusBadge tone={user.emailVerified ? "success" : "warning"}>{user.emailVerified ? "Verified" : "Unverified"}</ReplicaStatusBadge></td>
                       <td className="py-3 pr-5 text-stone-700">{formatDate(user.createdAt)}</td>
@@ -446,7 +452,7 @@ function UserFormDialog({
           <Field label={mode === "create" ? "Password *" : "New password"}>
             <PasswordInput value={form.password} onChange={(event) => onChange({ ...form, password: event.target.value })} className={inputClassName} placeholder={mode === "create" ? "Minimum 6 characters" : "Leave blank to keep current password"} required={mode === "create"} />
           </Field>
-          <Field label="Role"><select value={form.role} onChange={(event) => onChange({ ...form, role: event.target.value as UserFormState["role"] })} className={inputClassName}><option value="user">Traveler</option><option value="admin">Administrator</option></select></Field>
+          <Field label="Role"><select value={form.role} onChange={(event) => onChange({ ...form, role: event.target.value as UserFormState["role"] })} className={inputClassName}><option value="user">Traveler</option><option value="provider">Service provider</option><option value="admin">Administrator</option></select></Field>
           <Field label="Phone"><input value={form.phoneNumber} onChange={(event) => onChange({ ...form, phoneNumber: event.target.value })} className={inputClassName} /></Field>
           <Field label="Location"><input value={form.location} onChange={(event) => onChange({ ...form, location: event.target.value })} className={inputClassName} /></Field>
           <Field label="Stored profile image path"><input value={form.profileImage} onChange={(event) => onChange({ ...form, profileImage: event.target.value })} className={inputClassName} placeholder="/uploads/profiles/photo.jpg" /></Field>
@@ -477,7 +483,7 @@ function ViewUserDialog({ user, onClose }: { user: AdminUser; onClose: () => voi
           <div className="flex items-start gap-4">
             <UserAvatar user={user} size="lg" />
             <div>
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-700">{user.role === "admin" ? "Administrator" : "Traveler"}</p>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-700">{roleLabel(user.role)}</p>
             <h2 className="mt-2 text-2xl font-bold text-stone-950">{user.fullName}</h2>
             <p className="mt-2 text-sm text-stone-500">{user.email}</p>
             </div>

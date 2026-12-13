@@ -36,6 +36,7 @@ export function Header() {
     .slice(0, 2)
     .toUpperCase();
   const isAdmin = user?.role?.toLowerCase() === "admin";
+  const dashboardHref = isAdmin ? "/admin" : user?.role?.toLowerCase() === "provider" ? "/provider" : null;
 
   const navLabel = (item: { label?: string; title?: string }) => item.label || item.title || "";
 
@@ -150,6 +151,7 @@ export function Header() {
                 user={user}
                 initials={initials}
                 isAdmin={isAdmin}
+                dashboardHref={dashboardHref}
                 onLogout={() => logout("/login")}
               />
             ) : (
@@ -228,12 +230,12 @@ export function Header() {
                         <div className="h-10 rounded-lg bg-muted" aria-hidden="true" />
                       ) : user ? (
                         <>
-                          {isAdmin ? (
-                            <MobileMenuLink href="/admin" label="Dashboard" onClick={() => setMobileOpen(false)} />
+                          {dashboardHref ? (
+                            <MobileMenuLink href={dashboardHref} label="Dashboard" onClick={() => setMobileOpen(false)} />
                           ) : null}
                           <MobileMenuLink href="/profile" label="My Profile" onClick={() => setMobileOpen(false)} />
                           <MobileMenuLink href="/profile#reservations" label="My Reservations" onClick={() => setMobileOpen(false)} />
-                          <MobileMenuLink href="/dashboard/leads" label="My Inquiries" onClick={() => setMobileOpen(false)} />
+                          <MobileMenuLink href="/profile#inquiries" label="My Inquiries" onClick={() => setMobileOpen(false)} />
                           <MobileMenuLink href="/account-settings" label="Account Settings" onClick={() => setMobileOpen(false)} />
                           <Button
                             variant="outline"
@@ -279,11 +281,13 @@ function ProfileMenu({
   user,
   initials,
   isAdmin,
+  dashboardHref,
   onLogout,
 }: {
   user: { fullName?: string; email?: string; profileImage?: string };
   initials: string;
   isAdmin: boolean;
+  dashboardHref: string | null;
   onLogout: () => void;
 }) {
   const profileImage = resolveProfileImageUrl(user.profileImage);
@@ -304,9 +308,9 @@ function ProfileMenu({
           <span className="block truncate text-xs font-normal text-muted-foreground">{user.email}</span>
         </DropdownMenuLabel>
         <DropdownMenuSeparator />
-        {isAdmin ? (
+        {dashboardHref ? (
           <DropdownMenuItem asChild>
-            <Link href="/admin"><LayoutDashboard className="h-4 w-4" /> Dashboard</Link>
+            <Link href={dashboardHref}><LayoutDashboard className="h-4 w-4" /> Dashboard</Link>
           </DropdownMenuItem>
         ) : null}
         <DropdownMenuItem asChild>
@@ -317,7 +321,7 @@ function ProfileMenu({
         </DropdownMenuItem>
         {!isAdmin ? (
           <DropdownMenuItem asChild>
-            <Link href="/dashboard/leads"><MessageSquare className="h-4 w-4" /> My Inquiries</Link>
+            <Link href="/profile#inquiries"><MessageSquare className="h-4 w-4" /> My Inquiries</Link>
           </DropdownMenuItem>
         ) : null}
         <DropdownMenuItem asChild>

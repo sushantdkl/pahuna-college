@@ -24,7 +24,7 @@ type AuthContextValue = {
 };
 
 const AuthContext = createContext<AuthContextValue | null>(null);
-const protectedRoutes = ["/dashboard", "/profile", "/account-settings", "/admin"];
+const protectedRoutes = ["/dashboard", "/profile", "/account-settings", "/admin", "/provider"];
 
 function isProtectedRoute(pathname: string) {
   if (pathname === "/login" || pathname === "/admin/login") {

@@ -9,6 +9,7 @@
     "images:audit-placeholders": "tsx scripts/assign-placeholder-images.ts",
     "images:assign-placeholders": "tsx scripts/assign-placeholder-images.ts --assign",
     "images:verify-placeholders": "tsx scripts/assign-placeholder-images.ts --verify",
+    "seed:demo": "tsx scripts/seed-demo-accounts.ts",
     "test": "jest --runInBand",
     "test:backend": "jest --runInBand",
     "test:backend:watch": "jest --watch",

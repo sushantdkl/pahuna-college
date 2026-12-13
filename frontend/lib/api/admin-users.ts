@@ -14,7 +14,7 @@ export type AdminUser = {
   profileImage?: string;
   isActive?: boolean;
   emailVerified?: boolean;
-  role: "admin" | "user";
+  role: "admin" | "user" | "provider";
   createdAt: string;
   updatedAt: string;
 };

@@ -262,7 +262,7 @@ export function ProfileSettingsPanel({
               Role
               <input
                 readOnly
-                value={user?.role === "admin" ? "Administrator" : "Traveler"}
+                value={user?.role === "admin" ? "Administrator" : user?.role === "provider" ? "Service provider" : "Traveler"}
                 className="w-full rounded-lg border border-stone-200 bg-stone-50 px-4 py-3 text-sm font-normal text-stone-600 outline-none"
               />
             </label>

@@ -12,6 +12,7 @@ import {
   updateAdminHotelAction,
 } from "@/lib/actions/admin-hotel-actions";
 import type { AdminHotel } from "@/lib/api/admin-hotels";
+import { getAdminUsersApi, type AdminUser } from "@/lib/api/admin-users";
 import { featuredStays } from "@/lib/pahuna-content";
 import {
   adminHotelFormSchema,
@@ -21,6 +22,7 @@ import {
 type FormMode = "create" | "edit";
 
 type HotelFormState = {
+  ownerId: string;
   name: string;
   description: string;
   address: string;
@@ -47,6 +49,7 @@ const districtSeeds = Array.from(new Set(featuredStays.map((stay) => stay.distri
 const inputClassName = "w-full rounded-lg border border-stone-200 bg-white px-3 py-2 text-sm text-stone-950 outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100";
 
 const emptyForm: HotelFormState = {
+  ownerId: "",
   name: "",
   description: "",
   address: "",
@@ -167,6 +170,7 @@ export default function DashboardHotelsPage() {
   function openEditForm(hotel: AdminHotel) {
     setSelectedHotel(hotel);
     setForm({
+      ownerId: hotel.ownerId || "",
       name: hotel.name || "",
       description: hotel.description || "",
       address: hotel.address || "",
@@ -210,6 +214,7 @@ export default function DashboardHotelsPage() {
 
   function toPayload(state: HotelFormState): AdminHotelFormData {
     return {
+      ownerId: state.ownerId || undefined,
       name: state.name,
       description: state.description,
       address: state.address,
@@ -489,6 +494,18 @@ function HotelFormDialog({
   onFiles: (files: FileList | null) => void;
   onSubmit: (event: React.FormEvent<HTMLFormElement>) => void;
 }) {
+  const [providers, setProviders] = useState<AdminUser[]>([]);
+
+  useEffect(() => {
+    let active = true;
+    getAdminUsersApi({ page: 1, limit: 50, role: "provider" })
+      .then((response) => active && setProviders(response.data || []))
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, []);
+
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/55 px-4 py-6">
       <form onSubmit={onSubmit} className="max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-lg border border-white/80 bg-white p-6 shadow-2xl">
@@ -504,6 +521,13 @@ function HotelFormDialog({
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           <Field label="Name"><input value={form.name} onChange={(event) => onChange({ ...form, name: event.target.value })} className={inputClassName} /></Field>
           <Field label="Property type"><select value={form.propertyType} onChange={(event) => onChange({ ...form, propertyType: event.target.value })} className={inputClassName}>{propertyTypes.map((type) => <option key={type}>{type}</option>)}</select></Field>
+          <Field label="Managed by (service provider)">
+            <select value={form.ownerId} onChange={(event) => onChange({ ...form, ownerId: event.target.value })} className={inputClassName}>
+              {selectedHotel?.ownerId ? null : <option value="">Pahuna team</option>}
+              {form.ownerId && !providers.some((provider) => provider._id === form.ownerId) ? <option value={form.ownerId}>Current owner</option> : null}
+              {providers.map((provider) => <option key={provider._id} value={provider._id}>{provider.fullName} ({provider.email})</option>)}
+            </select>
+          </Field>
           <Field label="Address"><input value={form.address} onChange={(event) => onChange({ ...form, address: event.target.value })} className={inputClassName} /></Field>
           <Field label="District"><input value={form.district} onChange={(event) => onChange({ ...form, district: event.target.value })} className={inputClassName} /></Field>
           <Field label="Contact phone"><input value={form.contactPhone} onChange={(event) => onChange({ ...form, contactPhone: event.target.value })} className={inputClassName} /></Field>

@@ -17,7 +17,7 @@ type ListUsersParams = {
 
 type UserListFilter = {
   $or?: Array<Record<string, unknown>>;
-  role?: "admin" | "user";
+  role?: "admin" | "user" | "provider";
   isActive?: boolean;
   emailVerified?: boolean;
 };
@@ -63,7 +63,7 @@ export class AdminUserService {
         }
       : {};
 
-    if (params.role === "admin" || params.role === "user") {
+    if (params.role === "admin" || params.role === "user" || params.role === "provider") {
       Object.assign(filter, { role: params.role });
     }
 

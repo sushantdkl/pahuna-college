@@ -18,7 +18,7 @@ export const UserSchema = z.object({
   isActive: z.boolean().default(true),
   emailVerified: z.boolean().default(false),
   password: z.string().min(6, "Password must be at least 6 character long"),
-  role: z.enum(["admin", "user"]).default("user"),
+  role: z.enum(["admin", "user", "provider"]).default("user"),
 });
 
 // UserType is inferred from Zod so TypeScript follows the same rules used at runtime.
