@@ -9,12 +9,12 @@ import { ItinerariesExplorerClient } from "@/components/itineraries/itineraries-
 import { getLiveItineraries } from "@server/services/public-live";
 
 export const metadata: Metadata = {
-  title: "Trip Ideas & Itineraries — Surkhet",
+  title: "Trip Ideas & Itineraries - Surkhet",
   description:
     "Pre-planned itineraries for Surkhet, Nepal. Choose from curated 3-day or 5-day trips with estimated costs and detailed day-by-day plans.",
   alternates: { canonical: "/itineraries" },
   openGraph: {
-    title: "Trip Ideas & Itineraries — Surkhet",
+    title: "Trip Ideas & Itineraries - Surkhet",
     description: "Pre-planned travel itineraries for your Surkhet adventure.",
   },
 };

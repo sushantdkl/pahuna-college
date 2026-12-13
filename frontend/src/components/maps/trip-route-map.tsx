@@ -90,7 +90,7 @@ export function TripRouteMap({
             className ??
             "w-full h-full min-h-[300px] rounded-xl overflow-hidden"
           }
-          fallbackLabel="Trip Route — Surkhet"
+          fallbackLabel="Trip Route - Surkhet"
         >
           <RoutePolyline path={path} />
           {mappable.map((day) => (

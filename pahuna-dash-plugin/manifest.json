@@ -1,0 +1,9 @@
+{
+  "name": "Pahuna Dash Fixer",
+  "id": "pahuna-dash-fixer-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma", "figjam"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}

@@ -319,5 +319,5 @@ function userName(itinerary: AdminItinerary) { return typeof itinerary.userId ==
 function userEmail(itinerary: AdminItinerary) { return typeof itinerary.userId === "string" ? "Account unavailable" : itinerary.userId.email; }
 function dateInputValue(value?: string) { return value ? new Date(value).toISOString().slice(0, 10) : ""; }
 function formatDate(value: string) { return new Date(value).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }); }
-function dateRange(itinerary: AdminItinerary) { if (!itinerary.startDate && !itinerary.endDate) return "Dates not set"; return `${itinerary.startDate ? formatDate(itinerary.startDate) : "Flexible"} – ${itinerary.endDate ? formatDate(itinerary.endDate) : "Flexible"}`; }
+function dateRange(itinerary: AdminItinerary) { if (!itinerary.startDate && !itinerary.endDate) return "Dates not set"; return `${itinerary.startDate ? formatDate(itinerary.startDate) : "Flexible"} - ${itinerary.endDate ? formatDate(itinerary.endDate) : "Flexible"}`; }
 

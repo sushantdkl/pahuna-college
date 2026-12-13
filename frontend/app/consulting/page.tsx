@@ -65,7 +65,7 @@ export default async function ConsultingPage() {
   return (
     <>
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      {/* HERO — Dark, premium, authority-establishing                      */}
+      {/* HERO - Dark, premium, authority-establishing                      */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       <section className="relative bg-stone-100 border-b border-stone-200 text-stone-900 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
@@ -138,7 +138,7 @@ export default async function ConsultingPage() {
               </div>
             </div>
 
-            {/* Right — Stats */}
+            {/* Right - Stats */}
             <div className="grid grid-cols-2 gap-3">
               {consultingStats.map((stat) => (
                 <Card
@@ -185,7 +185,7 @@ export default async function ConsultingPage() {
             subtitle={consultingCopy.services.subtitle}
           />
 
-          {/* Featured services — horizontal cards */}
+          {/* Featured services - horizontal cards */}
           <div className="space-y-6 mb-12">
             {featuredServices.map((service) => (
               <ServiceCard key={service.id} service={service} />
@@ -194,7 +194,7 @@ export default async function ConsultingPage() {
 
           <Separator className="my-8" />
 
-          {/* Remaining services — compact grid */}
+          {/* Remaining services - compact grid */}
           <h3 className="text-lg font-semibold mb-6">{consultingCopy.services.moreServicesLabel}</h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {consultingServices
@@ -272,7 +272,7 @@ export default async function ConsultingPage() {
               </div>
             </div>
 
-            {/* Right — CTA card */}
+            {/* Right - CTA card */}
             <Card className="bg-linear-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 border-2">
               <CardContent className="pt-8 pb-8 text-center space-y-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-primary/10 mx-auto">

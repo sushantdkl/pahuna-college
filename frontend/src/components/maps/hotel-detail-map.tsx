@@ -50,7 +50,7 @@ export function HotelDetailMap({
           className="w-full h-[300px] md:h-[400px] rounded-xl overflow-hidden"
           fallbackLabel={address ?? name}
         >
-          {/* Hotel — primary marker */}
+          {/* Hotel - primary marker */}
           <PahunaMarker
             position={position}
             title={name}

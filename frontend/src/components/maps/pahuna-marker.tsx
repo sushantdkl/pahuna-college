@@ -20,7 +20,7 @@ interface PahunaMarkerProps {
   isOpen?: boolean;
   /** Callback when info-window open state changes (controlled mode) */
   onOpenChange?: (open: boolean) => void;
-  /** Visual highlight — scales up the pin with a glow ring */
+  /** Visual highlight - scales up the pin with a glow ring */
   isActive?: boolean;
 }
 

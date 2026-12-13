@@ -16,11 +16,11 @@ import { getLiveExperiences } from "@server/services/public-live";
 export const metadata: Metadata = {
   title: "Things to Do in Surkhet",
   description:
-    "Discover activities and experiences in Surkhet — from sunrise hikes and heritage walks to food trails and cultural evenings.",
+    "Discover activities and experiences in Surkhet - from sunrise hikes and heritage walks to food trails and cultural evenings.",
   alternates: { canonical: "/experiences" },
   openGraph: {
     title: "Things to Do in Surkhet",
-    description: "Curated experiences — adventure, culture, nature, and food in Karnali Province.",
+    description: "Curated experiences - adventure, culture, nature, and food in Karnali Province.",
   },
 };
 
@@ -38,7 +38,7 @@ export default async function ExperiencesPage() {
         badge={{ icon: <Compass className="h-3 w-3" />, label: "Curated Experiences" }}
         title="Things to Do in"
         highlight="Surkhet"
-        subtitle="Curated experiences for every type of traveler — adventure seekers, culture enthusiasts, food lovers, and nature admirers."
+        subtitle="Curated experiences for every type of traveler - adventure seekers, culture enthusiasts, food lovers, and nature admirers."
       />
 
       {/* ── CATEGORIES ── */}

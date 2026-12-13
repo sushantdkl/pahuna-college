@@ -1,4 +1,4 @@
-// Pahuna Hi-fi Builder — builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
+// Pahuna Hi-fi Builder - builds the remaining hi-fi pages in the "🎨 Hi-fi Redesign" section
 // using the Pahuna design system (variables, text styles, components) already in this file.
 // Safe to re-run: pages with the same name are replaced.
 
@@ -250,11 +250,11 @@ page('Trip Planner', async (f) => {
   const b = block(f, { name: 'Planner', py: 16, gap: 32 }); await steps(b, ['Dates', 'Budget & pace', 'Interests', 'Review'], 1);
   const r = row(b, 32, { name: 'Body' }); r.counterAxisAlignItems = 'MIN';
   const L = card(r, { gap: 24, p: 36, name: 'Form' }); L.appendChild(await T('What budget feels right?', 'Display M', 'green-900')); await para(L, 'Per person, per day, including stay and food. Travel to Surkhet is added later.', 'Body S', 'ink-2');
-  const opts = row(L, 16); for (const [n, p, d, sel] of [['Simple', 'Rs 2–3k', 'Homestays and local food', false], ['Comfortable', 'Rs 4–6k', 'Good hotels, some guided trips', true], ['Special', 'Rs 8k+', 'Best rooms, private guides', false]]) { const o = card(opts, { gap: 8, p: 20, bg: sel ? 'green-100' : 'surface' }); if (sel) { o.strokes = [P('green-700')]; o.strokeWeight = 2; } o.appendChild(await T(n, 'Label M', sel ? 'green-900' : 'ink')); o.appendChild(await T(p, 'Display S', 'green-900')); await para(o, d, 'Caption', 'ink-2'); }
+  const opts = row(L, 16); for (const [n, p, d, sel] of [['Simple', 'Rs 2-3k', 'Homestays and local food', false], ['Comfortable', 'Rs 4-6k', 'Good hotels, some guided trips', true], ['Special', 'Rs 8k+', 'Best rooms, private guides', false]]) { const o = card(opts, { gap: 8, p: 20, bg: sel ? 'green-100' : 'surface' }); if (sel) { o.strokes = [P('green-700')]; o.strokeWeight = 2; } o.appendChild(await T(n, 'Label M', sel ? 'green-900' : 'ink')); o.appendChild(await T(p, 'Display S', 'green-900')); await para(o, d, 'Caption', 'ink-2'); }
   L.appendChild(await T('Pace', 'Label M', 'ink')); await chips(L, ['Slow', 'Balanced', 'Packed'], 1);
   const nav = row(L, 12, { main: 'SPACE_BETWEEN', cross: 'CENTER' }); nav.paddingTop = 8; nav.appendChild(btn('Back', 'Link', false)); nav.appendChild(btn('Continue to interests', 'Primary'));
   const R = card(r, { w: 340, gap: 14, bg: 'surface-alt', stroke: false, name: 'Summary' }); R.appendChild(await T('Your trip so far', 'Display S', 'green-900'));
-  await kv(R, 'Dates', '14–17 Dec · 3 nights'); await kv(R, 'Travellers', '2 adults'); await kv(R, 'Budget', 'Comfortable'); await kv(R, 'Pace', 'Balanced'); divider(R); await kv(R, 'Estimated total', 'Rs 31,000', { strong: true, c: 'green-900' }); await para(R, 'Estimate only. Final prices come from hosts.', 'Caption', 'muted');
+  await kv(R, 'Dates', '14-17 Dec · 3 nights'); await kv(R, 'Travellers', '2 adults'); await kv(R, 'Budget', 'Comfortable'); await kv(R, 'Pace', 'Balanced'); divider(R); await kv(R, 'Estimated total', 'Rs 31,000', { strong: true, c: 'green-900' }); await para(R, 'Estimate only. Final prices come from hosts.', 'Caption', 'muted');
   footer(f);
 });
 
@@ -278,7 +278,7 @@ page('Routes & Cost', async (f) => {
   const b = block(f, { name: 'Calculator', py: 16, gap: 24 });
   const c = card(b, { gap: 20, p: 28, name: 'Route form' }); const r = row(c, 16, { cross: 'MAX' }); input(r, 'From', 'Kathmandu'); input(r, 'To', 'Birendranagar, Surkhet'); input(r, 'Travellers', '2'); const go = btn('Compare routes'); r.appendChild(go);
   await chips(c, ['All modes', 'Flight', 'Tourist bus', 'Night bus', 'Private jeep'], 0);
-  await table(b, ['Mode', 'Time', 'Cost per person', 'Departures', 'Comfort'], [['Flight (Buddha, Yeti)', '1 h', 'Rs 9,500–12,000', 'Daily · 3 flights', 'Best'], ['Tourist bus', '13–14 h', 'Rs 2,200', 'Daily · 06:30', 'Good'], ['Night bus', '15 h', 'Rs 1,800', 'Daily · 16:00', 'Basic'], ['Private jeep', '12 h', 'Rs 28,000 per jeep', 'On request', 'Good']], [300, 140, 240, 220, 180], 4);
+  await table(b, ['Mode', 'Time', 'Cost per person', 'Departures', 'Comfort'], [['Flight (Buddha, Yeti)', '1 h', 'Rs 9,500-12,000', 'Daily · 3 flights', 'Best'], ['Tourist bus', '13-14 h', 'Rs 2,200', 'Daily · 06:30', 'Good'], ['Night bus', '15 h', 'Rs 1,800', 'Daily · 16:00', 'Basic'], ['Private jeep', '12 h', 'Rs 28,000 per jeep', 'On request', 'Good']], [300, 140, 240, 220, 180], 4);
   const tips = block(f, { name: 'Tips', py: 48 }); heading(tips, 'Local tips', 'Before you book', null); const tr = row(tips, 24);
   await iconCard(tr, 'cal', 'Book flights early', 'Dashain and Tihar flights sell out weeks ahead.'); await iconCard(tr, 'bus', 'Pick a day bus', 'Daylight roads are safer and the views are better.'); await iconCard(tr, 'wallet', 'Carry cash', 'Bus counters and taxis rarely take cards.');
   footer(f);

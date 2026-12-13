@@ -1,5 +1,5 @@
 // @ts-nocheck
-// Pahuna Maps — Constants & Branded Styling
+// Pahuna Maps - Constants & Branded Styling
 
 /** Center of Surkhet / Birendranagar */
 export const SURKHET_CENTER = { lat: 28.6, lng: 81.6167 };
@@ -15,7 +15,7 @@ export const ZOOM = {
 export const MAP_ID = "PAHUNA_MAP";
 
 /**
- * Category types for map markers — each maps to a unique color + icon.
+ * Category types for map markers - each maps to a unique color + icon.
  */
 export type MarkerCategory =
   | "hotel"
@@ -29,7 +29,7 @@ export type MarkerCategory =
   | "default";
 
 /**
- * Category pin colors — Tailwind class names for bg and shadow.
+ * Category pin colors - Tailwind class names for bg and shadow.
  * Each category gets a distinct color for visual differentiation.
  */
 export const CATEGORY_COLORS: Record<

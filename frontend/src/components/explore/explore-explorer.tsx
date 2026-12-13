@@ -53,7 +53,7 @@ const CATEGORY_FILTERS: { value: CategoryFilter; label: string }[] = [
 ];
 
 /**
- * Interactive Explore explorer — destinations + experiences on map
+ * Interactive Explore explorer - destinations + experiences on map
  * with category filters, bidirectional selection, and mobile list/map toggle.
  */
 export function ExploreExplorer({
@@ -173,7 +173,7 @@ export function ExploreExplorer({
 
       {/* ── Desktop: side-by-side | Mobile: toggle ── */}
       <div className="lg:grid lg:grid-cols-5 lg:gap-6">
-        {/* Cards — left panel */}
+        {/* Cards - left panel */}
         <div
           className={`lg:col-span-3 ${
             mobileView === "map" ? "hidden lg:block" : ""
@@ -273,7 +273,7 @@ export function ExploreExplorer({
           )}
         </div>
 
-        {/* Map — right panel (sticky on desktop) */}
+        {/* Map - right panel (sticky on desktop) */}
         <div
           className={`lg:col-span-2 ${
             mobileView === "list" ? "hidden lg:block" : ""

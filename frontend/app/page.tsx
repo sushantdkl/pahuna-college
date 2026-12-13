@@ -201,7 +201,7 @@ export default async function HomePage() {
       <JsonLd data={organizationJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
 
-      {/* Hero — matches the Figma hi-fi: cream canvas, serif headline, Rara photo, quick-start bar */}
+      {/* Hero - matches the Figma hi-fi: cream canvas, serif headline, Rara photo, quick-start bar */}
       <section className="relative bg-background">
         <Container className="pt-10 pb-8 sm:pt-14 lg:pt-20">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-16">
@@ -216,7 +216,7 @@ export default async function HomePage() {
               <p lang="ne" className="mt-4 text-lg font-semibold text-stone-900">स्वागत छ, सुर्खेतमा</p>
               <p className="mt-5 text-base leading-7 text-stone-600 sm:text-lg">
                 Explore Surkhet, find stays, discover cafes and restaurants, compare Karnali destinations,
-                check routes and cost ranges, and send trip inquiries — all in one place.
+                check routes and cost ranges, and send trip inquiries - all in one place.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button asChild size="lg" className="px-7">
@@ -241,7 +241,7 @@ export default async function HomePage() {
                   className="object-cover"
                 />
               </div>
-              <figcaption className="mt-2 text-xs text-stone-500">Rara Lake, Mugu — a classic Karnali route from Surkhet</figcaption>
+              <figcaption className="mt-2 text-xs text-stone-500">Rara Lake, Mugu - a classic Karnali route from Surkhet</figcaption>
             </figure>
           </div>
 

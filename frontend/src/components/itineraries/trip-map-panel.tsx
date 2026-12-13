@@ -27,7 +27,7 @@ interface TripMapPanelProps {
 }
 
 /**
- * Interactive trip map panel — side-by-side stop cards + route map
+ * Interactive trip map panel - side-by-side stop cards + route map
  * with bidirectional selection, mobile toggle, and trip header.
  */
 export function TripMapPanel({
@@ -108,7 +108,7 @@ export function TripMapPanel({
 
       {/* ── Desktop: side-by-side | Mobile: toggle ── */}
       <div className="lg:grid lg:grid-cols-5 lg:gap-6">
-        {/* Stop cards — left panel */}
+        {/* Stop cards - left panel */}
         <div
           className={`lg:col-span-3 ${
             mobileView === "map" ? "hidden lg:block" : ""
@@ -168,7 +168,7 @@ export function TripMapPanel({
           </div>
         </div>
 
-        {/* Map — right panel (sticky on desktop) */}
+        {/* Map - right panel (sticky on desktop) */}
         <div
           className={`lg:col-span-2 ${
             mobileView === "stops" ? "hidden lg:block" : ""

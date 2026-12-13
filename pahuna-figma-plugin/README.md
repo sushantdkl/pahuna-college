@@ -12,7 +12,7 @@ It runs inside Figma, so it does **not** use the Figma MCP / AI tool-call allowa
 2. Menu → **Plugins → Development → Import plugin from manifest…**
 3. Pick `manifest.json` in this folder.
 4. Menu → **Plugins → Development → Pahuna Hi-fi Builder**.
-5. Wait about 1–2 minutes. A toast says `✅ Built 28 Pahuna hi-fi pages` when it is done.
+5. Wait about 1-2 minutes. A toast says `✅ Built 28 Pahuna hi-fi pages` when it is done.
 
 If any page fails, the toast lists it. Open **Plugins → Development → Show/Hide console** to see the error,
 and re-run the plugin: it replaces the pages it already built, so re-running is safe.

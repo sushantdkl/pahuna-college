@@ -107,7 +107,7 @@ export async function generateMetadata(
   if (!course) return { title: "Course Not Found" };
 
   return {
-    title: `${course.title} — Training Academy | Pahuna`,
+    title: `${course.title} - Training Academy | Pahuna`,
     description: course.shortDesc,
   };
 }
@@ -128,7 +128,7 @@ export default async function TrainingDetailPage(
   return (
     <>
       {/* ═══════════════════════════════════════════════════════════════════ */}
-      {/* HERO — Color-coded per course */}
+      {/* HERO - Color-coded per course */}
       {/* ═══════════════════════════════════════════════════════════════════ */}
       <section
         className="relative bg-stone-100 border-b border-stone-200 text-stone-900 py-16 lg:py-20 overflow-hidden"

@@ -48,7 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/terms`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
   ];
 
-  // ── Dynamic routes — hotels, blog, packages, itineraries, consulting, training ──
+  // ── Dynamic routes - hotels, blog, packages, itineraries, consulting, training ──
   const hotelEntries: MetadataRoute.Sitemap = providerSlugs.map((slug) => ({
     url: `${baseUrl}/hotels/${slug}`,
     lastModified: now,

@@ -45,7 +45,7 @@ export async function generateMetadata({
   const pkg = await getTripPackageBySlug(slug);
   if (!pkg) return { title: "Package Not Found" };
   return {
-    title: `${pkg.title} — Surkhet Trip Package`,
+    title: `${pkg.title} - Surkhet Trip Package`,
     description: pkg.shortDesc,
   };
 }
@@ -138,7 +138,7 @@ export default async function PackageDetailPage({
               <div>
                 <p className="text-xs text-muted-foreground">Price / Person</p>
                 <p className="font-medium text-sm">
-                  {formatPrice(pkg.pricePerPerson.min)} –{" "}
+                  {formatPrice(pkg.pricePerPerson.min)} -{" "}
                   {formatPrice(pkg.pricePerPerson.max)}
                 </p>
               </div>
@@ -230,7 +230,7 @@ export default async function PackageDetailPage({
                       Total Per Person
                     </p>
                     <p className="text-2xl font-bold text-primary">
-                      {formatPrice(pkg.pricePerPerson.min)} –{" "}
+                      {formatPrice(pkg.pricePerPerson.min)} -{" "}
                       {formatPrice(pkg.pricePerPerson.max)}
                     </p>
                   </div>
