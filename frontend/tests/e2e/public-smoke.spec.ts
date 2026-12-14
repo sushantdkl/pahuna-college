@@ -1,5 +1,10 @@
 import { expect, test } from "@playwright/test";
 
+// the first-visit welcome has its own test, so it stays closed here
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => window.localStorage.setItem("pahuna.welcomeSeen.visitor", "1"));
+});
+
 async function expectUsablePage(page: import("@playwright/test").Page, path: string) {
   await page.goto(path);
   await expect(page.locator("body")).toBeVisible();

@@ -117,9 +117,9 @@ export default function ProfilePage() {
           <MyItineraries />
 
           <section className="grid gap-5 xl:grid-cols-3">
-            <EmptyProfilePanel title="No bookings yet" text="Your confirmed stays and trip bookings will appear here when the backend returns them." href="/stays" action="Explore Stays" />
-            <EmptyProfilePanel title="No saved stays yet" text="Saved hotels and wishlist items will appear here when wishlist support is connected." href="/stays" action="Find stays to save" />
-            <EmptyProfilePanel title="No interested adventures yet" text="Adventure interests will appear here when that feature is connected." href="/explore" action="Explore Surkhet" />
+            <EmptyProfilePanel title="No bookings yet" text="Your confirmed stays and trip bookings will appear here after a provider confirms them." href="/hotels" action="Explore Stays" />
+            <EmptyProfilePanel title="No saved stays yet" text="Saved hotels and wishlist items will appear here in a later version." href="/hotels" action="Find stays to save" />
+            <EmptyProfilePanel title="No interested adventures yet" text="Adventure interests will appear here in a later version." href="/explore" action="Explore Surkhet" />
           </section>
 
           <section className="overflow-hidden rounded-[30px] border border-emerald-900/10 bg-white shadow-lg shadow-emerald-900/5">

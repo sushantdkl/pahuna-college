@@ -53,7 +53,11 @@ export default function FAQPage() {
 
           <div className="mt-16 text-center">
             <p className="text-muted-foreground">
-              Can&apos;t find what you&apos;re looking for?{" "}
+              New to Pahuna? Read the{" "}
+              <a href="/guide" className="text-primary font-semibold hover:underline underline-offset-4">
+                user manual
+              </a>
+              . Can&apos;t find what you&apos;re looking for?{" "}
               <a
                 href="/contact"
                 className="text-primary font-semibold hover:underline underline-offset-4"
