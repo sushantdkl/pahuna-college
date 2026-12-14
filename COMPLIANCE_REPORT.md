@@ -29,6 +29,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 - Added "My Inquiries" to the visitor profile. The old menu link opened an admin page that visitors could not use.
 - Admin: the provider role on Users, and a "Managed by" field on Stays & Services.
 - Login and menus send each role to the right place.
+- Added a first-visit welcome with a short guided tour for each role, and the user manual at `/guide`.
 
 **Database changes:** one new allowed value for `role`. No migration, and no records changed or deleted.
 
@@ -37,7 +38,8 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | Check | Result |
 |---|---|
 | Backend tests | 170 passed, 12 of them for the provider role |
-| Frontend tests | 135 passed |
+| Frontend tests | 151 passed |
+| First-visit welcome and tour | Passed in a browser for all three roles, at 1280, 390 and 320 px wide, with mouse and keyboard |
 | Type checks, backend and frontend build | Passed |
 | Browser journey across all three roles | Passed: provider answers, visitor sees it, admin publishes, listing is public |
 | Access rules | Passed: each role is sent away from the other areas, and the API refuses too |

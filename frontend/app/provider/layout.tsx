@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarCheck, Home, LayoutDashboard, LogOut, MessageSquare, UserRound, type LucideIcon } from "lucide-react";
+import { CalendarCheck, CircleHelp, Home, LayoutDashboard, LogOut, MessageSquare, UserRound, type LucideIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -13,6 +13,7 @@ const items: Array<{ label: string; href: string; icon: LucideIcon }> = [
   { label: "Reservations", href: "/provider/reservations", icon: CalendarCheck },
   { label: "Inquiries", href: "/provider/inquiries", icon: MessageSquare },
   { label: "My profile", href: "/account-settings", icon: UserRound },
+  { label: "Help", href: "/guide#provider", icon: CircleHelp },
 ];
 
 export default function ProviderLayout({ children }: { children: ReactNode }) {

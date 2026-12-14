@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, ChevronDown, LogOut, Settings, UserRound, CalendarCheck, LayoutDashboard, MessageSquare } from "lucide-react";
+import { CircleHelp, Menu, ChevronDown, LogOut, Settings, UserRound, CalendarCheck, LayoutDashboard, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -94,7 +94,7 @@ export function Header() {
                         setOpenDropdown(openDropdown === key ? null : key);
                       }
                     }}
-                    className="flex items-center gap-1 px-3 py-2 text-sm font-medium text-stone-600 transition-colors hover:text-emerald-900">
+                    className="flex items-center gap-1 px-2 py-2 xl:px-2.5 text-sm font-medium text-stone-600 transition-colors hover:text-emerald-900">
                     {label}
                     <ChevronDown className="h-3.5 w-3.5 transition-transform duration-200" style={{
                       transform: openDropdown === key ? 'rotate(180deg)' : 'rotate(0deg)'
@@ -134,7 +134,7 @@ export function Header() {
                   key={key}
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
-                  className={`px-3 py-2 text-sm font-medium underline-offset-[10px] decoration-2 transition-colors hover:text-emerald-900 ${isActive(item.href) ? "text-emerald-900 underline decoration-emerald-700" : "text-stone-600"}`}
+                  className={`whitespace-nowrap px-2 py-2 xl:px-2.5 text-sm font-medium underline-offset-[10px] decoration-2 transition-colors hover:text-emerald-900 ${isActive(item.href) ? "text-emerald-900 underline decoration-emerald-700" : "text-stone-600"}`}
                 >
                   {label}
                 </Link>
@@ -144,6 +144,11 @@ export function Header() {
 
           {/* CTA + Mobile Menu */}
           <div className="flex items-center gap-2.5">
+            <Button asChild variant="ghost" size="icon" className="hidden sm:inline-flex lg:hidden xl:inline-flex">
+              <Link href="/guide" aria-label="Help: how to use Pahuna" title="Help">
+                <CircleHelp className="h-5 w-5" />
+              </Link>
+            </Button>
             {loading ? (
               <div className="hidden h-9 w-20 rounded-lg bg-muted sm:block" aria-hidden="true" />
             ) : user ? (
@@ -265,6 +270,7 @@ export function Header() {
                       >
                         <Link href="/contact">Get in Touch</Link>
                       </Button>
+                      <MobileMenuLink href="/guide" label="Help: how to use Pahuna" onClick={() => setMobileOpen(false)} />
                     </div>
                   </div>
                 </div>

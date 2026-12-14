@@ -29,6 +29,7 @@ export const adminReplicaNavItems: AdminNavItem[] = [
   { label: "Consulting", href: "/dashboard/consulting", section: "CO" },
   { label: "Blog Posts", href: "/dashboard/blog", section: "BP" },
   { label: "Settings", href: "/dashboard/settings", section: "SE" },
+  { label: "Help", href: "/guide#admin", section: "HE" },
 ];
 
 export function DashboardSidebar({ onLogout }: { onLogout?: () => void }) {
@@ -115,6 +116,14 @@ function SidebarIcon({ label }: { label: string }) {
   };
 
   switch (label) {
+    case "Help":
+      return (
+        <svg {...iconProps}>
+          <circle cx="12" cy="12" r="9" />
+          <path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7" />
+          <path d="M12 17h.01" />
+        </svg>
+      );
     case "Overview":
       return (
         <svg {...iconProps}>
