@@ -39,7 +39,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 |---|---|
 | Backend tests | 170 passed, 12 of them for the provider role |
 | Frontend tests | 151 passed |
-| First-visit welcome and tour | Passed in a browser for all three roles, at 1280, 390 and 320 px wide, with mouse and keyboard |
+| First-visit welcome and tour | Passed in a browser: visitor at 1280, 390 and 320 px, provider at 1280 and 390 px, administrator at 1280 px. Keyboard use checked on the visitor tour |
 | Type checks, backend and frontend build | Passed |
 | Browser journey across all three roles | Passed: provider answers, visitor sees it, admin publishes, listing is public |
 | Access rules | Passed: each role is sent away from the other areas, and the API refuses too |
