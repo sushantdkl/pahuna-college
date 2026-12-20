@@ -140,18 +140,23 @@ export function areaFor(pathname: string, role?: string, replay = false): TourAr
 }
 
 const storageKey = (area: TourArea) => `pahuna.welcomeSeen.${area}`;
+const guestCookie = "pahuna_welcome_seen=1";
 
-export function hasSeenWelcome(area: TourArea) {
+// Signed-in people see a welcome once, ever. Guests see it again after they close and reopen the browser,
+// so for them the mark is a cookie without an end date, which the browser drops when it closes.
+export function hasSeenWelcome(area: TourArea, signedIn: boolean) {
   try {
-    return window.localStorage.getItem(storageKey(area)) === "1";
+    const seenBefore = window.localStorage.getItem(storageKey(area)) === "1";
+    return signedIn ? seenBefore : document.cookie.split("; ").includes(guestCookie);
   } catch {
-    return true; // storage is blocked: better no welcome than one on every visit
+    return true; // storage is blocked: better no welcome than one on every page load
   }
 }
 
 export function markWelcomeSeen(area: TourArea) {
   try {
     window.localStorage.setItem(storageKey(area), "1");
+    document.cookie = `${guestCookie}; path=/; SameSite=Lax`;
   } catch {
     // nothing to remember
   }

@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import { FirstVisitGuide } from "@/components/guide/first-visit-guide";
@@ -39,15 +39,19 @@ test("the note never leaves the window", () => {
       }
 });
 
+// closing the browser drops cookies without an end date and keeps localStorage
+const closeBrowser = () => { document.cookie = "pahuna_welcome_seen=; path=/; max-age=0"; };
+
 describe("first visit", () => {
   beforeEach(() => {
     window.localStorage.clear();
+    closeBrowser();
     state.pathname = "/";
     state.role = undefined;
     window.history.replaceState(null, "", "/");
   });
 
-  test("shows once, and Skip is remembered", async () => {
+  test("a guest sees it once, and again after reopening the browser", async () => {
     const user = userEvent.setup();
     const first = render(<FirstVisitGuide />);
     expect(await screen.findByRole("heading", { name: "Welcome to Pahuna" })).toBeInTheDocument();
@@ -57,10 +61,25 @@ describe("first visit", () => {
     render(<FirstVisitGuide />);
     await new Promise((resolve) => setTimeout(resolve, 700));
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    cleanup();
+    closeBrowser();
+    render(<FirstVisitGuide />);
+    expect(await screen.findByRole("dialog")).toBeInTheDocument();
+  });
+
+  test("a signed-in visitor does not see it again after reopening the browser", async () => {
+    state.role = "user";
+    const first = render(<FirstVisitGuide />);
+    await userEvent.setup().click(await screen.findByRole("button", { name: "Skip for now" }));
+    first.unmount();
+    closeBrowser();
+    render(<FirstVisitGuide />);
+    await new Promise((resolve) => setTimeout(resolve, 700));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 
   test("can be replayed with ?tour=1", async () => {
-    window.localStorage.setItem("pahuna.welcomeSeen.visitor", "1");
+    document.cookie = "pahuna_welcome_seen=1; path=/";
     window.history.replaceState(null, "", "/?tour=1");
     render(<FirstVisitGuide />);
     expect(await screen.findByRole("heading", { name: "Welcome to Pahuna" })).toBeInTheDocument();
@@ -80,5 +99,7 @@ describe("first visit", () => {
     state.role = "provider";
     render(<FirstVisitGuide />);
     expect(await screen.findByRole("heading", { name: "Welcome, host" })).toBeInTheDocument();
+    await userEvent.setup().click(screen.getByRole("button", { name: "Skip for now" }));
+    expect(window.localStorage.getItem("pahuna.welcomeSeen.provider")).toBe("1");
   });
 });
