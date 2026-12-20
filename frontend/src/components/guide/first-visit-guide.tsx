@@ -20,6 +20,7 @@ const closeButton =
 export function FirstVisitGuide() {
   const pathname = usePathname();
   const { user, loading } = useAuth();
+  const signedIn = Boolean(user);
   const [area, setArea] = useState<TourArea | null>(null);
   const [steps, setSteps] = useState<TourStep[] | null>(null);
 
@@ -28,13 +29,13 @@ export function FirstVisitGuide() {
     const timer = window.setTimeout(() => {
       const replay = new URLSearchParams(window.location.search).get("tour") === "1";
       const next = areaFor(pathname, user?.role, replay);
-      if (!next || (!replay && hasSeenWelcome(next))) return;
+      if (!next || (!replay && hasSeenWelcome(next, signedIn))) return;
       if (replay) window.history.replaceState(window.history.state, "", pathname);
       setSteps(null);
       setArea(next);
     }, 500);
     return () => window.clearTimeout(timer);
-  }, [loading, pathname, user?.role]);
+  }, [loading, pathname, signedIn, user?.role]);
 
   const close = useCallback(() => {
     if (area) markWelcomeSeen(area);
