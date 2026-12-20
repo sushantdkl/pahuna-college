@@ -23,11 +23,11 @@ export function Footer() {
           <div className="space-y-5">
             <Link href="/" className="flex flex-col gap-2">
               <Image
-                src="/logo/pahuna-logo-clean.svg"
+                src="/logo/pahuna-logo-light.svg"
                 alt="Pahuna"
-                width={200}
-                height={94}
-                className="h-11 w-auto"
+                width={788}
+                height={422}
+                className="h-16 w-auto self-start"
               />
               <span className="text-[10px] font-medium uppercase tracking-[0.15em] text-stone-50/70">
                 {SITE_CONFIG.tagline}

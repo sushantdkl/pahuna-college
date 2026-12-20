@@ -47,19 +47,11 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
             <Image
-              src="/logo/pahuna-icon.svg"
-              alt="Pahuna"
-              width={36}
-              height={36}
-              className="h-9 w-9 sm:hidden"
-              priority
-            />
-            <Image
               src="/logo/pahuna-logo-clean.svg"
               alt="Pahuna"
-              width={180}
-              height={84}
-              className="hidden h-10 w-auto sm:block"
+              width={788}
+              height={422}
+              className="h-11 w-auto"
               priority
             />
             <span className="sr-only">{SITE_CONFIG.name}</span>
@@ -185,13 +177,12 @@ export function Header() {
                       onClick={() => setMobileOpen(false)}
                     >
                       <Image
-                        src="/logo/pahuna-icon.svg"
+                        src="/logo/pahuna-logo-clean.svg"
                         alt="Pahuna"
-                        width={32}
-                        height={32}
-                        className="h-8 w-8"
+                        width={788}
+                        height={422}
+                        className="h-10 w-auto"
                       />
-                      <span className="font-bold">{SITE_CONFIG.name}</span>
                     </Link>
                   </div>
                   <nav aria-label="Mobile navigation" className="flex-1 overflow-y-auto px-4 py-4">

@@ -39,7 +39,7 @@ export function DashboardSidebar({ onLogout }: { onLogout?: () => void }) {
     <aside className="hidden w-64 shrink-0 flex-col border-r border-stone-200 bg-white md:flex">
       <div className="flex h-14 items-center border-b border-stone-200 px-4">
         <Link href="/admin" className="flex items-center gap-2 font-semibold">
-          <Image src="/pahuna-icon.svg" alt="Pahuna" width={28} height={28} className="h-7 w-7" />
+          <Image src="/logo/pahuna-logo-clean.svg" alt="Pahuna" width={788} height={422} className="h-9 w-auto" />
           <span className="text-sm">Dashboard</span>
         </Link>
       </div>
