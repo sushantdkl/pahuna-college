@@ -47,8 +47,8 @@ export default function ProviderLayout({ children }: { children: ReactNode }) {
       <aside className="border-stone-200 bg-white md:sticky md:top-0 md:flex md:h-screen md:w-64 md:shrink-0 md:flex-col md:border-r">
         <div className="flex h-14 items-center justify-between border-b border-stone-200 px-4">
           <Link href="/" className="flex items-center gap-2 text-sm font-semibold">
-            <Image src="/pahuna-icon.svg" alt="" width={28} height={28} className="h-7 w-7" />
-            Pahuna for partners
+            <Image src="/logo/pahuna-logo-clean.svg" alt="Pahuna" width={788} height={422} className="h-9 w-auto" />
+            for partners
           </Link>
           <button type="button" onClick={() => logout("/login")} className="min-h-11 px-2 text-sm font-semibold text-red-700 md:hidden">Logout</button>
         </div>

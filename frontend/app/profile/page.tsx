@@ -147,8 +147,7 @@ function ProfileNav({ onLogout }: { onLogout: () => void }) {
     <nav className="sticky top-0 z-50 border-b border-emerald-900/10 bg-white/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
-          <Image src="/pahuna-icon.svg" alt="Pahuna" width={32} height={32} />
-          <span className="text-lg font-black tracking-tight text-emerald-800">PAHUNA</span>
+          <Image src="/logo/pahuna-logo-clean.svg" alt="Pahuna" width={788} height={422} className="h-10 w-auto" />
         </Link>
         <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
           <Link href="/dashboard" className="rounded-full px-4 py-2 text-xs font-black text-stone-600 hover:bg-stone-100">Dashboard</Link>

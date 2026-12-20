@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     icon: [
       { url: "/logo/pahuna-icon.svg", type: "image/svg+xml" },
     ],
-    apple: [{ url: "/logo/pahuna-icon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/logo/pahuna-apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/site.webmanifest",
   alternates: {

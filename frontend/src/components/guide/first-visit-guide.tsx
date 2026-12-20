@@ -56,7 +56,7 @@ export function FirstVisitGuide() {
             <Image src="/images/karnali/phoksundo-lake-3.jpg" alt="Two yaks beside Phoksundo Lake in Dolpa, Karnali" fill sizes="(max-width: 768px) 100vw, 380px" className="object-cover" priority />
           </div>
           <div className="p-6 sm:p-9">
-            <Image src="/logo/pahuna-logo-clean.svg" alt="" width={120} height={56} className="h-9 w-auto" />
+            <Image src="/logo/pahuna-logo-clean.svg" alt="" width={788} height={422} className="h-12 w-auto" />
             <DialogPrimitive.Title className="mt-5 text-3xl leading-tight text-emerald-900 sm:text-4xl">{guide.title}</DialogPrimitive.Title>
             {area === "visitor" ? <p lang="ne" className="mt-1 text-base text-stone-600">पाहुनालाई स्वागत छ</p> : null}
             <DialogPrimitive.Description className="mt-3 leading-7 text-stone-700">{guide.intro}</DialogPrimitive.Description>

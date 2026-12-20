@@ -77,8 +77,7 @@ export default function AdminLoginPage() {
         <section className="flex items-center justify-center px-4 py-10 sm:px-6">
           <div className="w-full max-w-md rounded-[32px] border border-emerald-900/10 bg-white p-6 shadow-2xl shadow-emerald-900/10 sm:p-8">
             <Link href="/" className="inline-flex items-center gap-2">
-              <Image src="/pahuna-icon.svg" alt="" width={36} height={36} />
-              <span className="text-xl font-black text-emerald-800">PAHUNA</span>
+              <Image src="/logo/pahuna-logo-clean.svg" alt="Pahuna" width={788} height={422} className="h-14 w-auto" />
             </Link>
             <p className="mt-8 text-xs font-black uppercase tracking-[0.28em] text-emerald-700">Admin portal</p>
             <h1 className="mt-3 text-3xl font-black tracking-tight">Sign in to manage Pahuna</h1>

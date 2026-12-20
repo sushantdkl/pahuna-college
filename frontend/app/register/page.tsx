@@ -72,8 +72,7 @@ export default function RegisterPage() {
           <div className="w-full max-w-lg rounded-[32px] border border-emerald-900/10 bg-white p-6 shadow-2xl shadow-emerald-900/10 sm:p-8">
             <div className="text-center">
               <Link href="/" className="mx-auto inline-flex items-center gap-2">
-                <Image src="/pahuna-icon.svg" alt="" width={34} height={34} />
-                <span className="text-xl font-black text-emerald-800">PAHUNA</span>
+                <Image src="/logo/pahuna-logo-clean.svg" alt="Pahuna" width={788} height={422} className="h-14 w-auto" />
               </Link>
               <h1 className="mt-6 text-3xl font-black tracking-tight">Create your Pahuna account</h1>
               <p className="mt-2 text-sm leading-6 text-stone-600">Start with a traveler profile. Partner onboarding can continue through contact after registration.</p>
