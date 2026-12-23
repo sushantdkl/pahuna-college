@@ -66,7 +66,7 @@ export default async function PackagesPage() {
             asChild
             size="lg"
             variant="outline"
-            className="border-white/70 bg-transparent text-white hover:bg-white hover:text-primary font-semibold px-8"
+            className="font-semibold px-8"
           >
             <Link href="/itineraries">Day-by-Day Plans</Link>
           </Button>
