@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import multer from "multer";
 import { Request } from "express";
+import { createDatabaseImageStorage } from "./database-image-storage";
 
 const profileUploadDirectory = path.join(process.cwd(), "uploads", "profiles");
 const hotelUploadDirectory = path.join(process.cwd(), "uploads", "hotels");
@@ -13,25 +14,20 @@ const foodUploadDirectory = path.join(process.cwd(), "uploads", "food");
 const trainingUploadDirectory = path.join(process.cwd(), "uploads", "training");
 const consultingUploadDirectory = path.join(process.cwd(), "uploads", "consulting");
 
-fs.mkdirSync(profileUploadDirectory, { recursive: true });
-fs.mkdirSync(hotelUploadDirectory, { recursive: true });
-fs.mkdirSync(destinationUploadDirectory, { recursive: true });
-fs.mkdirSync(experienceUploadDirectory, { recursive: true });
-fs.mkdirSync(blogUploadDirectory, { recursive: true });
-fs.mkdirSync(packageUploadDirectory, { recursive: true });
-fs.mkdirSync(foodUploadDirectory, { recursive: true });
-fs.mkdirSync(trainingUploadDirectory, { recursive: true });
-fs.mkdirSync(consultingUploadDirectory, { recursive: true });
+// Vercel has no permanent disk, so photos go to the database there.
+const useDatabase = Boolean(process.env.VERCEL);
+
+function createImageName(originalName: string) {
+  return `${Date.now()}-${Math.round(Math.random() * 1e9)}${path.extname(originalName).toLowerCase()}`;
+}
 
 function createImageStorage(uploadDirectory: string) {
+  if (useDatabase) return createDatabaseImageStorage(path.basename(uploadDirectory), createImageName);
+
+  fs.mkdirSync(uploadDirectory, { recursive: true });
   return multer.diskStorage({
     destination: uploadDirectory,
-    filename: (req, file, callback) => {
-      const extension = path.extname(file.originalname).toLowerCase();
-      const safeName = `${Date.now()}-${Math.round(Math.random() * 1e9)}${extension}`;
-
-      callback(null, safeName);
-    },
+    filename: (_req, file, callback) => callback(null, createImageName(file.originalname)),
   });
 }
 
