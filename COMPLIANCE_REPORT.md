@@ -78,7 +78,7 @@ The outline asks for about 5,000 words. Chapters 1 to 12 now have about 5,050 wo
 | Architecture and ERD | In Appendix S |
 | Test cases | In Appendix R |
 | Consent form | `Pahuna_Consent_Form_Updated.docx` and the PDF include the role tested |
-| Survey forms | Two Google Forms, 10 questions each: low fidelity (before the final design) and high fidelity (after it). Both published, links in Appendices E and G. No responses yet |
+| Survey forms | Two Google Forms: low fidelity (12 questions on 2 pages, before the final design) and high fidelity (10 questions, after it). Both published, links in Appendices E and G. No responses yet |
 | Interview and live testimonial | Printable sheet `Pahuna_Interview_and_Testimonial_Sheet.docx`, questions also in Appendix Q |
 | Figma role screens | Added: 14 low-fidelity and 14 high-fidelity screens, linked, with starting points for each role. Not tested with participants yet |
 | FigJam board | 58 stories, Sprint 8 and the administrator proto-persona |
