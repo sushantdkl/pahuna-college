@@ -58,7 +58,9 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | 6 Nielsen's ten heuristics | Complete: principle, screenshot, evaluation and improvement for each, plus a provider check, change log and map to the rest of the report |
 | 7 Scrum, sprints, tools | Complete, with Sprint 8 for the third role |
 | 8 At least ten UX laws | Complete (14 laws and Norman's principles) |
-| 9 Conclusion (250 to 350 words) | Complete |
+| 9 Implementation, 11 Final product | Written |
+| 10 Summative evaluation | Method written. Results are empty until participants answer |
+| 12 Conclusion (250 to 350 words) | Written, two highlighted sentences to fill in |
 | References in APA 7 | Complete |
 | Appendices H to M (links, stories, backlog) | Complete |
 | Appendices A, C, D, F (video and sketches) | Waiting for your files |
@@ -74,10 +76,10 @@ The outline asks for about 5,000 words. The report is longer than that, so check
 | Sprint and change logs | Updated in the report and Google Sheet |
 | Use case diagram, journey maps, role flow | In report section 4.2 |
 | Architecture and ERD | In Appendix S |
-| Test scenarios and test cases | In Appendix Q and R. Scenarios have not been run with people yet |
+| Test cases | In Appendix R |
 | Consent form | `Pahuna_Consent_Form_Updated.docx` and the PDF include the role tested |
-| Visitor form | Published |
-| Service provider and administrator forms | Published in Google Forms, links in Appendix P |
+| Survey forms | Two Google Forms, 10 questions each: low fidelity (before the final design) and high fidelity (after it). Both published, links in Appendices E and G. No responses yet |
+| Interview and live testimonial | Printable sheet `Pahuna_Interview_and_Testimonial_Sheet.docx`, questions also in Appendix Q |
 | Figma role screens | Added: 14 low-fidelity and 14 high-fidelity screens, linked, with starting points for each role. Not tested with participants yet |
 | FigJam board | 58 stories, Sprint 8 and the administrator proto-persona |
 | README | Roles, setup, demo accounts and tests |
