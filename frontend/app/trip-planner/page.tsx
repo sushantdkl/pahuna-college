@@ -169,13 +169,13 @@ export default async function TripPlannerPage() {
               Start Planning
             </Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-white/70 bg-transparent px-8 font-semibold text-white hover:bg-white hover:text-primary">
+          <Button asChild size="lg" variant="outline" className="px-8 font-semibold">
             <Link href="/packages">Browse Packages</Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-white/70 bg-transparent px-8 font-semibold text-white hover:bg-white hover:text-primary">
+          <Button asChild size="lg" variant="outline" className="px-8 font-semibold">
             <Link href="/routes">Compare Routes</Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-white/70 bg-transparent px-8 font-semibold text-white hover:bg-white hover:text-primary">
+          <Button asChild size="lg" variant="outline" className="px-8 font-semibold">
             <Link href="/contact">Send Inquiry</Link>
           </Button>
         </div>

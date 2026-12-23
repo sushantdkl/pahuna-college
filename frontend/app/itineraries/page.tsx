@@ -35,7 +35,7 @@ export default async function ItinerariesPage() {
           <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90 font-semibold px-8 shadow-lg">
             <Link href="/trip-planner"><DollarSign className="h-4 w-4 mr-2" />Open Trip Planner</Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-white/70 bg-transparent text-white hover:bg-white hover:text-primary font-semibold px-8">
+          <Button asChild size="lg" variant="outline" className="font-semibold px-8">
             <Link href="/experiences">View Experiences</Link>
           </Button>
         </div>

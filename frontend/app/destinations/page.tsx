@@ -36,7 +36,7 @@ export default async function DestinationsPage() {
               Build My Karnali Route
             </Link>
           </Button>
-          <Button asChild variant="outline" size="lg" className="bg-white/10 text-white hover:bg-white/20">
+          <Button asChild variant="outline" size="lg">
             <Link href="/hotels">Find stays & services</Link>
           </Button>
         </div>

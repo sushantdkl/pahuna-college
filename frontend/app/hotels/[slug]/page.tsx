@@ -469,7 +469,7 @@ export default async function HotelDetailPage({
                       <TabsTrigger value="inquiry" className="text-xs">
                         {inquiryLabel}
                       </TabsTrigger>
-                      <TabsTrigger value="callback" className="text-xs">
+                      <TabsTrigger value="callback" className="text-xs text-foreground">
                         Call Me Back
                       </TabsTrigger>
                     </TabsList>
