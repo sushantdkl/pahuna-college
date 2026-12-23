@@ -2,6 +2,7 @@ import path from "path";
 import express, { Application, NextFunction, Request, Response } from "express";
 import cors from "cors";
 import multer from "multer";
+import { sendStoredImage } from "./middlewares/database-image-storage";
 import adminFoodProviderRoutes from "./routes/admin-food-provider.route";
 import adminBlogPostRoutes from "./routes/admin-blog-post.route";
 import adminConsultingLeadRoutes from "./routes/admin-consulting-lead.route";
@@ -52,6 +53,7 @@ app.use(
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use("/uploads", express.static(path.join(process.cwd(), "uploads")));
+if (process.env.VERCEL) app.get("/uploads/*path", (req, res, next) => sendStoredImage(req, res, next));
 
 app.get("/", (req: Request, res: Response) => {
   return res.status(200).json({
