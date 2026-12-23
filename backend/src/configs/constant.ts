@@ -9,8 +9,12 @@ export const MONGODB_URL: string =
   process.env.MONGODB_URL || process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/pahuna_college";
 
 // SECRET_KEY signs login tokens; JWT_SECRET is supported for clearer auth-specific naming.
-export const SECRET_KEY: string =
+export let SECRET_KEY: string =
   process.env.JWT_SECRET || process.env.SECRET_KEY || "4kgamingFF@#";
+
+export function setSecretKey(value: string) {
+  SECRET_KEY = value;
+}
 
 export const SMTP_HOST = process.env.SMTP_HOST || "";
 export const SMTP_PORT = Number(process.env.SMTP_PORT) || 587;
