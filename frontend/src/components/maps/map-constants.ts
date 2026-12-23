@@ -48,7 +48,7 @@ export const CATEGORY_COLORS: Record<
 };
 
 // Branded map styling is now provided by the chosen Leaflet tile layer
-// (Carto light with OpenStreetMap data), so we no longer need
+// (OpenStreetMap), so we no longer need
 // provider-specific style definitions here.
 
 
