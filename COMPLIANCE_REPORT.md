@@ -66,7 +66,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | Appendices A, C, D, F (video and sketches) | Waiting for your files |
 | Appendices B, E, G (signed forms, responses) | Waiting for real participants |
 
-The whole document has 4,630 words in Word's own count, with contents, figure list, tables, captions, references and appendix. This leaves about 170 words up to 4,800 for the real results. The earlier long version is kept locally as `Pahuna_UX_Design_Report_Full_Version.docx`.
+The whole document has 4,638 words in Word's own count, with contents, figure list, tables, captions, references and appendix. This leaves about 160 words up to 4,800 for the real results. The earlier long version is kept locally as `Pahuna_UX_Design_Report_Full_Version.docx`.
 
 ## 5. Other deliverables
 
@@ -90,7 +90,7 @@ The whole document has 4,630 words in Word's own count, with contents, figure li
 - There is no email or SMS alert for a new request.
 - Edits to a published listing go live straight away. Only new listings need approval.
 - One listing has one provider, and an administrator can change the provider but not clear it.
-- The website and backend are online, but register, login and inquiry were tested only on a local copy of the same code. No online administrator account exists yet, and the online planner uses its rule-based fallback because no AI key is set.
+- The website and backend are online, and administrator login works there. Visitor registration and sending an inquiry were tested only on a local copy of the same code. The online planner uses its rule-based fallback because no AI key is set.
 
 ## 7. Before you submit
 
@@ -99,5 +99,5 @@ The whole document has 4,630 words in Word's own count, with contents, figure li
 - [ ] Add paper sketch photos, testing videos and signed consent forms
 - [ ] Collect answers and add the charts to Appendices E and G
 - [x] Deploy the backend
-- [ ] Register, log in and send an inquiry on the live site
-- [ ] Set `DEFAULT_ADMIN_PASSWORD` for the online backend, so an administrator can approve listings
+- [ ] Register as a visitor and send an inquiry on the live site
+- [x] Set `DEFAULT_ADMIN_PASSWORD` for the online backend, so an administrator can approve listings
