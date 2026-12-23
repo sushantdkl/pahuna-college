@@ -55,31 +55,31 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | 3 Research, personas, affinity and empathy maps, findings | Written. Highlighted numbers are placeholders |
 | 4 Lo-fi prototype, user flow, testing, change log | Written. Test results are placeholders |
 | 5 Hi-fi prototype, testing, change log | Written. Test results are placeholders |
-| 6 Nielsen's ten heuristics | Complete: principle, screenshot, evaluation and improvement for each, plus a provider check, change log and map to the rest of the report |
+| 6 Nielsen's ten heuristics | Complete: principle, screenshot, evaluation and improvement for each |
 | 7 Scrum, sprints, tools | Complete, with Sprint 8 for the third role |
-| 8 At least ten UX laws | Complete (14 laws and Norman's principles) |
+| 8 At least ten UX laws | Complete (14 laws) |
 | 9 Implementation, 11 Final product | Written |
 | 10 Summative evaluation | Method written. Results are empty until participants answer |
 | 12 Conclusion (250 to 350 words) | Written, two highlighted sentences to fill in |
 | References in APA 7 | Complete |
-| Appendices H to M (links, stories, backlog) | Complete |
+| Appendix H to M (links) | Complete |
 | Appendices A, C, D, F (video and sketches) | Waiting for your files |
 | Appendices B, E, G (signed forms, responses) | Waiting for real participants |
 
-The outline asks for about 5,000 words. Chapters 1 to 12 now have about 5,050 words, without tables, captions, references and appendices. Check with the module leader if tables count.
+The whole document has 4,282 words in Word's own count, with contents, figure list, tables, captions, references and appendix. This leaves about 700 words for the real results. The earlier long version is kept locally as `Pahuna_UX_Design_Report_Full_Version.docx`.
 
 ## 5. Other deliverables
 
 | Deliverable | Status |
 |---|---|
-| User stories and backlogs | 58 stories in the report, Google Sheet and Trello |
-| Sprint and change logs | Updated in the report and Google Sheet |
+| User stories and backlogs | 58 stories in the Google Sheet and Trello, three examples in the report |
+| Sprint and change logs | Full logs in the Google Sheet, short tables in the report |
 | Use case diagram, journey maps, role flow | In report section 4.2 |
-| Architecture and ERD | In Appendix S |
-| Test cases | In Appendix R |
+| Architecture and ERD | In section 9.1 |
+| Test cases | Main cases in section 9.4 |
 | Consent form | `Pahuna_Consent_Form_Updated.docx` and the PDF include the role tested |
 | Survey forms | Two Google Forms: low fidelity (12 questions on 2 pages, before the final design) and high fidelity (10 questions, after it). Both published, links in Appendices E and G. No responses yet |
-| Interview and live testimonial | Printable sheet `Pahuna_Interview_and_Testimonial_Sheet.docx`, questions also in Appendix Q |
+| Interview and live testimonial | Printable sheet `Pahuna_Interview_and_Testimonial_Sheet.docx`, questions also in the appendix |
 | Figma role screens | Added: 14 low-fidelity and 14 high-fidelity screens, linked, with starting points for each role. Not tested with participants yet |
 | FigJam board | 58 stories, Sprint 8 and the administrator proto-persona |
 | README | Roles, setup, demo accounts and tests |
