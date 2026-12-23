@@ -66,7 +66,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | Appendices A, C, D, F (video and sketches) | Waiting for your files |
 | Appendices B, E, G (signed forms, responses) | Waiting for real participants |
 
-The whole document has 4,282 words in Word's own count, with contents, figure list, tables, captions, references and appendix. This leaves about 700 words for the real results. The earlier long version is kept locally as `Pahuna_UX_Design_Report_Full_Version.docx`.
+The whole document has 4,565 words in Word's own count, with contents, figure list, tables, captions, references and appendix. This leaves about 235 words up to 4,800 for the real results. The earlier long version is kept locally as `Pahuna_UX_Design_Report_Full_Version.docx`.
 
 ## 5. Other deliverables
 
