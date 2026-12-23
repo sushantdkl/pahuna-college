@@ -13,13 +13,13 @@ Detected structure:
 ```text
 pahuna-college/
 ├── frontend/   Next.js app for Vercel
-├── backend/    Express API, deploy separately
+├── backend/    Express API, a second Vercel project
 └── docker-compose.yml
 ```
 
-Vercel should deploy the frontend only. The backend must be deployed separately, then its public URL must be set as `NEXT_PUBLIC_API_URL`.
+The website and the backend are two Vercel projects from this repository. The backend project uses `backend` as its Root Directory and needs `MONGODB_URI` (a MongoDB Atlas database) and `CLIENT_URL` (the website address). Set `DEFAULT_ADMIN_PASSWORD` as well to create the online administrator. Its public URL is then set in the website project as `NEXT_PUBLIC_API_URL`.
 
-Recommended Vercel settings:
+Recommended Vercel settings for the website:
 
 ```text
 Root Directory: frontend
@@ -49,7 +49,7 @@ NEXT_PUBLIC_POSTHOG_KEY=
 NEXT_PUBLIC_POSTHOG_HOST=
 ```
 
-There is no Prisma code generation step in this project. The backend uses Mongoose/MongoDB and is not built by Vercel.
+There is no Prisma code generation step in this project. The backend uses Mongoose/MongoDB.
 
 Local Vercel-style verification:
 
