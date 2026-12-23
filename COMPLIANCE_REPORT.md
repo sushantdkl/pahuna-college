@@ -66,7 +66,7 @@ Hotels, homestays and other tourism businesses share the one provider role. They
 | Appendices A, C, D, F (video and sketches) | Waiting for your files |
 | Appendices B, E, G (signed forms, responses) | Waiting for real participants |
 
-The outline asks for about 5,000 words. The report is longer than that, so check with the module leader what counts.
+The outline asks for about 5,000 words. Chapters 1 to 12 now have about 5,050 words, without tables, captions, references and appendices. Check with the module leader if tables count.
 
 ## 5. Other deliverables
 
